@@ -20,11 +20,11 @@ button:disabled{opacity:.6;cursor:default}
 .hide{display:none}
 .shot{width:56px;height:56px;border-radius:14px;vertical-align:middle;margin-right:10px}
 </style></head><body><main>
-<h1><img class="shot" src="icon.png" alt="">You're on the list.</h1>
-<p class="mut">Check in for the event when you arrive. Enter the email you booked with, or your ticket number.</p>
+<h1 id="t-h1"><img class="shot" src="icon.png" alt="">You're on the list.</h1>
+<p class="mut" id="t-intro">Check in for the event when you arrive. Enter the email you booked with, or your ticket number.</p>
 <div class="card" id="form-card">
   <form id="f">
-    <label for="q">Email or ticket number</label>
+    <label for="q" id="t-label">Email or ticket number</label>
     <input id="q" name="q" autocomplete="email" inputmode="email" autocapitalize="none" spellcheck="false" placeholder="you@example.com" required>
     <button id="go" type="submit">Check me in</button>
   </form>
@@ -34,10 +34,38 @@ button:disabled{opacity:.6;cursor:default}
 <div class="card hide" id="done">
   <p class="big ok" id="done-title">✓ You're checked in</p>
   <p class="mut" id="done-time"></p>
-  <p class="mut">The door staff already see you as arrived. You can close this page.</p>
+  <p class="mut" id="t-donebody">The door staff already see you as arrived. You can close this page.</p>
 </div>
 <p class="mut" style="margin-top:24px">Powered by <a href="https://prometheus-maker.github.io/wix/guest-sheets/">Guest Sheets for Events</a></p>
 </main>
+<script>
+/* Visitor words in the guest's own language (the page is static, so navigator.language is the signal).
+   English stays the default and is byte-for-byte the page without this block. */
+const T = {
+ en:{in:'Guest check-in',h1:"You're on the list.",intro:'Check in for the event when you arrive. Enter the email you booked with, or your ticket number.',label:'Email or ticket number',btn:'Check me in',hint:'Nothing is shared with other guests. Your email is not stored, only a one-way code matched against the list.',doneTitle:"✓ You're checked in",doneBody:'The door staff already see you as arrived. You can close this page.',incomplete:'This check-in link is incomplete. Open the exact link you were sent, or ask the door staff.',notfound:'We could not find that email or ticket number on this event list. Check the spelling, or ask the door staff to check you in.',unreach:'Check-in is not reachable right now. Please ask the door staff to check you in.',checking:'Checking…',checkedAt:'Checked in at {t}',titleDone:'Checked in'},
+ de:{in:'Gäste-Check-in',h1:'Du stehst auf der Liste.',intro:'Checke bei deiner Ankunft für die Veranstaltung ein. Gib die E-Mail-Adresse ein, mit der du gebucht hast, oder deine Ticketnummer.',label:'E-Mail oder Ticketnummer',btn:'Einchecken',hint:'Nichts wird mit anderen Gästen geteilt. Deine E-Mail wird nicht gespeichert, nur ein Einwegcode, der mit der Liste abgeglichen wird.',doneTitle:'✓ Du bist eingecheckt',doneBody:'Das Personal am Eingang sieht dich bereits als angekommen. Du kannst diese Seite schließen.',incomplete:'Dieser Check-in-Link ist unvollständig. Öffne den genauen Link, den du erhalten hast, oder frage das Personal am Eingang.',notfound:'Wir konnten diese E-Mail-Adresse oder Ticketnummer nicht auf der Gästeliste finden. Prüfe die Schreibweise oder bitte das Personal am Eingang, dich einzuchecken.',unreach:'Der Check-in ist gerade nicht erreichbar. Bitte bitte das Personal am Eingang, dich einzuchecken.',checking:'Wird geprüft…',checkedAt:'Eingecheckt um {t}',titleDone:'Eingecheckt'},
+ es:{in:'Registro de invitados',h1:'Estás en la lista.',intro:'Regístrate al llegar al evento. Introduce el correo con el que reservaste o tu número de entrada.',label:'Correo o número de entrada',btn:'Registrarme',hint:'No se comparte nada con otros invitados. Tu correo no se almacena; solo un código de un solo sentido que se compara con la lista.',doneTitle:'✓ Ya estás registrado',doneBody:'El personal de la puerta ya te ve como llegado. Puedes cerrar esta página.',incomplete:'Este enlace de registro está incompleto. Abre el enlace exacto que recibiste o pide ayuda al personal de la puerta.',notfound:'No encontramos ese correo ni número de entrada en la lista del evento. Revisa la ortografía o pide al personal de la puerta que te registre.',unreach:'El registro no está disponible en este momento. Pide al personal de la puerta que te registre.',checking:'Comprobando…',checkedAt:'Registrado a las {t}',titleDone:'Registrado'},
+ fr:{in:'Enregistrement des invités',h1:'Vous êtes sur la liste.',intro:'Enregistrez-vous à votre arrivée à l’événement. Saisissez l’e-mail utilisé pour la réservation ou votre numéro de billet.',label:'E-mail ou numéro de billet',btn:'M’enregistrer',hint:'Rien n’est partagé avec les autres invités. Votre e-mail n’est pas stocké, seulement un code à sens unique comparé à la liste.',doneTitle:'✓ Vous êtes enregistré',doneBody:'Le personnel à l’entrée vous voit déjà comme arrivé. Vous pouvez fermer cette page.',incomplete:'Ce lien d’enregistrement est incomplet. Ouvrez le lien exact que vous avez reçu ou demandez au personnel à l’entrée.',notfound:'Nous n’avons pas trouvé cet e-mail ou ce numéro de billet sur la liste de l’événement. Vérifiez l’orthographe ou demandez au personnel à l’entrée de vous enregistrer.',unreach:'L’enregistrement est momentanément indisponible. Veuillez demander au personnel à l’entrée de vous enregistrer.',checking:'Vérification…',checkedAt:'Enregistré à {t}',titleDone:'Enregistré'},
+ pt:{in:'Check-in de convidados',h1:'Está na lista.',intro:'Faça check-in do evento quando chegar. Introduza o e-mail com que reservou ou o número do bilhete.',label:'E-mail ou número do bilhete',btn:'Fazer check-in',hint:'Nada é partilhado com outros convidados. O seu e-mail não é guardado, apenas um código de sentido único comparado com a lista.',doneTitle:'✓ Check-in feito',doneBody:'A equipa à porta já o vê como presente. Pode fechar esta página.',incomplete:'Este link de check-in está incompleto. Abra o link exato que recebeu ou peça ajuda à equipa à porta.',notfound:'Não encontrámos esse e-mail ou número de bilhete na lista do evento. Verifique a ortografia ou peça à equipa à porta para fazer o check-in.',unreach:'O check-in não está acessível neste momento. Peça à equipa à porta para fazer o check-in.',checking:'A verificar…',checkedAt:'Check-in às {t}',titleDone:'Check-in feito'},
+ nl:{in:'Gastencheck-in',h1:'Je staat op de lijst.',intro:'Check bij aankomst in voor het evenement. Voer het e-mailadres in waarmee je hebt geboekt, of je ticketnummer.',label:'E-mailadres of ticketnummer',btn:'Inchecken',hint:'Er wordt niets gedeeld met andere gasten. Je e-mailadres wordt niet opgeslagen, alleen een eenmalige code die met de lijst wordt vergeleken.',doneTitle:'✓ Je bent ingecheckt',doneBody:'Het personeel bij de deur ziet je al als aanwezig. Je kunt deze pagina sluiten.',incomplete:'Deze inchecklink is onvolledig. Open de exacte link die je hebt ontvangen, of vraag het personeel bij de deur.',notfound:'We konden dat e-mailadres of ticketnummer niet op de gastenlijst vinden. Controleer de spelling of vraag het personeel bij de deur om je in te checken.',unreach:'Inchecken is nu niet bereikbaar. Vraag het personeel bij de deur om je in te checken.',checking:'Bezig met controleren…',checkedAt:'Ingecheckt om {t}',titleDone:'Ingecheckt'},
+ it:{in:'Check-in ospiti',h1:'Sei nella lista.',intro:'Fai il check-in per l’evento quando arrivi. Inserisci l’e-mail con cui hai prenotato o il numero del biglietto.',label:'E-mail o numero del biglietto',btn:'Fai il check-in',hint:'Niente viene condiviso con altri ospiti. La tua e-mail non viene salvata, solo un codice a senso unico confrontato con la lista.',doneTitle:'✓ Check-in effettuato',doneBody:'Il personale alla porta ti vede già come arrivato. Puoi chiudere questa pagina.',incomplete:'Questo link di check-in è incompleto. Apri il link esatto che hai ricevuto o chiedi al personale alla porta.',notfound:'Non abbiamo trovato questa e-mail o numero di biglietto nella lista dell’evento. Controlla l’ortografia o chiedi al personale alla porta di farti il check-in.',unreach:'Il check-in non è raggiungibile in questo momento. Chiedi al personale alla porta di farti il check-in.',checking:'Verifica in corso…',checkedAt:'Check-in alle {t}',titleDone:'Check-in effettuato'},
+ pl:{in:'Odprawa gości',h1:'Jesteś na liście.',intro:'Po przybyciu zamelduj się na wydarzeniu. Wpisz adres e-mail użyty przy rezerwacji lub numer biletu.',label:'E-mail lub numer biletu',btn:'Zamelduj mnie',hint:'Nic nie jest udostępniane innym gościom. Twój e-mail nie jest zapisywany — tylko jednokierunkowy kod porównywany z listą.',doneTitle:'✓ Zameldowno',doneBody:'Obsługa przy wejściu widzi Cię już jako obecnego. Możesz zamknąć tę stronę.',incomplete:'Ten link do zameldowania jest niepełny. Otwórz dokładny link, który otrzymałeś, lub poproś obsługę przy wejściu.',notfound:'Nie znaleźliśmy tego e-maila ani numeru biletu na liście wydarzenia. Sprawdź pisownię lub poproś obsługę przy wejściu o zameldowanie.',unreach:'Zameldowanie jest teraz niedostępne. Poproś obsługę przy wejściu o zameldowanie.',checking:'Sprawdzanie…',checkedAt:'Zameldowno o {t}',titleDone:'Zameldowno'},
+ tr:{in:'Misafir girişi',h1:'Listedesiniz.',intro:'Etkinliğe vardığınızda giriş yapın. Rezervasyon yaptığınız e-postayı veya bilet numaranızı girin.',label:'E-posta veya bilet numarası',btn:'Girişimi yap',hint:'Diğer misafirlerle hiçbir şey paylaşılmaz. E-postanız saklanmaz; yalnızca listeyle karşılaştırılan tek yönlü bir kod kullanılır.',doneTitle:'✓ Girişiniz yapıldı',doneBody:'Kapıdaki görevliler sizi artık geldi olarak görüyor. Bu sayfayı kapatabilirsiniz.',incomplete:'Bu giriş bağlantısı eksik. Size gönderilen tam bağlantıyı açın veya kapıdaki görevlilerden yardım isteyin.',notfound:'Bu e-postayı veya bilet numarasını etkinlik listesinde bulamadık. Yazımı kontrol edin veya kapıdaki görevlilerden girişinizi yapmalarını isteyin.',unreach:'Giriş şu anda kullanılamıyor. Lütfen kapıdaki görevlilerden girişinizi yapmalarını isteyin.',checking:'Kontrol ediliyor…',checkedAt:'Giriş saati: {t}',titleDone:'Giriş yapıldı'},
+ ja:{in:'ゲスト受付',h1:'リストに登録されています。',intro:'ご到着時にイベントの受付をしてください。予約時のメールアドレス、またはチケット番号を入力してください。',label:'メールアドレスまたはチケット番号',btn:'受付する',hint:'他のゲストと共有される情報はありません。メールアドレスは保存されず、リストと照合する単方向のコードのみを使用します。',doneTitle:'✓ 受付が完了しました',doneBody:'受付スタッフには到着済みとして表示されています。このページを閉じてかまいません。',incomplete:'この受付リンクは不完全です。受け取った正確なリンクを開くか、受付スタッフにお尋ねください。',notfound:'そのメールアドレスまたはチケット番号はイベントリストに見つかりませんでした。綴りを確認するか、受付スタッフに受付をお願いしてください。',unreach:'現在受付に接続できません。受付スタッフに受付をお願いしてください。',checking:'確認中…',checkedAt:'受付時刻: {t}',titleDone:'受付完了'},
+ ko:{in:'게스트 체크인',h1:'명단에 있습니다.',intro:'도착하면 행사 체크인을 해 주세요. 예약에 사용한 이메일 또는 티켓 번호를 입력하세요.',label:'이메일 또는 티켓 번호',btn:'체크인하기',hint:'다른 게스트와 공유되는 정보는 없습니다. 이메일은 저장되지 않으며, 명단과 대조하는 단방향 코드만 사용됩니다.',doneTitle:'✓ 체크인되었습니다',doneBody:'입구 직원에게 이미 도착한 것으로 표시됩니다. 이 페이지를 닫아도 됩니다.',incomplete:'이 체크인 링크가 완전하지 않습니다. 받으신 정확한 링크를 열거나 입구 직원에게 문의하세요.',notfound:'해당 이메일 또는 티켓 번호를 행사 명단에서 찾을 수 없습니다. 철자를 확인하거나 입구 직원에게 체크인을 요청하세요.',unreach:'지금은 체크인에 연결할 수 없습니다. 입구 직원에게 체크인을 요청하세요.',checking:'확인 중…',checkedAt:'체크인 시간: {t}',titleDone:'체크인 완료'}
+};
+const langKey = () => { const s = String((navigator.languages && navigator.languages[0]) || navigator.language || 'en').toLowerCase().slice(0,2); return T[s] ? s : 'en'; };
+const L = T[langKey()];
+if (L !== T.en) {
+  document.documentElement.lang = langKey();
+  document.title = L.in;
+  const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+  const h1 = document.getElementById('t-h1'); if (h1) h1.lastChild.textContent = L.h1; set('t-intro', L.intro); set('t-label', L.label); set('t-donebody', L.doneBody);
+  document.getElementById('go').textContent = L.btn;
+  document.getElementById('hint').textContent = L.hint;
+  document.getElementById('done-title').textContent = L.doneTitle;
+}
+</script>
 <script>
 const RELAY = 'https://guest-sheets-relay.prometheus-maker.workers.dev';
 const code = (location.hash || '').replace(/[^A-Za-z0-9]/g, '').toUpperCase().slice(0, 6);
@@ -47,7 +75,7 @@ async function sha(s) { return hex(await crypto.subtle.digest('SHA-256', new Tex
 const norm = (s) => (s || '').trim().toLowerCase();
 
 if (code.length !== 6) {
-  $('hint').textContent = 'This check-in link is incomplete. Open the exact link you were sent, or ask the door staff.';
+  $('hint').textContent = L.incomplete;
   $('go').disabled = true;
 }
 
@@ -56,16 +84,16 @@ $('f').addEventListener('submit', async (e) => {
   const q = norm($('q').value);
   if (!q) return;
   $('go').disabled = true;
-  $('go').textContent = 'Checking…';
+  $('go').textContent = L.checking;
   $('err').classList.add('hide');
   try {
     const hs = [await sha('e:' + q), await sha('t:' + q)];
     const r = await fetch(RELAY + '/api/claim', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ code, hs }) });
     if (r.status === 404) {
-      $('err').textContent = 'We could not find that email or ticket number on this event list. Check the spelling, or ask the door staff to check you in.';
+      $('err').textContent = L.notfound;
       $('err').classList.remove('hide');
     } else if (!r.ok) {
-      $('err').textContent = 'Check-in is not reachable right now. Please ask the door staff to check you in.';
+      $('err').textContent = L.unreach;
       $('err').classList.remove('hide');
     } else {
       const j = await r.json().catch(() => ({}));
@@ -73,16 +101,16 @@ $('f').addEventListener('submit', async (e) => {
       $('done').classList.remove('hide');
       if (j && j.at) {
         const d = new Date(j.at);
-        $('done-time').textContent = 'Checked in at ' + d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+        $('done-time').textContent = L.checkedAt.replace('{t}', d.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' }));
       }
-      document.title = 'Checked in';
+      document.title = L.titleDone;
     }
   } catch {
-    $('err').textContent = 'Check-in is not reachable right now. Please ask the door staff to check you in.';
+    $('err').textContent = L.unreach;
     $('err').classList.remove('hide');
   } finally {
     $('go').disabled = false;
-    $('go').textContent = 'Check me in';
+    $('go').textContent = L.btn;
   }
 });
 </script>
