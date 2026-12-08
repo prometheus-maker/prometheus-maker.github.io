@@ -21,4 +21,5 @@
 <p>Auto-confirm is meant for classes set to approve booking requests manually. In my test, the first pending booking changed nothing, and when the second one came in both were confirmed within five seconds. That ran through a real Wix webhook, on an earlier build with a temporary Premium switch. The final release uses the same handler, but I haven't re-run it on a paying site.</p>
 <p>Three things I couldn't test on a free dev site. Refunds: the app asks Wix to refund when it cancels, and if Wix refuses, it cancels without a refund and tells you to refund from your orders. Client emails: Wix accepted the cancel calls with your message, but no email reached my test inbox, so I can't say how or when clients see it. And bookings paid at online checkout weren't tried with Confirm. The app needs Wix Bookings.</p>
 <p class="mut">Something wrong or out of date? <a href="https://github.com/prometheus-maker/prometheus-maker.github.io/issues" target="_blank" rel="noopener">Open an issue</a>.</p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
