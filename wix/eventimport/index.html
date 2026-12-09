@@ -1,9 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Event Import: CSV Events: create a whole season of events from one spreadsheet</title>
-<meta name="description" content="Create many events from one spreadsheet. A season, a festival or a workshop series usually means retyping a spreadsheet into event forms, one by one">
+<meta name="description" content="Create many events from one spreadsheet. Turns a spreadsheet of dates and names into RSVP events, one row per event">
 <link rel="canonical" href="https://prometheus-maker.github.io/wix/eventimport/">
 <link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css"><script data-goatcounter="https://prometheus-maker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<meta property="og:title" content="Event Import: CSV Events: create a whole season of events from one spreadsheet"><meta property="og:description" content="Create many events from one spreadsheet. A season, a festival or a workshop series usually means retyping a spreadsheet into event forms, one by one"><style>
+<meta property="og:title" content="Event Import: CSV Events: create a whole season of events from one spreadsheet"><meta property="og:description" content="Create many events from one spreadsheet. Turns a spreadsheet of dates and names into RSVP events, one row per event"><style>
 .app-hero{display:flex;gap:16px;align-items:center;margin:8px 0 4px}.app-hero img{border-radius:14px}
 .cta{display:inline-block;padding:12px 20px;border-radius:10px;font-weight:650;text-decoration:none;margin:12px 0 4px;
  background:linear-gradient(135deg,#FF4D2E,#FF9A1F);color:#17161A}.cta:hover{filter:brightness(1.08)}
@@ -24,7 +24,7 @@
 <ul class="feat"><li>Paste or upload a CSV and map the columns</li><li>Every row checked before anything is created</li><li>Events already on your site are skipped</li><li>Free: 10 events per import, preview first</li></ul>
 <img class="shot" src="shot.png" alt="Event Import: CSV Events dashboard" loading="lazy">
 <h2>What it does</h2>
-<p>A season, a festival or a workshop series usually means retyping a spreadsheet into event forms, one by one. This app reads that spreadsheet and creates the events.</p>
+<p>Turns a spreadsheet of dates and names into RSVP events, one row per event. This app reads that spreadsheet and creates the events.</p>
 <p>Pick the time zone the dates are in, then paste the rows or upload a CSV file, with commas, semicolons or tabs and quoted cells. The first row is read as column names and matched to event name, start, end, location, description and capacity; any guess can be changed.</p>
 <p>The preview checks every row. A missing name, an unreadable start or an end before the start is marked with the reason, and a row whose name and start time are already on your site is marked as already there, so a list can be read in twice without doubles. Rows that need attention are left out, not guessed at.</p>
 <p>When you press create, each row becomes one RSVP event. A summary counts created, skipped and failed rows, and offers a CSV file of the result with a link to your events.</p>
