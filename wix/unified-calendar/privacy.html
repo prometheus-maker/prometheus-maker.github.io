@@ -13,14 +13,14 @@
 <p>The app adds a calendar to a page of your site. It reads the classes, appointment times and events that already exist on your site and shows them together, in a month, week or list view. You choose in the app&#x27;s dashboard which of them appear and the colour used for each type.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Calendar entries: the title, start and end time, and the link to the booking or event page of each class, appointment slot and event. These are read from your site&#x27;s own bookings and events when a visitor opens the calendar page, and are shown, not stored by the app.</li>
+<li>Calendar entries: the title and start and end time of each class, appointment slot and event, and, for events, the link to the event page. These are read from your site&#x27;s own bookings and events when a visitor opens the calendar page, and are shown, not stored by the app.</li>
 <li>Settings: the switches for classes, appointment times and events, the three colours and any service IDs you type are stored in the app&#x27;s data collection on your site. The app&#x27;s backend keeps no separate copy.</li>
 <li>Plan status: the app asks its backend whether your site is on the free or the paid plan, and the backend answers with that one fact. A failed read counts as the free plan.</li>
 <li>Account: the dashboard runs inside your account, and the platform identifies the signed-in user to it in the usual way.</li>
 </ul>
-<p>The app keeps no logs of visitors, sets no cookies of its own, sends no e-mail and shares no data with third parties. It has no servers of its own and holds no visitor data on any server.</p>
+<p>The app keeps no logs of visitors, sets no cookies of its own, sends no e-mail and shares no data with third parties. It runs no servers that we operate; its backend route runs on the platform&#x27;s hosting and keeps no visitor data.</p>
 <h2>Visitors</h2>
-<p>The calendar shows the titles, times and links of the entries you have chosen to display. It does not show customer names, bookings or personal details of anyone who booked. The public page makes no request to the developer&#x27;s systems; it talks only to your site.</p>
+<p>The calendar shows the titles, times and, for events, the links of the entries you have chosen to display. It does not show customer names, bookings or personal details of anyone who booked. The public calendar page asks the app&#x27;s own backend route for these entries. That route runs on the platform&#x27;s hosting, reads the site&#x27;s data through the platform&#x27;s APIs with the app&#x27;s identity, and keeps no record of the request. No request goes to a system that we run.</p>
 <h2>Keeping and removing data</h2>
 <p>Settings stay on your site until you change them in the dashboard or remove the app. Removing the app removes its collection and everything in it. Your bookings and events are not affected and stay as they are.</p>
 <h2>Questions</h2>
