@@ -16,7 +16,8 @@
 <li>Events: the app reads the list of events on your site with the app&#x27;s own token, so you can pick one in the dashboard. It reads the event&#x27;s name and dates to fill that list.</li>
 <li>Arrival slots: each window is a ticket type on the event, with its name, time, and place limit. Wix Events stores it; the app&#x27;s backend keeps no separate copy.</li>
 <li>Spots left: the app reads the unsold count of each ticket type from your site and shows it in the dashboard and in the widget.</li>
-<li>Visitors: the widget asks the app&#x27;s route for the event&#x27;s slots and receives each window&#x27;s name, time and spots left. No visitor identity, IP address or device detail is stored by the app, and it sets no cookies of its own and keeps no logs.</li>
+<li>Guests (Premium door list): for an arrival slot, the app reads that slot&#x27;s tickets from Wix Events (guest name, ticket number, order number) to build the door list, and writes a guest&#x27;s check-in state back to Wix Events when you check them in or undo it. The app keeps no copy of this: the list is read again from Wix Events on each request, and the CSV is built for that request and sent to your browser.</li>
+<li>Visitors: the widget asks the app&#x27;s route for the event&#x27;s slots and receives each window&#x27;s name, time and spots left. No visitor identity, IP address or device detail is stored by the app, and it sets no cookies of its own. If a request fails, the app logs an error line (the error message and Wix&#x27;s response body) to the hosting platform&#x27;s logs.</li>
 <li>Plan status: the app asks its backend whether your site is on the free or the paid plan, and the backend answers with that one fact.</li>
 <li>Account: the dashboard runs inside your account, and the platform identifies the signed-in user to it in the usual way.</li>
 </ul>
