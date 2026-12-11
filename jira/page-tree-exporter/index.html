@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Page Tree Exporter for Confluence: documentation and setup</title>
-<meta name="description" content="Pick a root page, preview its subtree, and export it as one Markdown file or a ZIP of one file per page, attached to the root.">
+<title>Page Tree Exporter for Confluence: documentation, setup and test guide</title>
+<meta name="description" content="Install Page Tree Exporter for Confluence, grant access once, search a root page by title, preview the subtree and export it as one Markdown file or a ZIP of one file per page.">
 <link rel="canonical" href="https://prometheus-maker.github.io/jira/page-tree-exporter/">
 <link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
 </head><body><main>
@@ -10,19 +10,66 @@
 <p><img src="https://prometheus-maker.github.io/jira/icons/A036-page-tree-exporter.png" width="64" height="64" alt="" style="border-radius:14px"></p><h1>Page Tree Exporter for Confluence</h1>
 <p class="mut">Turn a page tree into Markdown files, attached where the tree starts.</p>
 <p>Pick a root page, preview its subtree, and export it as one Markdown file or a ZIP of one file per page, attached to the root.</p>
+
 <h2>What it does</h2>
-<p>Confluence holds years of decisions, and there is no export that respects the shape of a page tree. Exporting space by space produces HTML or PDF floods, and copying pages by hand loses the order.</p><p>Page Tree Exporter starts from any page you can read. It shows the subtree first - how many pages, which children - so you know what you are about to export. Then it converts each page&#x27;s content to Markdown and either joins them into one file with headings for the hierarchy, or builds a ZIP with one file per page. The result is attached to the root page and linked on the app&#x27;s page.</p><p>The export runs in batches (four tree requests or twenty-five page bodies per step) and shows progress, so a large tree does not time out. Trees are capped at 500 pages with a notice when one is larger. The app reads content and writes the attachment; nothing else on your pages is changed, and its stored job data is removed on uninstall.</p>
+<p>Confluence holds years of decisions, and there is no export that respects the shape of a page tree. Exporting space by space produces HTML or PDF floods, and copying pages by hand loses the order.</p>
+<p>Page Tree Exporter starts from any page you can read. It shows the subtree first - how many pages, which children - so you know what you are about to export. Then it converts each page&#x27;s content to Markdown and either joins them into one file with headings for the hierarchy, or builds a ZIP with one file per page. The result is attached to the root page and linked on the app&#x27;s page.</p>
+<p>The export runs in batches (four tree requests or twenty-five page bodies per step) and shows progress, so a large tree does not time out. Trees are capped at 500 pages with a notice when one is larger. The app reads content and writes the attachment; nothing else on your pages is changed, and its stored job data is removed on uninstall.</p>
+
+<h2>Before you start</h2>
+<ul><li>Confluence Cloud, with permission to read the pages you want to export and to add an attachment to the root page (space contributors can do both).</li>
+<li>A page tree to test with. Any page with at least one child works; a tree of three or four pages is enough.</li>
+<li>A browser session on the site as a normal user. The app is a global page under <b>Apps</b>, not a macro you insert into a page.</li></ul>
+
 <h2>Install</h2>
-<p>Where to install it: Confluence Cloud, from the Atlassian Marketplace.</p>
-<p>Open <b>Confluence settings → Apps → Find new apps</b>, search for the app name and click <b>Install</b>. After that the macro is available in the macro browser when you edit a page.</p>
-<h2>What you can do with it</h2>
-<p>You find it under the Apps menu in the top bar → Page Tree Exporter for Confluence.</p>
-<ul><li>Any readable page as the root, with a subtree preview first</li><li>One Markdown file with headings for the hierarchy, or a ZIP of one file per page</li><li>The result is attached to the root page and linked</li><li>Batched export with a progress indicator</li><li>Trees over 500 pages are capped with a notice</li><li>Stored job data removed on uninstall</li></ul>
+<p>Open <b>Confluence settings → Apps → Find new apps</b>, search for <b>Page Tree Exporter</b> and click <b>Install</b>. If your site asks an administrator to approve the app first, approve it once and continue.</p>
+<p>The app requests read access to Confluence content and space details, write access to add the exported file as an attachment, and Forge storage for its job data. It does not need any other Atlassian product or any external service.</p>
+
+<h2>Test the app step by step</h2>
+<h3>Step 1 - Grant access once</h3>
+<p>Open the app from <b>Apps</b> in the top bar → <b>Page Tree Exporter</b>. The first time it reads Confluence on your behalf, Forge shows an <b>Allow access</b> dialog that says the app wants to access Atlassian apps on your behalf. Click <b>Allow access</b> (then <b>Accept</b> if a second confirmation appears). This happens once per user; after that the app reads and exports without asking again.</p>
+<p>If the dialog keeps returning after you have allowed it, update the app to the latest version: <b>Confluence settings → Apps → Manage apps</b>, find <b>Page Tree Exporter</b> and click <b>Update</b> (or remove and reinstall the app), then reload the page and try again. Versions before 4.0.0 read Confluence as you, which made Forge re-ask for access; the current version does not.</p>
+
+<h3>Step 2 - Search for the root page</h3>
+<p>In <b>Root page</b>, type at least three characters of the page title into <b>Search by title (3+ characters)</b> and click <b>Search</b>. Results appear in a <b>Pick a root page</b> list as <code>Title (SPACE)</code>. The search matches the start of words in the title and returns up to ten pages.</p>
+<p>If nothing is listed, check that you can open the page in Confluence yourself and that the title is spelled as it appears on the page; the app only returns pages you can read.</p>
+
+<h3>Step 3 - Check the tree preview</h3>
+<p>Pick a page from the list. The <b>Tree preview</b> shows every descendant as an indented list with a page count, before anything is exported. A tree with more than 500 pages shows a warning: only the first 500 pages are exported.</p>
+
+<h3>Step 4 - Choose the format</h3>
+<p>Choose one of:</p>
+<ul><li><b>One Markdown file</b> - the whole branch in a single document: the root as <code># Title</code>, its children shifted one heading level down, and a <b>Contents</b> list of the tree at the top.</li>
+<li><b>ZIP, one file per page</b> - one Markdown file per page, named in tree order (<code>01-root.md</code>, <code>02-first-child.md</code>, ...), each starting with its title as <code># Title</code>.</li></ul>
+
+<h3>Step 5 - Start the export</h3>
+<p>Click <b>Start export</b>. The app reads the tree and the page bodies in batches and shows <b>Exporting n of m pages...</b>. A <b>Cancel export</b> button stops the job and removes its stored data. Large trees take a few batches; keep the page open until it finishes.</p>
+
+<h3>Step 6 - Get the file</h3>
+<p>When it finishes, the page reads <b>Exported n pages</b> and shows <b>Download the attachment</b>. The same file is attached to the root page: open the root page and look under its attachments for <code>page-tree-&lt;rootId&gt;-&lt;date&gt;.md</code> or <code>page-tree-&lt;rootId&gt;-&lt;date&gt;.zip</code>.</p>
+
+<h3>What to expect</h3>
+<ul><li>The Markdown starts with <code># &lt;root title&gt;</code>; child pages keep their hierarchy through heading levels (single file) or file order (ZIP).</li>
+<li>Headings, bold and italic text, bullet and numbered lists, tables as pipe tables, code macro blocks, links to other pages and links to attachments are converted. Other formatting is reduced to its text.</li>
+<li>The attachment links point at Confluence&#x27;s own download URL, so the exported files keep working for anyone with access to the page.</li>
+<li>Pages that cannot be read are skipped and counted; the export still finishes for the rest.</li>
+<li>Nothing else on the site changes: the app only adds one attachment to the root page, and its stored job is removed when you uninstall it.</li></ul>
+
+<h2>Troubleshooting</h2>
+<table><tr><th>What you see</th><th>What to do</th></tr>
+<tr><td><b>Allow access</b> keeps appearing after you allowed it</td><td>Update the app to the latest version (Manage apps → Page Tree Exporter → Update), then reload. Versions before 4.0.0 re-asked on every read.</td></tr>
+<tr><td><b>Search failed: 401</b> or <b>403</b></td><td>Your user cannot read that content or the app is not fully installed; ask a site administrator to approve the app, then retry.</td></tr>
+<tr><td><b>Pick a root page first</b></td><td>Search and pick a page from the list before starting the export.</td></tr>
+<tr><td><b>The root page no longer exists</b></td><td>The page was deleted or moved while the export was running; pick another root page.</td></tr>
+<tr><td><b>Could not attach the export to the root page</b></td><td>You can read the pages but not add attachments to the root. Ask a space administrator for contribute permission on that page, or pick a root you can edit.</td></tr>
+<tr><td><b>This tree has more than 500 pages</b></td><td>Only the first 500 are exported. Export a smaller branch by choosing a lower root.</td></tr></table>
+
 <h2>Your data</h2>
 <p>The app runs on Atlassian Forge inside your own site. Settings and any cached results are stored in
 Forge storage, which belongs to your site; nothing is copied to another service, and nothing is read
 beyond what the app needs to do its job. Removing the app removes what it stored. Details:
 <a href="https://prometheus-maker.github.io/jira/privacy.html">privacy policy</a>.</p>
+
 <h2>Support</h2>
 <p>Email <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> with the site address, what you expected and what
 happened. I answer within one working day, Monday to Friday, 09:00 to 17:00 CET.</p>
