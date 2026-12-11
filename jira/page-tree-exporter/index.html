@@ -26,9 +26,9 @@
 <p>The app requests read access to Confluence content and space details, write access to add the exported file as an attachment, and Forge storage for its job data. It does not need any other Atlassian product or any external service.</p>
 
 <h2>Test the app step by step</h2>
-<h3>Step 1 - Grant access once</h3>
-<p>Open the app from <b>Apps</b> in the top bar → <b>Page Tree Exporter</b>. The first time it reads Confluence on your behalf, Forge shows an <b>Allow access</b> dialog that says the app wants to access Atlassian apps on your behalf. Click <b>Allow access</b> (then <b>Accept</b> if a second confirmation appears). This happens once per user; after that the app reads and exports without asking again.</p>
-<p>If the dialog keeps returning after you have allowed it, update the app to the latest version: <b>Confluence settings → Apps → Manage apps</b>, find <b>Page Tree Exporter</b> and click <b>Update</b> (or remove and reinstall the app), then reload the page and try again. Versions before 3.2.0 read Confluence as you, which made Forge re-ask for access; the current version does not.</p>
+<h3>Step 1 - Approve the app once</h3>
+<p>Open the app from <b>Apps</b> in the top bar → <b>Page Tree Exporter</b>. The app&#x27;s permissions are approved once for the whole site, by a site administrator, when the app is installed or updated (<b>Confluence settings → Apps → Manage apps → Page Tree Exporter → Update</b>). The current version reads Confluence as the app itself, not as you, so it does not ask each user for <b>Allow access</b> and does not re-ask after the app is approved.</p>
+<p>If an <b>Allow access</b> dialog keeps appearing after you have allowed it, you are on an older version: update the app in <b>Manage apps</b> (or remove and reinstall it), reload the page and try again. Versions before 4.0.0 read Confluence as the signed-in user, which made Forge re-ask on every read; 4.0.0 does not.</p>
 
 <h3>Step 2 - Search for the root page</h3>
 <p>In <b>Root page</b>, type at least three characters of the page title into <b>Search by title (3+ characters)</b> and click <b>Search</b>. Results appear in a <b>Pick a root page</b> list as <code>Title (SPACE)</code>. The search matches the start of words in the title and returns up to ten pages.</p>
@@ -46,7 +46,7 @@
 <p>Click <b>Start export</b>. The app reads the tree and the page bodies in batches and shows <b>Exporting n of m pages...</b>. A <b>Cancel export</b> button stops the job and removes its stored data. Large trees take a few batches; keep the page open until it finishes.</p>
 
 <h3>Step 6 - Get the file</h3>
-<p>When it finishes, the page reads <b>Exported n pages</b> and shows <b>Download the attachment</b>. The same file is attached to the root page: open the root page and look under its attachments for <code>page-tree-&lt;rootId&gt;-&lt;date&gt;.md</code> or <code>page-tree-&lt;rootId&gt;-&lt;date&gt;.zip</code>.</p>
+<p>When it finishes, the page reads <b>Exported n pages</b> and shows <b>Download the attachment</b>. The same file is attached to the root page: open the root page and look under its attachments for <code>page-tree-&lt;rootId&gt;-&lt;YYYYMMDDThhmmss&gt;.md</code> or <code>page-tree-&lt;rootId&gt;-&lt;YYYYMMDDThhmmss&gt;.zip</code>. The name carries the UTC time of the export, so exporting the same tree again adds a new attachment instead of failing on a duplicate name.</p>
 
 <h3>What to expect</h3>
 <ul><li>The Markdown starts with <code># &lt;root title&gt;</code>; child pages keep their hierarchy through heading levels (single file) or file order (ZIP).</li>
@@ -57,7 +57,7 @@
 
 <h2>Troubleshooting</h2>
 <table><tr><th>What you see</th><th>What to do</th></tr>
-<tr><td><b>Allow access</b> keeps appearing after you allowed it</td><td>Update the app to the latest version (Manage apps → Page Tree Exporter → Update), then reload. Versions before 3.2.0 re-asked on every read.</td></tr>
+<tr><td><b>Allow access</b> keeps appearing after you allowed it</td><td>Update the app to the latest version (Manage apps → Page Tree Exporter → Update), then reload. Versions before 4.0.0 read as the signed-in user and re-asked on every read; 4.0.0 does not.</td></tr>
 <tr><td><b>Search failed: 401</b> or <b>403</b></td><td>Your user cannot read that content or the app is not fully installed; ask a site administrator to approve the app, then retry.</td></tr>
 <tr><td><b>Pick a root page first</b></td><td>Search and pick a page from the list before starting the export.</td></tr>
 <tr><td><b>The root page no longer exists</b></td><td>The page was deleted or moved while the export was running; pick another root page.</td></tr>
