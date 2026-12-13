@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How anyone can check the draw | Raffle help</title>
+<meta name="description" content="Each entry is hashed as SHA-256(seed + ':' + entry id); the smallest hash wins.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> &middot; <a href="../../">Wix apps</a> &middot; <a href="../../raffle/">This app</a></header>
+<p class="mut"><a href="./">All Raffle guides</a> &middot; <a href="../support.html">Support</a></p>
+<h1>How anyone can check the draw</h1>
+<p>A raffle is only fair if the result can be checked. The paid plans publish what is needed to repeat the draw exactly.</p>
+<h2>The rule</h2>
+<p>Each entry is hashed as <b>SHA-256(seed + &quot;:&quot; + entry id)</b>. The entry with the smallest hash wins. The seed is a 32-byte value created for the draw.</p>
+<h2>What is published</h2>
+<p>At close, the digest of the entry list is published on the page. When you draw, the seed, the digest and the entry list appear with the winner. Because the digest was published before the draw, the list cannot be changed afterwards without it showing.</p>
+<h2>Repeat it yourself</h2>
+<p>Take the published seed and each entry id, run the formula in any SHA-256 tool or a short script, and sort the results. The smallest hash is the winner. The same inputs always give the same answer.</p>
+<h2>Why this matters</h2>
+<p>Visitors do not have to trust the site owner or the app. They can check the result with the numbers on the page. The free plan draws a winner without the published proof.</p>
+<p class="mut"><a href="./">All guides</a> &middot; <a href="../support.html">Support</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
