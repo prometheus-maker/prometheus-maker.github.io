@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the wait estimate and the numbers work</title>
+<meta name="description" content="The estimate starts from your own minutes, then learns from real service times, and numbers reset at midnight.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../walkinqueue/">Walk-in Queue</a></header>
+<p class="mut"><a href="./">All Walk-in Queue guides</a> · <a href="../support.html">Support</a></p>
+<h1>How the wait estimate and the numbers work</h1>
+<p>The estimate on the board is meant to be useful, not exact, and it improves as the day goes on.</p>
+<h2>The estimate</h2>
+<p>People waiting, multiplied by the minutes per person, divided by the number of people served at once. That is the whole formula.</p>
+<h2>Where the minutes come from</h2>
+<p>Until three people have been served, the estimate uses the minutes you set in the dashboard. After that it uses the average of your last 20 real service times, measured from <b>Call next</b> to <b>Done</b>. A slow morning therefore corrects the estimate by the afternoon, and a day that runs to a different rhythm corrects it again.</p>
+<p>Only real service times count: a no-show has no service time and is left out, and an obviously wrong one (under half a minute or over three hours) is ignored.</p>
+<h2>Several counters</h2>
+<p>Set <b>People served at once</b> to the number of counters or chairs working in parallel. With two, the wait for a new arrival is about half what it would be with one, because two people leave the line at a time.</p>
+<h2>Why the numbers reset</h2>
+<p>Numbers start again at 1 every day at midnight, in the time zone of the device that first set up the line. The board shows an empty line on a new day until someone is added. A walk-in who comes back the next morning gets a fresh number, so a number never means "yesterday's tenth person".</p>
+<h2>What the board shows</h2>
+<p>The number being served, the next few numbers, the count of people waiting, the estimated wait, and the line's state. Names and notes are not shown; the public part is a number and a first initial, like 15 J.</p>
+<h2>If it still does not work</h2>
+<p>Email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw. A screenshot helps. Replies usually go out within two business days.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
