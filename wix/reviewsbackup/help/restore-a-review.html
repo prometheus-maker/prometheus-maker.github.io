@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Restore a review that disappeared (paid plan)</title>
+<meta name="description" content="How restore compares by review id and why a restored review comes back as pending.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> &middot; <a href="../../">Wix apps</a> &middot; <a href="../../reviewsbackup/">Reviews Backup</a></header>
+<p class="mut"><a href="./">All Reviews Backup guides</a> &middot; <a href="../support.html">Support</a></p>
+<h1>Restore a review that disappeared</h1>
+<h2>Who can restore</h2>
+<p>Restore is part of the paid plan. It works from the newest backup, so take a backup before you plan a restore; the list of missing reviews is what restore works from.</p>
+<h2>How it decides</h2>
+<p>Restore compares the newest backup with the live site <b>by review id</b>. Only ids the live site no longer has are re-created, so reviews that still exist are never touched.</p>
+<h2>What comes back</h2>
+<p>The API cannot set a review id, so the restored copy arrives with a new id and starts as <b>pending in moderation</b>, exactly like a new review. Approve it in your store’s review settings.</p>
+<h2>No duplicates</h2>
+<p>Every id it restores is recorded in the app. Pressing restore twice, or pressing it again after a half-finished run, cannot create the same review twice. If you ever see a duplicate, write to us with the review id and the time of the restore.</p>
+<h2>If restore finds nothing</h2>
+<p>The backup you are restoring from did not contain the review, or the review is still on the site. Check the missing list first: restore only re-creates what the live site has lost.</p>
+<p>Still stuck? Email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address, the page or product involved and what you saw. A screenshot helps. Replies usually go out within two business days.</p>
+<p class="mut"><a href="./">All guides</a> &middot; <a href="../support.html">Support</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
