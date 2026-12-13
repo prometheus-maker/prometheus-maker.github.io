@@ -1,0 +1,19 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Test sites only send to test addresses</title>
+<meta name="description" content="Why a send is blocked on a test site and how a live site behaves.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../invoicecc/">Invoice CC: Send to Many</a></header>
+<p class="mut"><a href="./">All Invoice CC: Send to Many guides</a> · <a href="../support.html">Support</a></p>
+<h1>Test sites only send to test addresses</h1>
+<p>A test site is a place to try the app without mailing real people. Invoice CC enforces that on the send itself.</p>
+<h2>What counts as a test address</h2>
+<p>On a test site the app sends only to addresses reserved for testing, such as example.com, example.invalid and similar. Any real address is refused, and the log says so. This happens even if the contact looks correct in Contacts.</p>
+<h2>Try it on a test site</h2>
+<p>Create a contact with an address at example.invalid, add it to a published invoice, and send. The app accepts it and the log records the send. Then try a real address and watch it be refused; that is the guard working.</p>
+<h2>On a live site</h2>
+<p>A live, published site sends to the real addresses on your contacts, up to the plan's limit. The test guard does not apply there.</p>
+<p>If a live site still refuses a real address, check that the site is published and not in trial-only mode, then email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with the site address and the exact message in the log.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
