@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What a backup keeps | Export Portfolio help</title>
+<meta name="description" content="The project fields and items saved in every backup, why images are kept as references and links rather than files, and where the copy is stored.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../portfoliobackup/">Export Portfolio</a></header>
+<p class="mut"><a href="./">All Export Portfolio guides</a> · <a href="../support.html">Support</a></p>
+<h1>What a backup keeps</h1>
+
+<p>A backup is a real copy of the text and references Wix holds for each portfolio project, not a set of links to your live pages.</p>
+<h2>For each project</h2>
+<ul><li>Title, slug and whether it is hidden.</li>
+<li>The description and every detail field (label and text).</li>
+<li>Its collections, by name.</li>
+<li>The cover image reference, its URL and its size.</li>
+<li>The number of items, and each item's title and text.</li>
+<li>Created and updated dates, the project ID and its revision.</li></ul>
+<p>The full record Wix returned is kept as well, so a field you did not see in the table still survives in the backup.</p>
+<h2>Images</h2>
+<p>Images are kept as their Wix file reference and URL, not copied as image files. The backup tells you exactly which image a project used and where it was; it does not give you a second copy of the pixels. If you need the image files themselves, download them from Wix separately.</p>
+<h2>A project deleted in Wix</h2>
+<p>A project deleted after a backup stays inside that backup, because the copy is already saved. The next backup compares with the old one and names the project as missing. The app cannot put a project back into your Portfolio, since Wix's Portfolio API has no restore endpoint; you rebuild it in the editor from the CSV or the JSON, with every word already saved.</p>
+<h2>Very large sites</h2>
+<p>A single backup is capped at 5,000 project rows. Past that, the row is marked “Capped at 5000” in the history. A portfolio site normally comes nowhere near this.</p>
+<h2>Where the copy lives</h2>
+<p>The backups are stored in the app's own storage on Wix and read back when you press CSV or JSON. Nothing is sent by email and nothing leaves Wix until you download a file.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

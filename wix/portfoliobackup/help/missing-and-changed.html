@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>See what changed or went missing | Export Portfolio help</title>
+<meta name="description" content="How each backup is compared with the previous one, what new, missing and changed mean, and what to do when a project disappears from your portfolio.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" style="vertical-align:-4px" width="22" height="22" alt=""> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../portfoliobackup/">Export Portfolio</a></header>
+<p class="mut"><a href="./">All Export Portfolio guides</a> · <a href="../support.html">Support</a></p>
+<h1>See what changed or went missing</h1>
+
+<p>Every backup after the first is compared with the one before it. The history row carries the result, so a quiet change on the site shows up as a number you can act on.</p>
+<h2>The three counts</h2>
+<ul><li><b>New</b>: a project in this backup that was not in the previous one.</li>
+<li><b>Missing</b>: a project in the previous backup that is gone from this one.</li>
+<li><b>Changed</b>: a project still there whose saved fields differ.</li></ul>
+<p>If nothing moved, the row says “No changes since the previous backup.” The first backup is marked as your starting point.</p>
+<h2>The missing project is named</h2>
+<p>When a project is missing, the row also prints the names, such as “Missing since the previous backup: Seasonal Lookbook”. You do not have to open a file to see what left the site.</p>
+<h2>A project was deleted by mistake</h2>
+<p>Open the backup from before the deletion and download its CSV or JSON. The deleted project's title, description, detail fields and item text are all there. Rebuild it in the Portfolio editor from that copy. The app cannot restore it for you: Wix's Portfolio API has no restore endpoint. This is why the first backup matters: a project deleted before it was ever backed up cannot be recovered.</p>
+<h2>On the free plan</h2>
+<p>Only the 5 newest projects are in each backup, so an older project leaving the site cannot show as missing. Premium covers every project, which is what makes the missing list complete. Free also keeps only the 2 most recent backups.</p>
+<h2>A changed count I did not expect</h2>
+<p>Anything that alters a saved field counts: a new description, a changed image reference, a new item, a revised slug. Open the CSV and compare the two backups' rows for the project. If the change was not yours, check who else edits the site and whether another app or a bulk edit touched the Portfolio.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
