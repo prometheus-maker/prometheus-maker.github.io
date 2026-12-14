@@ -21,6 +21,7 @@
 <li>Wait for the install to finish. No further configuration is needed.</li>
 <li>Open the app from the top navigation bar: <b>Apps → Worklog Compliance</b>.</li>
 </ol>
+<figure style="margin:18px 0"><img src="shot-1.png" alt="Worklog Compliance page with week date picker, projects multi-select, roster radio buttons, expected hours field and Scan week button" loading="lazy" style="max-width:100%;height:auto;border:1px solid #e3e3ea;border-radius:10px"><figcaption class="mut">The Worklog Compliance page opened from Apps in the top bar.</figcaption></figure>
 <h2>Run your first scan</h2>
 <ol>
 <li><b>Week.</b> Pick any date in the week you want to check in the date field. The app normalises it to that week's Monday to Sunday.</li>
@@ -31,6 +32,7 @@
 <li>Read the table: one row per person with Mon, Tue, Wed, Thu, Fri, Total hours, Issues (issues touched) and Status: <b>None</b> (0 hours), <b>Partial</b> (below the target) or <b>Full</b> (at or above the target). Rows are ordered None first, then Partial, then Full, each by name.</li>
 <li>Click <b>Export CSV</b> to show the report as CSV text in a read-only box for copying. The header is <code>person,mon,tue,wed,thu,fri,total_hours,issues,status</code>.</li>
 </ol>
+<figure style="margin:18px 0"><img src="shot-2.png" alt="Worklog Compliance after clicking Scan week, showing the selected project and the result message No worklogs in this week" loading="lazy" style="max-width:100%;height:auto;border:1px solid #e3e3ea;border-radius:10px"><figcaption class="mut">After clicking Scan week: the scan ran for the selected project and week, and this test site has no worklogs in that week, so the page says so instead of leaving the table blank.</figcaption></figure>
 <p>Weekend worklogs count in the weekly total but appear in no weekday column. A report is cached per week and project set, so reopening the same selection shows the saved report without rescanning; click <b>Scan week</b> again to refresh it.</p>
 <h2>What you can do with it</h2>
 <ul><li>Roster from project assignees or from a Jira group, up to 500 people</li><li>Monday to Friday hours, weekly total and issues touched per person</li><li>Full, Partial or None against a target you set from 1 to 80 hours</li><li>People with no time listed first, then partial, then full</li><li>Batched scan reading 20 issues per step with progress on the page</li><li>Report cached per week and project set, with CSV export to copy</li><li>Read-only in Jira; all stored data removed on uninstall</li></ul>
