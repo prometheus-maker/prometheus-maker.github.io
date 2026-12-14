@@ -15,8 +15,16 @@
 <h2>Install</h2>
 <p>Where to install it: Jira Cloud, from the Atlassian Marketplace.</p>
 <p>Open <b>Apps → Manage your apps</b> in Jira, choose <b>Find new apps</b>, search for the app name and click <b>Install</b>.</p>
+<h2>Set up Component Ownership Map</h2>
+<ol>
+<li>In Jira, open the project you want to map. You need the <b>Administer Projects</b> permission, which project admins have.</li>
+<li>Open <b>Project settings</b> and choose <b>Component Owners</b> in the project settings sidebar.</li>
+<li>If the page says the project has no components, add them in Jira first under <b>Project settings → Features → Components</b> (in some Jira versions, <b>Project settings → Components</b>). The app reads the project's existing components; it does not create them.</li>
+<li>On the <b>Component Owners</b> page, pick an <b>Owner</b> and optionally a <b>Backup</b> for each component and click <b>Save</b>. Open issue counts are shown for the first 40 components.</li>
+<li>On any issue, the panel on the right side shows the component owner and an <b>Assign to …</b> button when the issue's components share one owner. Auto-assign is switched on per project with the toggle on the settings page.</li>
+</ol>
 <h2>What you can do with it</h2>
-<p>You find it under the panel on the right side of any Jira issue.</p>
+<p>You find it under the project settings page: <b>Project settings → Component Owners</b>.</p>
 <ul><li>Owner and optional backup per component, set in project settings</li><li>Open issue count beside each component, for the first 40</li><li>An issue panel naming the component owner</li><li>One-click Assign to the owner when components agree</li><li>Conflict shown, not guessed, when components have different owners</li><li>Optional auto-assign of new unassigned issues, with the last ten actions listed</li><li>Stored maps removed on uninstall</li></ul>
 <h2>Your data</h2>
 <p>The app runs on Atlassian Forge inside your own site. Settings and any cached results are stored in
