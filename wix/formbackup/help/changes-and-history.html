@@ -1,0 +1,31 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Backup history, the change list and the weekly copy</title>
+<meta name="description" content="Read new, missing and changed submissions, how many backups are kept, and when the weekly copy runs.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Form Backup: Submission Export guides</a> · <a href="../support.html">Support</a></p>
+<h1>Backup history, the change list and the weekly copy</h1>
+<p><b>Backup history</b> lists each kept backup with its date and time in UTC. Every row ends with a line comparing it with the backup before it.</p>
+<h2>Read the change line</h2>
+<ul>
+<li><b>First backup: your starting point.</b> There is nothing earlier to compare with yet.</li>
+<li><b>No changes since the previous backup.</b> The same submission ids and answers.</li>
+<li><b>+N new · −N missing · N changed.</b> A new id appeared, an id from the earlier backup is gone, or the answers of an existing id differ.</li>
+</ul>
+<p>The comparison uses the submission id and a fingerprint of every answer field, so a changed answer shows as changed even when the submitter name is the same.</p>
+<h2>What each row shows</h2>
+<p>The row names the backup time, the number of submissions and the form names, for example <i>2 forms: Contact, Volunteer sign-up</i>. On the Free plan it also names the older submissions that were not included.</p>
+<h2>How many backups are kept</h2>
+<ul>
+<li><b>Free</b>: the 2 most recent backups. When a third backup is saved, the oldest one is removed.</li>
+<li><b>Premium</b>: 12 months of history. Older backups are removed once they pass a year.</li>
+</ul>
+<h2>Weekly automatic copy (Premium)</h2>
+<p>On Premium, a backup marked <b>Automatic</b> is taken the first time you open the dashboard page after seven days have passed since the last automatic copy. Apps on Wix cannot run a timer on their own, so the page is the clock. Open the app once a week to keep the copy going.</p>
+<h2>The plan cannot be read</h2>
+<p>If the page says <b>Could not check your plan</b>, the limits pause for that visit and nothing is lost. Back up as normal and reload the page later.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

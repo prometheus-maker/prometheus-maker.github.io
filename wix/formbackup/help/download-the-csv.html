@@ -1,0 +1,29 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Download a backup as a CSV file</title>
+<meta name="description" content="Press CSV on any kept backup and open the file in Excel or Google Sheets.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Form Backup: Submission Export guides</a> · <a href="../support.html">Support</a></p>
+<h1>Download a backup as a CSV file</h1>
+<p>Every kept backup downloads as one plain CSV file, on both the Free and the Premium plan.</p>
+<h2>Download it</h2>
+<ol>
+<li>Open the app in your dashboard.</li>
+<li>Find the backup in <b>Backup history</b>.</li>
+<li>Press <b>CSV</b> on its row.</li>
+<li>The browser saves a file named <b>form-submissions-backup-YYYY-MM-DD-HHMM.csv</b>. The date and time in the name are UTC.</li>
+</ol>
+<h2>What the file holds</h2>
+<p>The first column is <b>ID</b>, the submission id. After it comes every answer column that any submission in that backup carries, in the order they were first seen, plus the built-in fields Form, Form ID, Status, Created, Updated and Contact ID. Each row is one submission.</p>
+<p>Choices appear as their display names. Multi-choice answers are joined with <i>/</i> or a comma. A file upload answer appears as the file name. A value containing a comma, quote or line break is quoted the usual CSV way.</p>
+<h2>Open it</h2>
+<p>Open the file in Excel, Google Sheets or any spreadsheet program. Use the import step if your spreadsheet asks, and pick comma as the separator.</p>
+<h2>The CSV has fewer rows than my Forms table</h2>
+<p>On the Free plan a backup holds the 50 newest submissions. The backup row names how many older submissions were left out. Premium backs up every submission from every form.</p>
+<h2>If the download fails</h2>
+<p>A message says <i>That backup could not be read back</i>. Press CSV again. If it repeats, write to the support address with your site address and the date of the backup.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
