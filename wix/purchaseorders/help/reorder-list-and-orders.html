@@ -1,0 +1,27 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Work the reorder list and create purchase orders</title>
+<meta name="description" content="How the list counts units on order, how drafts are made and how an order moves from draft to sent.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../purchaseorders/">This app</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Purchase Orders: Reorder guides</a> · <a href="../support.html">Support</a></p>
+<h1>Work the reorder list and create purchase orders</h1>
+<h2>How a product gets onto the reorder list</h2>
+<p>The app reads every product and its stock count from Wix Stores. A product appears when its stock plus the units already on order is below its reorder point. Products with more stock than that stay off the list, and the page says "All stocked up".</p>
+<h2>On order means covered</h2>
+<p>Units on a purchase order that is marked <b>sent</b> and not yet received count as on order. They are added to the stock in the check, so the same product is not ordered twice while a delivery is on its way. Drafts do not count, so a draft you never send does not hide the need.</p>
+<h2>What each row shows</h2>
+<ul><li><b>Product</b>: the name and SKU from your store.</li><li><b>In stock</b>: the stock count in Wix Stores.</li><li><b>On order</b>: units on sent orders not yet received.</li><li><b>Point</b>: the reorder point in use for that product.</li><li><b>Order</b>: the quantity the app suggests.</li><li><b>Supplier</b>: the supplier you picked for that product.</li></ul>
+<h2>Create the purchase orders</h2>
+<p>Press <b>Create purchase orders</b>. The app makes one draft order per supplier that has products on the list, numbered like PO-2026-0001. Each order has the product lines with SKU, quantity, unit cost and a total. Products with no supplier chosen stay on the reorder list; pick a supplier for them and create orders again.</p>
+<p>The number of orders you can create is limited to 5 in total on the free plan. The page shows the remaining count.</p>
+<h2>Send an order</h2>
+<p>Open the <b>Purchase orders</b> tab and find the draft. Press <b>Mark sent</b> when the order goes out to the supplier. The status moves from draft to sent and the quantities start counting as on order.</p>
+<p>To send the order to your supplier, press <b>CSV</b> to download a spreadsheet of the order or <b>Sheet</b> to download a plain text order sheet with the supplier details, lines and totals. Attach either file to an e-mail to the supplier.</p>
+<h2>Order statuses move one way</h2>
+<p>An order goes draft, then sent, then received. The app does not move an order back. If you need to change a sent order, create a new one for the extra units.</p>
+<p>Next: <a href="receive-goods-and-stock.html">receive goods and stock</a>, <a href="premium.html">what Premium adds</a>.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

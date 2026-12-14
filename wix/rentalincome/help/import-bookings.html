@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Import bookings from a CSV file</title>
+<meta name="description" content="Which columns the CSV needs, how dates and amounts are read, and what happens to rows that fail.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../rentalincome/">This app</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Rental Income: Owner P&amp;L guides</a> · <a href="../support.html">Support</a></p>
+<h1>Import bookings from a CSV file</h1>
+<h2>Who can import</h2>
+<p>Booking import is a <b>Premium</b> feature. On the free plan entries are logged by hand. The <b>Import bookings</b> section is on the <b>Books</b> tab under the entry log.</p>
+<h2>Prepare the file</h2>
+<p>Save your bookings as a CSV file with a header row. The file needs one column whose name says date and one whose name says amount. The app looks for these header names, ignoring upper and lower case:</p>
+<ul><li>Date: date, check-in, check in, checkin, start, arrival, booking date, day</li><li>Amount: amount, total, price, total price, gross, income, cost, net</li><li>Guest (optional): guest name, guest, name, customer name, customer</li><li>Nights (optional): nights, n, num nights, number of nights, days</li><li>Note (optional): note, notes, summary, description, status, booking</li></ul>
+<h2>Dates and amounts</h2>
+<p>Dates can be written as 2026-07-31, 31/07/2026 or 31.07.2026. The app reads day first when a date is ambiguous. A row with a date or amount it cannot read is skipped and counted.</p>
+<h2>Run the import</h2>
+<p>Pick the property that the bookings belong to, then press <b>Choose CSV</b> and pick the file. The button changes to <b>Import N rows</b>, showing how many usable rows were found. Press it. Every row is added as an <b>Income</b> entry in the <b>Booking</b> category for that property, with the date, amount and any guest, nights and note from the file.</p>
+<p>After importing, the app reads the rows back and tells you how many were imported and how many were skipped. Check the property was the right one: imported rows go to the property chosen at the time of import.</p>
+<h2>When no rows are found</h2>
+<p>If the app says no rows were found, the file has no date or amount column name it recognises, or the header row is missing. Rename the columns as listed above and try again. If it says none of the rows had a usable date and amount, check the date and amount formats in the file.</p>
+<p>Next: <a href="export-and-annual-report.html">export the year and print the annual report</a>, <a href="premium.html">what Premium adds</a>.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

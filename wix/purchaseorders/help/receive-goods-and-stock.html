@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Receive goods, stock write-back and price changes</title>
+<meta name="description" content="Marking an order received, which products get stock written back, and the Premium price check.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../purchaseorders/">This app</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Purchase Orders: Reorder guides</a> · <a href="../support.html">Support</a></p>
+<h1>Receive goods, stock write-back and price changes</h1>
+<h2>Mark an order received</h2>
+<p>When the delivery arrives, open <b>Purchase orders</b> and press <b>Receive goods</b> on the sent order. On the free plan the button is labelled <b>Receive (Premium)</b>: it marks the order received without touching your store stock and tells you that writing stock back is a Premium feature.</p>
+<h2>What Receive goods does on Premium</h2>
+<p>The app adds the quantity on each line back into the stock of that product in Wix Stores, then marks the order received. Received orders no longer count as on order, so the reorder list is recalculated from the new stock.</p>
+<p>If a product on the order has no inventory item in Wix Stores to write to, the app leaves its stock alone and names the product in the message after receiving. That happens with products whose inventory is not tracked by quantity.</p>
+<h2>Variant products</h2>
+<p>For products with variants, the app writes the line quantity to the inventory item of the product or its first variant. It does not split a quantity across several variants.</p>
+<h2>Price changes</h2>
+<p>On Premium the app remembers the last cost paid for each product. When you receive an order, it compares the cost on the order with the last cost and names any product whose price changed, with the old and new cost. The new cost is then kept for the next comparison.</p>
+<h2>Stock did not change after receiving</h2>
+<p>Check that the product has inventory tracked by quantity in Wix Stores. Products without an inventory item are reported in the message and skipped. If the product is tracked and the count still looks wrong, reload the page and check Wix Stores inventory before writing to support.</p>
+<p>Next: <a href="reorder-list-and-orders.html">work the reorder list and create purchase orders</a>, <a href="premium.html">what Premium adds</a>.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
