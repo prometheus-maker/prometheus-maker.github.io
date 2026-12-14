@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Worklog Compliance: documentation and setup</title>
-<meta name="description" content="One row per person per week with daily hours and a Full, Partial or None status, so the people missing time are visible.">
+<meta name="description" content="Install Worklog Compliance in Jira, choose a week and projects, scan the week, read the compliance table and export CSV.">
 <link rel="canonical" href="https://prometheus-maker.github.io/jira/worklog-compliance/">
 <link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
 </head><body><main>
@@ -14,18 +14,46 @@
 <p>Timesheet reports in Jira show the hours that were logged. The person who logged nothing is absent from every one of them, and the gap surfaces at invoicing time, when the week is already closed.</p><p>Worklog Compliance starts from the roster rather than from the worklogs: the assignees of the projects you pick, or the members of a Jira group. For a chosen week it reads every worklog in those projects and fills one row per person with Monday to Friday hours, the total, the number of issues touched, and a status of Full, Partial or None against a weekly target you enter (between 1 and 80 hours). People with no time are listed first, so the row you need is at the top.</p><p>The scan runs in stages - roster, issues, worklogs - and the page polls it every two seconds, reading 20 issues per step, so a large week does not time out. A roster is capped at 500 people and the project picker lists up to 50 projects. Each issue&#x27;s worklogs are read up to 1000 entries. The report is kept per week and project set and reloads without rescanning; the CSV export shows the text in a read-only box for copying.</p><p>Nothing is written to Jira. The only data stored is the report, its row shards and a display name per account id, and a pre-uninstall function removes all of it.</p>
 <h2>Install</h2>
 <p>Where to install it: Jira Cloud, from the Atlassian Marketplace.</p>
-<p>Open <b>Apps → Manage your apps</b> in Jira, choose <b>Find new apps</b>, search for the app name and click <b>Install</b>.</p>
+<ol>
+<li>Sign in to Jira Cloud as a site admin and open <b>Jira settings → Apps → Manage apps</b>.</li>
+<li>Click <b>Find new apps</b> (or <b>Find apps</b>), search for <b>Worklog Compliance</b> and open its listing.</li>
+<li>Click <b>Install</b> and approve the requested scopes: read Jira work and users (to build the roster and read worklogs) and Forge storage (to keep the report).</li>
+<li>Wait for the install to finish. No further configuration is needed.</li>
+<li>Open the app from the top navigation bar: <b>Apps → Worklog Compliance</b>.</li>
+</ol>
+<h2>Run your first scan</h2>
+<ol>
+<li><b>Week.</b> Pick any date in the week you want to check in the date field. The app normalises it to that week's Monday to Sunday.</li>
+<li><b>Projects.</b> Pick one or more projects in the multi-select list (up to 50 projects are listed).</li>
+<li><b>Roster.</b> Choose <b>Project assignees</b> (every assignee of an issue in the chosen projects) or <b>Group</b> (members of a Jira group; pick the group in the list that appears). A roster is capped at 500 people.</li>
+<li><b>Expected hours.</b> Enter the weekly target between 1 and 80 hours, for example <code>40</code>.</li>
+<li>Click <b>Scan week</b>. A progress line shows <b>Reading worklogs N of M issues...</b> until the scan finishes.</li>
+<li>Read the table: one row per person with Mon, Tue, Wed, Thu, Fri, Total hours, Issues (issues touched) and Status: <b>None</b> (0 hours), <b>Partial</b> (below the target) or <b>Full</b> (at or above the target). Rows are ordered None first, then Partial, then Full, each by name.</li>
+<li>Click <b>Export CSV</b> to show the report as CSV text in a read-only box for copying. The header is <code>person,mon,tue,wed,thu,fri,total_hours,issues,status</code>.</li>
+</ol>
+<p>Weekend worklogs count in the weekly total but appear in no weekday column. A report is cached per week and project set, so reopening the same selection shows the saved report without rescanning; click <b>Scan week</b> again to refresh it.</p>
 <h2>What you can do with it</h2>
-<p>You find it under the Apps menu in the top bar → Worklog Compliance.</p>
 <ul><li>Roster from project assignees or from a Jira group, up to 500 people</li><li>Monday to Friday hours, weekly total and issues touched per person</li><li>Full, Partial or None against a target you set from 1 to 80 hours</li><li>People with no time listed first, then partial, then full</li><li>Batched scan reading 20 issues per step with progress on the page</li><li>Report cached per week and project set, with CSV export to copy</li><li>Read-only in Jira; all stored data removed on uninstall</li></ul>
+<h2>Troubleshooting</h2>
+<ul>
+<li><b>Clicking Scan week does nothing, or shows "Scan failed".</b> Make sure the app is on its latest version, pick at least one project in the Projects list and a valid date in the Week field, and click Scan week again. An error message under the button now names the cause, for example a missing project or an expected hours value outside 1 to 80.</li>
+<li><b>"Pick at least one project."</b> Select at least one project in the Projects multi-select before scanning.</li>
+<li><b>"Enter an expected weekly hour target."</b> Expected hours must be a number from 1 to 80, for example 40.</li>
+<li><b>"Pick a group for the group roster."</b> When Group is selected, choose a group from the list first.</li>
+<li><b>"A scan is already running."</b> Wait for the progress line to finish, or reload the page and scan again.</li>
+<li><b>"No worklogs in this week."</b> Nobody in the roster logged time in that week, or the date is in another week. Pick another date and scan again.</li>
+<li><b>A person is missing from the report.</b> Everyone in the roster is listed, including people with no time; check the roster mode (project assignees or group) and whether the person is assigned to an issue in the chosen projects or is a member of the chosen group.</li>
+<li><b>Still stuck.</b> Write to <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> with the site address, projects, week and what you saw.</li>
+</ul>
 <h2>Your data</h2>
 <p>The app runs on Atlassian Forge inside your own site. Settings and any cached results are stored in
 Forge storage, which belongs to your site; nothing is copied to another service, and nothing is read
 beyond what the app needs to do its job. Removing the app removes what it stored. Details:
 <a href="https://prometheus-maker.github.io/jira/privacy.html">privacy policy</a>.</p>
 <h2>Support</h2>
-<p>Email <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> with the site address, what you expected and what
-happened. I answer within one working day, Monday to Friday, 09:00 to 17:00 CET.</p>
+<p>Email <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> or see the dedicated
+<a href="https://prometheus-maker.github.io/jira/worklog-compliance/support.html">Worklog Compliance support page</a> for response times and what to include.
+Send the site address, what you expected and what happened. We answer within one business day, Monday to Friday, 09:00 to 17:00 CET.</p>
 <p class="mut">This page is the documentation for Worklog Compliance.</p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
