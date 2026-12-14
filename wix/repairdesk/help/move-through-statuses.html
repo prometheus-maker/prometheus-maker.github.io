@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Move a ticket through the status pipeline</title>
+<meta name="description" content="The status buttons on each row, the moves they allow and how to filter the job list by status.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../repairdesk/">Repair Desk</a></header>
+<p class="mut"><a href="./">All Repair Desk guides</a> · <a href="../support.html">Support</a></p>
+<h1>Move a ticket through the status pipeline</h1>
+<h2>The statuses</h2>
+<p>Every ticket carries one status. The dashboard uses these labels and colours:</p>
+<ul>
+<li><b>Intake</b>: the item has been received.</li>
+<li><b>In progress</b>: being repaired.</li>
+<li><b>Waiting for parts</b>: the job waits on a part.</li>
+<li><b>Ready</b>: ready for collection.</li>
+<li><b>Collected</b>: the customer has taken the item. Final.</li>
+<li><b>Cancelled</b>: the job is called off. Final.</li>
+</ul>
+<h2>Move a ticket with one click</h2>
+<p>Each ticket row shows the next steps as buttons. Press a button to save the new status at once. The buttons offered depend on the current status:</p>
+<ul>
+<li><b>Intake</b> offers <b>In progress</b> and <b>Waiting for parts</b>.</li>
+<li><b>In progress</b> offers <b>Waiting for parts</b> and <b>Ready</b>.</li>
+<li><b>Waiting for parts</b> offers <b>In progress</b> and <b>Ready</b>.</li>
+<li><b>Ready</b> offers <b>Collected</b> and <b>In progress</b>, to reopen the job.</li>
+</ul>
+<p><b>Collected</b> and <b>Cancelled</b> have no move buttons; those tickets are finished.</p>
+<h2>If a move does not save</h2>
+<p>A status change is written to your site's data storage when you press the button. If the save fails, a red banner reads "Something went wrong" and the ticket keeps its old status. Press the button again.</p>
+<h2>Filter the list by status</h2>
+<p>Use the filter menu above the job list. <b>Open tickets</b> hides Collected and Cancelled tickets. <b>All tickets</b> shows everything. Pick one status to see only those tickets. The search box works with the filter.</p>
+<h2>The customer status page</h2>
+<p>On Premium, each ticket has a web address the customer can open. The page shows the ticket's current status and your public note, and it follows every move you make here. See <a href="premium.html">what Premium adds</a>.</p>
+<p>Next: <a href="intake-receipt.html">print the intake receipt</a>, <a href="premium.html">what Premium adds</a>.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

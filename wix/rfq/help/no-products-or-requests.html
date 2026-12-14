@@ -1,0 +1,40 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Fix a blank form, missing products and the daily limit</title>
+<meta name="description" content="Why the widget can be blank, why fewer products show than you entered, and what the request limits mean.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../rfq/">RFQ</a></header>
+<p class="mut"><a href="./">All RFQ guides</a> · <a href="../support.html">Support</a></p>
+<h1>Fix a blank form, missing products and the daily limit</h1>
+<h2>The widget is not on my page</h2>
+<p>The form is added in the editor, not built into every page. In the Wix Editor click <b>Add (+)</b>, then <b>App Widgets</b>, then <b>RFQ: Store Quote Requests</b>, and place it where visitors should see it. Press <b>Publish</b> after placing it.</p>
+<h2>The form is blank on my live page</h2>
+<p>The widget hides itself on a live page when no line items of your own are saved. Open the widget's settings panel in the editor, add at least one product with a name and a price above zero, then press <b>Publish</b> and reload the page. Built-in sample rows appear only in the editor, never to visitors.</p>
+<h2>Fewer products show than I entered</h2>
+<p>The free plan shows the first five line items. Rows after the fifth stay in the editor panel, locked with a Premium badge, and are hidden from visitors. On the free plan, one fixed item or a short list of five keeps the form complete. Premium shows up to 20 line items.</p>
+<h2>A visitor says the request did not arrive</h2>
+<p>Open the request list in the dashboard first. Every accepted request is stored there, even when the email notification fails. If the list is empty, the request was not accepted. Common reasons:</p>
+<ul>
+<li>no item was chosen, so the form asked for at least one item;</li>
+<li>the name was shorter than two characters or missing;</li>
+<li>the email address did not look valid;</li>
+<li>the site had reached a request limit, listed below.</li>
+</ul>
+<p>The error message appears next to the send button on the page. Ask the visitor what message they saw.</p>
+<h2>The limits on requests</h2>
+<p>The visitor sees a short message and the request is not stored when a limit is reached.</p>
+<ul>
+<li>Free plan: five quote requests per site per day. The visitor sees "This site has reached its five free quote requests for today. Please email the business instead." The count covers a rolling 24 hours. Premium removes this limit.</li>
+<li>Five requests per email address per day. A visitor who sends more sees "Too many requests right now. Please try again later."</li>
+<li>Twenty requests per minute per site. This stops a burst of repeated sends; the same message shows.</li>
+<li>One hundred requests per day per site. Higher than the free cap and there as a guard for your collection and mailbox. Past it the visitor sees "Too many requests today. Please email the business instead."</li>
+</ul>
+<h2>A request is in the list but the totals look wrong</h2>
+<p>The total is quantity times the price you set for each unit, added across the lines, and it is a guide only. Correct the price in the editor panel, press <b>Publish</b>, and send the visitor your own quote by email. The stored request keeps the prices the visitor saw when they sent it.</p>
+<h2>The plan still shows Free after paying</h2>
+<p>The plan is read each time the dashboard page loads. Reload the page after a short wait. If it still shows Free, write to the support address with your site name.</p>
+<p>Next: <a href="premium.html">what Premium adds</a>, <a href="line-items-and-totals.html">list your products, units and guide totals</a>.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
