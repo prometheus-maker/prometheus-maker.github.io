@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How the 30-day lowest price is worked out</title>
+<meta name="description" content="Where daily price samples come from, the 30-day window, the coverage note, and how a manual lowest price works.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All 30-Day Lowest Price guides</a> · <a href="../support.html">Support</a></p>
+<h1>How the 30-day lowest price is worked out</h1>
+<p>Wix gives no price history to read back, so the app keeps its own log: one row per product per day. The 30-day lowest price is the smallest price in that log for the last 30 days including today.</p>
+<h2>Where the daily prices come from</h2>
+<p>Two things write a price sample. A visit to a product page while the element is on the page records that day's price for that product. Opening the app dashboard records today's price for every tracked product that has no entry for today. At most one row is kept per product per day; a later visit never overwrites it.</p>
+<p>Nothing runs on a schedule. A quiet shop collects fewer samples: the log fills only on days with a product visit or a dashboard visit.</p>
+<h2>The window</h2>
+<p>The window covers today and the 29 days before it. Prices older than that drop out of the lowest price. The dashboard card shows the dates of the window and the day the lowest price was seen.</p>
+<h2>The coverage note</h2>
+<p>When some days in the window have no sample, the product row says how many days are covered. A new install has no history yet; pressing Refresh prices records today again for products that have no entry today.</p>
+<h2>Manual lowest price</h2>
+<p>For a sale that started before you installed the app, type the lowest price you actually charged into the product's Manual lowest price field and press Save. The dashboard marks it manual entry and the line uses it. A manual price can only make the result lower, never higher. Clear the field and press Save to remove it.</p>
+<h2>Copy the line</h2>
+<p>Press Copy line to copy Lowest price in the last 30 days: with the amount and currency, ready to paste beside a sale price anywhere on your site.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
