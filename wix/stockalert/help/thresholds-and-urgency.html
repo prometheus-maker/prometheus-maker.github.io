@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Set thresholds and read urgency and order quantity | Stock Alert Pro: Reorder List help</title>
+<meta name="description" content="Override the threshold for a product, see how Out, Critical and Low are decided, and how the order quantity is worked out.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../stockalert/">Stock Alert Pro</a></header>
+<p class="mut"><a href="./">All Stock Alert Pro guides</a> · <a href="../support.html">Support</a></p>
+<h1>Set thresholds and read urgency and order quantity</h1>
+<p>Each row on the reorder list is judged by its threshold. You can set one number for the whole shop and override it for individual products.</p>
+<h2>Shop default and product overrides</h2>
+<p>The number in the rule row is the shop default. In the table, type a number in the <b>Reorder at</b> box on a product row to give that product its own threshold. The box shows the shop default in grey until you type in it. A typed number wins over the shop default. Press <b>Save rules</b> to keep your changes.</p>
+<h2>How urgency is decided</h2>
+<ul>
+<li><b>Out</b>: stock is 0 or less.</li>
+<li><b>Critical</b>: stock is at or below half the threshold. With a threshold of 10, that means stock of 5 or less.</li>
+<li><b>Low</b>: stock is at or under the threshold but above half of it.</li>
+</ul>
+<p>A product appears in the table when its stock is at or under its threshold.</p>
+<h2>How the order quantity is worked out</h2>
+<p>The Order column brings the shelf back up to twice the threshold: <b>2 × threshold − stock</b>, never below zero. With a threshold of 5, a product at 0 is ordered at 10 and a product at 4 is ordered at 6. Change the threshold and the order quantity follows.</p>
+<h2>The order of the rows</h2>
+<p>Out products come first, then Critical, then Low. Inside the same urgency the product with the lowest stock against its threshold comes first, then the smaller stock, then the product name.</p>
+<h2>The four tiles</h2>
+<p><b>Out of stock</b> and <b>Critical</b> and <b>Low stock</b> count the rows in each group of the current list, and <b>Units to order</b> adds up the Order column.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
