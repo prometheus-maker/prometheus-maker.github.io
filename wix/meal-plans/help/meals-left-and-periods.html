@@ -1,0 +1,38 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How meals left and the plan period work</title>
+<meta name="description" content="Where the dates come from, what counts as a meal and when the balance refills.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../meal-plans/">This app</a></header>
+<p class="mut"><a href="./">All Meal Plans: Restaurant Subs guides</a> · <a href="../support.html">Support</a></p>
+<h1>How meals left and the plan period work</h1>
+<p>The app works out a member's balance from two things: the meals you set for their plan, and the orders the member placed during the current plan period.</p>
+<h2>Where the period comes from</h2>
+<p>The period comes from the member's own order in Pricing Plans.</p>
+<ul>
+<li>When the plan order has a start date and an end date, that span is the period.</li>
+<li>When the plan renews until cancelled, the order has no end date. The app moves the window forward from the start date one month at a time until one covers today. With a weekly plan on Premium the window moves one week at a time.</li>
+<li>When the member has no active plan order, the member has no balance.</li>
+</ul>
+<h2>What counts as a meal</h2>
+<p>The app counts the units on the member's orders from your restaurant catalog placed inside the current period.</p>
+<ul>
+<li>Cancelled and rejected orders do not count.</li>
+<li>Buying a Pricing Plans plan is not counted as a meal.</li>
+<li>Only the orders of that signed-in member are counted.</li>
+</ul>
+<h2>The balance</h2>
+<p>The balance is the meals per period minus the meals used, and never drops below zero. When the next plan period starts, the count starts again from zero with no manual reset.</p>
+<p>The widget shows the member a line such as <b>3 of 10 meals left this period</b>.</p>
+<h2>Meals left looks wrong</h2>
+<ol>
+<li>Check the start date of the member's plan order in Pricing Plans.</li>
+<li>Check that the plan is connected in the dashboard with the right number of meals per period.</li>
+<li>Reload the page so the widget reads the latest count.</li>
+<li>Check the member's orders in the current period, including any test orders.</li>
+</ol>
+<p>If the count still looks wrong, write to the support address with your site address, the member's plan and what you expected.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

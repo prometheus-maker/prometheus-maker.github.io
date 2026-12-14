@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Why a checkout was stopped</title>
+<meta name="description" content="The three messages a member can see and what each one means.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../meal-plans/">This app</a></header>
+<p class="mut"><a href="./">All Meal Plans: Restaurant Subs guides</a> · <a href="../support.html">Support</a></p>
+<h1>Why a checkout was stopped</h1>
+<p>At checkout the app checks the signed-in member's meal balance before the order goes through. When the balance cannot cover the order, Wix stops the checkout and shows the member a short message.</p>
+<h2>The three messages</h2>
+<h3>Your meal plan is not active right now. Renew it or pay for this order normally.</h3>
+<p>The member has no live plan period in Pricing Plans. The plan may have ended, may not have started yet, or the member may never have bought it.</p>
+<h3>You have used all N meals in this plan period. Your balance refills on a date.</h3>
+<p>The member has spent every meal the plan covers in the current period. The message names the day the next period starts.</p>
+<h3>Only N of your M meals are left this period.</h3>
+<p>The cart asks for more meals than the balance still holds. Ask the member to lower the number of covered meals in the order.</p>
+<h2>How the check runs</h2>
+<p>The check runs on your site's server each time a checkout is validated. It reads the member's plan order and the member's orders in the current period. If the check cannot answer in time, the order goes through rather than holding up the till.</p>
+<h2>What to do for the member</h2>
+<ol>
+<li>Open the member's plan in Pricing Plans and check the status and end date.</li>
+<li>Check the meals per period saved for that plan in the Meal Plans dashboard.</li>
+<li>Ask the member to reload the page and order again.</li>
+</ol>
+<h2>See the log (Premium)</h2>
+<p>On Premium the dashboard has a <b>Subscribers and blocked checkouts</b> card. Press <b>Blocked log</b> to see each stopped checkout with the time, the member, the reason and the message the member saw.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
