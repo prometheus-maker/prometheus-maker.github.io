@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What counts as sold and what does not</title>
+<meta name="description" content="Paid orders, canceled orders, units, variants and what data the app can see.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Soldmark: Social Proof Count guides</a> · <a href="../support.html">Support</a></p>
+<h1>What counts as sold and what does not</h1>
+<p>Soldmark counts units of a product in your store orders. The count is the number visitors see, so here is exactly what goes in and what stays out.</p>
+<h2>Which orders count</h2>
+<ul>
+<li>Orders with payment status paid or partly refunded.</li>
+<li>Orders that are not canceled.</li>
+<li>Orders that contain this product, placed inside the chosen time span.</li>
+</ul>
+<p>Unpaid orders, canceled orders and orders without this product are left out. If the same order appears twice in the read, it is counted once.</p>
+<h2>How units are added</h2>
+<p>Each line of the order for this product adds its quantity. An order of 3 of the same product adds 3. Every variant of a product counts toward the same number. When a line has no quantity, it counts as 1.</p>
+<h2>Which date decides the span</h2>
+<p>The order creation date is compared with now. Last 30 days, for example, adds orders created in the last 30 days. Changing a product price or editing the order later does not move its date.</p>
+<h2>What the app can and cannot see</h2>
+<p>The backend asks your store&#x27;s orders endpoint for paid, not canceled orders that hold this product, and returns unit counts per time window. Only the count leaves the backend. No names, addresses, emails or order numbers are sent to the page.</p>
+<h2>How fresh the number is</h2>
+<p>Each page view counts afresh, so a new paid order shows the next time the product page loads. The dashboard table uses the same rules to list your best sellers of the last 30 days and marks each product Show a number or Hidden.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
