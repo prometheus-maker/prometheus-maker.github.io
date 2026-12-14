@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Variants, odd cents, and what the app does not change</title>
+<meta name="description" content="How the second figure is worked out, how variants and 0% VAT behave, and why the app never changes what a customer pays.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Dual Price guides</a> · <a href="../support.html">Support</a></p>
+<h1>Variants, odd cents, and what the app does not change</h1>
+<p>Dual Price prints a second figure next to the price your store already shows. It works from the store price and the VAT rate, using whole cents so the two amounts always agree.</p>
+<h2>How the working-out goes</h2>
+<p>With <b>The store price is gross</b>, the net figure is the price divided by 1 plus the VAT rate. With <b>net (VAT added)</b>, the gross figure is the price times 1 plus the VAT rate. For example at 19%, a gross price of €119.00 shows net €100.00; a net price of €100.00 shows gross €119.00.</p>
+<h2>Rounding for odd cents</h2>
+<p>Some sums land between cents, for example €19.99 net at 19% gives a gross figure with a fraction of a cent. With <b>Exact to the cent</b> the result rounds to the nearest cent. With <b>Up to 0.05</b>, <b>Up to 0.10</b> or <b>Up to 0.50</b> the worked-out figure rounds up to the next step. The store price itself is never changed.</p>
+<h2>Variants</h2>
+<p>When a customer picks a variant on the product page, the line re-reads the price and shows the net and gross figures for that variant. Each variant uses the same site VAT rate and the same labels and rounding.</p>
+<h2>A VAT rate of 0</h2>
+<p>A rate of 0 is allowed. Both figures then read the same amount, which is useful for a store with a zero-rated product. The rate can be anything from 0 to 100.</p>
+<h2>What the app does not change</h2>
+<ul><li><b>The product price</b> in your Wix store: it stays as you entered it.</li><li><b>The cart and checkout</b>: the line is display only and no figure is added to the order.</li><li><b>Tax and invoices</b>: Wix and your tax settings decide those, as before.</li><li><b>Stock, variants and shipping</b>: the app only reads the price to print the line.</li></ul>
+<p>More detail: <a href="labels-rounding-and-order.html">labels, rounding and order</a> and <a href="premium.html">what Premium adds</a>.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

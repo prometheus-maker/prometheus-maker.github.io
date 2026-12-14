@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Add assets, edit them, and log service and repairs</title>
+<meta name="description" content="Every field on the asset form, search and filters, editing and deleting, and the service history with cost and next due date.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Equipment Log guides</a> · <a href="../support.html">Support</a></p>
+<h1>Add assets, edit them, and log service and repairs</h1>
+<p>The register is the table on the app's dashboard page. <b>Add asset</b> at the top right opens the form for a new item, and <b>Edit</b> on a row opens the same form filled in.</p>
+<h2>The asset form</h2>
+<ul><li><b>Name</b>: required, for example <i>Scaffold tower 6 m</i>.</li><li><b>Category</b>: Equipment, Vehicle, IT &amp; AV, Tools, Furniture or Other.</li><li><b>Status</b>: In use, In storage, In repair or Retired.</li><li><b>Serial number</b> and <b>Location</b>: the serial or asset tag and where it lives, such as <i>Yard</i> or <i>Studio 2</i>.</li><li><b>Supplier</b>: where you bought it.</li><li><b>Purchase date</b>, <b>Purchase price</b> and <b>Currency</b>: when and for how much it was bought. Currency is a three-letter code such as USD, EUR or GBP.</li><li><b>Warranty ends</b>: the date the warranty runs out.</li><li><b>Notes</b>: anything worth remembering.</li></ul>
+<p>Dates use the date field's own picker and are stored as YYYY-MM-DD. If a check fails, the form lists the fields to correct, for example a missing name, a warranty end before the purchase date, a price below zero or a currency that is not three letters.</p>
+<h2>Finding an asset</h2>
+<p>The search box matches the name, serial number, location, supplier and notes. The two dropdowns next to it filter by category and by status. <b>All categories</b> and <b>All statuses</b> show everything again. The purchase value tile and the CSV export follow the rows currently shown.</p>
+<h2>Editing and deleting</h2>
+<p><b>Edit</b> on a row opens the form. Change the fields and press <b>Save asset</b>, or <b>Cancel</b> to close it. At the bottom of the edit form, <b>Delete this asset</b> removes the asset and asks you to confirm first; its service history goes with it.</p>
+<h2>Service history</h2>
+<p>On each row, <b>Log service</b> (or <b>History</b> when entries exist) opens the <b>Service history</b> card for that asset. Each entry has:</p>
+<ul><li><b>Date</b>: when the work was done.</li><li><b>Kind</b>: Service, Repair or Inspection.</li><li><b>Cost</b>: what it cost, 0 if nothing.</li><li><b>Note</b>: what was done.</li><li><b>Next due</b>: when the next service should happen. The next due date cannot be before the entry's own date.</li></ul>
+<p>Press <b>Add entry</b> to save it. Entries list newest date first and each can be deleted with <b>Delete</b>. The service due column on the main table uses the earliest next-due date across the asset's entries.</p>
+<p>More detail: <a href="warranty-and-service-flags.html">the warranty and service flags</a> and <a href="premium.html">what Premium adds</a>.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

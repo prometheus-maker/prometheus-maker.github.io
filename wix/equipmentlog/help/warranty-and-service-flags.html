@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What the warranty and service due flags mean</title>
+<meta name="description" content="How the warranty badge and the service due column are decided, and how to fix a flag that looks wrong.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Equipment Log guides</a> · <a href="../support.html">Support</a></p>
+<h1>What the warranty and service due flags mean</h1>
+<p>Two columns on the register warn you before dates pass. Both are worked out from the dates you entered, not set by hand.</p>
+<h2>Warranty badge</h2>
+<p>The <b>Warranty</b> column reads the asset's <b>Warranty ends</b> date:</p>
+<ul><li><b>No date</b>: the warranty end is empty.</li><li><b>Expired</b> (red): the date has passed. The date is printed under the badge.</li><li><b>To 2027-03-14</b> in amber: the date is within 60 days from today.</li><li><b>To 2027-03-14</b> in green: the date is more than 60 days away.</li></ul>
+<h2>Service due column</h2>
+<p>The <b>Service due</b> column takes the earliest <b>Next due</b> date across all of that asset's service entries:</p>
+<ul><li><b>Not scheduled</b>: no entry has a next due date.</li><li><b>Overdue</b> (red): that date has passed. The date is printed under the badge.</li><li><b>2027-02-01</b> in amber: the date is within 60 days from today.</li><li><b>2027-02-01</b> in plain text: the date is more than 60 days away.</li></ul>
+<h2>The two tiles</h2>
+<p><b>SERVICE DUE</b> counts assets that are overdue or due within 60 days, and shows <i>None</i> when there are none. <b>WARRANTY</b> counts assets whose warranty is expired or ends within 60 days, and shows <i>All fine</i> when there are none.</p>
+<h2>A flag looks wrong</h2>
+<p>Correct the date and the flag follows. For warranty, press <b>Edit</b> on the asset and change <b>Warranty ends</b>. For service, open the asset's history and either add a newer entry with its own <b>Next due</b> date or delete the outdated entry. The badge updates as soon as the row is saved.</p>
+<p>More detail: <a href="add-assets-and-service-history.html">adding assets and service history</a> and <a href="premium.html">what Premium adds</a>.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
