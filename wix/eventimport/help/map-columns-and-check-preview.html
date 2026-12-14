@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Map columns and read the preview</title>
+<meta name="description" content="Check the automatic column matching, fix any wrong column and read each row before creating events.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Event Import guides</a> · <a href="../support.html">Support</a></p>
+<h1>Map columns and read the preview</h1>
+<p>After you paste or upload a list, the app matches the headers to event fields and shows a preview before anything is written to Wix.</p>
+<h2>Check the matching</h2>
+<p>The app matches each header by its words. For each column it shows a dropdown with the field it guessed. Open the dropdown to change the field, or pick ignore to leave that column out. The button text updates as you change the mapping.</p>
+<h2>Watch the preview</h2>
+<p>The table shows the first 12 rows of your list with the values that will be created. When there are more rows, a line under the table tells you how many rows in total are in the list.</p>
+<h2>Rows with problems</h2>
+<p>A row is marked with the reason it failed: a missing name, a start date the app cannot read, an end before the start, a name or location that is too long, or a number that is not a number. Rows with problems are not created; fix them in your spreadsheet and read the list again.</p>
+<h2>Rows already on the site</h2>
+<p>A row with the same event name and start time as an event already on your site is marked as already there. These rows are skipped, so reading the same list twice does not create doubles.</p>
+<h2>Create the events</h2>
+<p>Press Create N events at the bottom of the preview. Progress runs as each ready row is created. The summary lists created events, skipped rows and failed rows with Wix's message for any failure, and the results table shows the failures.</p>
+<h2>Download the results</h2>
+<p>Press Download results to save event-import-results.csv. Each row carries its name, start and result: created, already there or the failure reason.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

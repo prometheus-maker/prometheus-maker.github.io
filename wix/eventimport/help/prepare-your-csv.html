@@ -1,0 +1,24 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prepare your CSV file</title>
+<meta name="description" content="Column names, accepted file shapes, dates, field lengths and what happens to capacity and price.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Event Import guides</a> · <a href="../support.html">Support</a></p>
+<h1>Prepare your CSV file</h1>
+<p>Event Import reads a plain CSV list. One row is one event. A simple spreadsheet export works; a few rules keep the preview clean.</p>
+<h2>File shape</h2>
+<p>Use commas, semicolons or tabs between columns. Quoted cells, byte-order marks and Windows line endings are handled. The first row is read as column names and matched to event fields; if there is no header row, the columns are named Column 1, Column 2 and so on.</p>
+<h2>Columns the app knows</h2>
+<p><strong>Event name</strong>, <strong>Start date &amp; time</strong>, <strong>End date &amp; time</strong>, <strong>Location</strong>, <strong>Description</strong>, <strong>Category</strong>, <strong>Capacity</strong>, <strong>Ticket price</strong> and <strong>Image URL</strong>. Any other column can be set to ignore.</p>
+<h2>Dates</h2>
+<p>Write the start and end as a date with a time, such as 2027-03-05 10:00. Dates without a zone are read as the Event time zone chosen at the top of the page. ISO dates, day-first dates, month names and ordinary spreadsheet dates are read. Leave End empty and the event ends two hours after it starts.</p>
+<h2>What a row needs</h2>
+<p>A name, a start date the app can read, and an end that comes after the start. The name can be up to 120 characters, the location up to 50 and the description up to 500. Capacity and price must be numbers when filled in.</p>
+<h2>Capacity and ticket price</h2>
+<p>An imported event is created as an RSVP event, which has no separate capacity or ticket price field. When those columns are filled in, the app writes them into the event's short description as a note, such as Capacity: 80 · Ticket price: 12.</p>
+<h2>Location and image</h2>
+<p>Leave Location empty and the event location is saved as To be announced. Put a full http or https address in Image URL to use it as the event image.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
