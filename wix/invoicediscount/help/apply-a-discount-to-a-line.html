@@ -1,0 +1,37 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Discount one line on an invoice</title>
+<meta name="description" content="Pick the invoice and line, enter a fixed amount or a percentage, name it and apply.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Line Discount: Invoice Items guides</a> · <a href="../support.html">Support</a></p>
+<h1>Discount one line on an invoice</h1>
+<p>The app changes one line of an invoice and leaves every other line at its full price. The original price stays on the invoice: the discount is a separate named amount, not an edited price.</p>
+<h2>The three steps</h2>
+<ol>
+<li><b>Pick an invoice</b> from the list. Draft and published unpaid invoices can be discounted.</li>
+<li><b>Pick a line</b> on that invoice. The line shows its name, quantity and price. On the Free plan only free-text custom lines can be picked; catalog lines need Premium.</li>
+<li><b>Set the discount</b>: choose <b>Fixed amount</b> or <b>Percent</b>, type the value, and type a <b>name</b>. The name is shown on the invoice, so write something the customer should read, such as <i>Goodwill</i> or <i>Damaged box</i>.</li>
+</ol>
+<p>Press <b>Apply discount</b>. The app reads the invoice fresh, writes the discount onto that line and reads the new total back: <i>Saved. Invoice 1042 now totals 90.00 USD.</i></p>
+<h2>Fixed or percentage</h2>
+<ul>
+<li><b>Fixed amount</b> is taken off in the invoice currency. It must be greater than zero and cannot take the line below zero.</li>
+<li><b>Percent</b> is between 0.01 and 100.</li>
+</ul>
+<p>The app shows a preview before you save, for example <i>10% off a 100.00 line: 100.00 to 90.00</i>.</p>
+<h2>Rules the app checks</h2>
+<ul>
+<li>A line can carry at most two discounts, the limit Wix Invoices allows. A third is refused with <i>Wix allows at most two discounts on one line.</i></li>
+<li>A discount cannot take more off the line than the line costs, counting any discounts already there.</li>
+<li>An invoice marked paid, partly paid or overpaid is refused: issue a credit note instead.</li>
+<li>A void invoice is refused.</li>
+<li>An invoice that is publishing right now is refused; wait a few seconds and try again.</li>
+</ul>
+<h2>If saving fails</h2>
+<p>The app retries when the invoice changes at the same moment as your save. If it still fails, reload the invoice list and check the invoice in Wix Invoices before applying again.</p>
+<p>Next: <a href="free-limits-and-catalog-lines.html">free limits and catalog lines</a>, <a href="bulk-apply-and-presets.html">bulk apply and presets</a>.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
