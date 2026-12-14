@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When the app changes prices, and how it puts the list price back</title>
+<meta name="description" content="The scheduled check, Run now, End now, Apply due changes now and the change log.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../programpromo/">This app</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Program Promo: Sale Pricing guides</a> · <a href="../support.html">Support</a></p>
+<h1>When the app changes prices, and how it puts the list price back</h1>
+<p>The app changes a program's price only when a promo is due to start or end, and it writes down every change it makes.</p>
+<h2>The automatic check</h2>
+<p>The app checks your promos every 15 minutes on its own. For each program in a Scheduled promo it works out the sale price and writes it when the start time passes. For each program whose promos have all ended it writes the original list price back. A program already at the right price is skipped, so running the check twice changes nothing the second time.</p>
+<h2>Run now and End now</h2>
+<p>On a Scheduled promo in <b>Your promos</b>, <b>Run now</b> moves the start time to the current moment and applies the sale price at once. On a Live promo, <b>End now</b> sets the end time to now; the next check, or Apply due changes now, writes the list price back. <b>Delete</b> removes the promo. End a live sale with End now and let the list price come back before deleting it.</p>
+<h2>Apply due changes now</h2>
+<p>The button at the top right of the <b>Your promos</b> card runs the same check the automatic job runs, immediately. A message above the page says how many prices were updated, or that every program is already at the right price. Use it when you do not want to wait for the next 15-minute check.</p>
+<h2>The list price it restores</h2>
+<p>When you create a promo, the app saves each program's list price with the promo. The sale price and the restore are both worked out from that saved price. If you edit a program's price on the site during the sale, the restore still puts the saved list price back. To set a new regular price, wait until the sale has ended and restored, or create a fresh promo with the new list price.</p>
+<h2>The change log</h2>
+<p>The <b>What the app changed</b> card lists every price the app wrote: When, Program (with the promo name), Price before and after, and a badge saying Sale on for a sale price or List back for a restored price. Every write happens on the program itself, and Wix publishes the new price without a republish.</p>
+<h2>A price did not change on time</h2>
+<p>Wix can delay or refuse a price write, for example when the program was edited at the same moment. The change log and the notice show what happened. Press <b>Apply due changes now</b> to try again; it reads the program's current revision first. If a program still fails, check that it still exists and has a list price in Online Programs.</p>
+<p>Next: <a href="countdown-ribbon.html">add the countdown ribbon</a>, <a href="premium.html">what Premium adds</a>.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
