@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A member is missing or already marked Invoiced</title>
+<meta name="description" content="Why a plan member is absent from the list, or locked after a run.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Plan Invoices guides</a> · <a href="../support.html">Support</a></p>
+<h1>A member is missing or already marked Invoiced</h1>
+<p>Two things explain almost every missing-member or locked-member question.</p>
+<h2>A member is not on the list</h2>
+<p>The list shows active Pricing Plan orders only. A paused or cancelled plan is not billed by Wix, so the app leaves it out. If a member has just joined, refresh the app. If the member is on a plan but still absent, check the plan order in Wix Pricing Plans: the app follows the order state.</p>
+<h2>A member is marked Invoiced</h2>
+<p>That means the app already billed that member, on that plan, for that period. The row stays locked until the next period starts. The lock is deliberate: a second run, a retry after a crash, or a duplicate plan order can never create a second invoice for one member, plan and period.</p>
+<h2>The amount looks wrong</h2>
+<p>The invoice uses the price on the plan order for the current cycle, in the site currency. If a plan's price changed later, older orders can still carry their own price. Open the invoice from the history row and check the line and amount.</p>
+<h2>No invoice email arrived</h2>
+<p>Open the invoice from the history row and check its status in Wix Invoices. The app sends through the invoice's own send action. Ask the member to check spam. If the invoice shows as sent but did not arrive, email support with the member's name, the date and the invoice number.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
