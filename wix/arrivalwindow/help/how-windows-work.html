@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How arrival windows are calculated</title>
+<meta name="description" content="How the start time and width make a range, how midnight is handled, and what Next arrivals lists.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Arrival Window: Appointments guides</a> · <a href="../support.html">Support</a></p>
+<h1>How arrival windows are calculated</h1>
+<p>The dashboard turns each upcoming booking into a readable range, such as “10:00–12:00”, so you can tell the client when to expect you.</p>
+<h2>The formula</h2>
+<p>The window starts at the booking&#x27;s start time and adds the width of the rule for that service. A booking at 10:00 with a 120-minute rule is 10:00–12:00. A booking at 23:00 with a 120-minute rule ends at 01:00 the next day.</p>
+<h2>The site&#x27;s clock</h2>
+<p>Times use the clock on your booking, so a 10:00 booking is 10:00–12:00 with no time-zone conversion. The app reads the booking&#x27;s own start time.</p>
+<h2>The calendar keeps the exact time</h2>
+<p>A window rule does not move or lengthen an appointment. Wix Bookings still holds the exact start and duration you set in the service. The app only reads bookings and stores its rules in its own collection.</p>
+<h2>One rule per service</h2>
+<p>A rule applies to every booking of that service. A booking whose service has no saved rule shows no window. Save a rule for the service and its bookings follow.</p>
+<h2>Next arrivals</h2>
+<p>The <b>Next arrivals</b> card lists bookings in the next seven days that already have a window, grouped by day. Each line shows the service, the start time and the computed range, for example “10:00–12:00 · Cleaning”.</p>
+<h2>The sample lines at the top</h2>
+<p>Before you save a rule, the app shows what your upcoming bookings would show with the free 2-hour default. When there are no upcoming bookings, it shows a clearly marked example at 10:00 for each real service.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
