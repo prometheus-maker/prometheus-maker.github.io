@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ratings and dates the app reads from your export</title>
+<meta name="description" content="Which rating shapes work, how dates are read, and what counts as an error in the preview.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Guest Reviews: Import guides</a> · <a href="../support.html">Support</a></p>
+<h1>Ratings and dates the app reads from your export</h1>
+<p>The app reads the rating and the date from each row and turns them into a number and a sortable date. Rows it cannot read are shown in the preview with a red badge before anything is saved.</p>
+<h2>Ratings</h2>
+<p>A rating must be between 1 and 5. The app accepts these shapes:</p>
+<ul><li>A plain number: <b>5</b>, <b>4</b>.</li><li>Out of five: <b>5/5</b>, <b>4.5</b>, <b>4,5</b> (a comma counts as a decimal point).</li><li>Stars: <b>★★★★☆</b> counts the filled stars, so this example is 4.</li><li>Words after the number, such as <b>5 stars</b>, are fine.</li></ul>
+<p>A rating of zero, 6 or more, or text with no number, gives the badge rating outside 1–5 or rating not a number. A row with no rating at all gives no rating. All three keep the row out of the import until you fix the value.</p>
+<h2>Dates</h2>
+<p>Dates are kept as the review date and shown under each review as From your listing · followed by the date. The app reads:</p>
+<ul><li>ISO dates: <b>2024-07-12</b>.</li><li>Dates with slashes, dots or dashes: <b>12/07/2024</b> is read day first, which is the usual order in an export. When the day cannot be first, for example <b>7/25/2024</b>, it is read month first.</li><li>Month names: <b>12 July 2024</b>, <b>July 12, 2024</b>.</li><li>A month and year: <b>July 2024</b>, kept as the first day of that month.</li><li>A bare year: <b>2024</b>, kept as 1 January of that year.</li></ul>
+<p>A date the app cannot read is left out of the source line. The review still imports with From your listing on its own.</p>
+<h2>Guest names</h2>
+<p>The guest name is optional. A review saved without one shows as Anonymous guest in the list.</p>
+<h2>Review text</h2>
+<p>A row with no review text gives the badge no review text and is not imported. Spaces and line breaks inside the text are folded to single spaces, and the text is cut to 2,000 characters.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

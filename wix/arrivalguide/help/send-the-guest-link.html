@@ -1,0 +1,23 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Share the guest link and handle link problems</title>
+<meta name="description" content="Copy a guide link, how the token keeps the page private, and what the error messages mean.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Arrival Guide: Check-In Info guides</a> · <a href="../support.html">Support</a></p>
+<h1>Share the guest link and handle link problems</h1>
+<p>Each property guide has its own guest link. In the dashboard list, press Copy guest link on the property row. The link is your site address with ?t= followed by a 12-character token. Paste it into the message you send the guest with their booking details.</p>
+<h2>How privacy works</h2>
+<ul><li>The token is random, 12 characters long, and belongs to one guide.</li><li>The guide data is stored in an app collection that only the app can read, so visitors cannot query it directly.</li><li>A wrong or missing token returns a short message instead of anyone&#x27;s details.</li><li>Your phone field is never rendered on the guest page.</li></ul>
+<h2>What the guest sees on an error</h2>
+<ul><li><b>This link is not complete. Ask your host for the full arrival link.</b>: the ?t= value is missing or not the right shape. Check the link was copied in full.</li><li><b>Please open this page from the arrival link your host sent you.</b>: the page was opened without a valid site context, for example without the token on your published page.</li><li><b>This arrival link is no longer valid. Ask your host for a new one.</b>: no guide has that token. It was deleted, or the guest has an old link from a guide you re-created. Copy the new link from the dashboard.</li><li><b>Could not load the arrival guide. Please try again.</b>: a temporary read failure. Reload the page.</li></ul>
+<h2>If the guide sits on another page</h2>
+<p>Copy guest link builds the link from your home page. If you placed the element on a page with another address, use that page&#x27;s address followed by the same ?t= token.</p>
+<h2>The door code is missing</h2>
+<p>Door code, wifi and the map link are Premium fields. They are stored on the free plan, and they appear on the guest page once the site is on Premium. The guest page notes which ones are hidden.</p>
+<h2>If the link shows a sample</h2>
+<p>The labelled sample guide appears only in the editor canvas. If a guest sees it on the live site, check that the site is published and that the link includes the ?t= part.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
