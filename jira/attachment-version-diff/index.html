@@ -26,6 +26,10 @@
 <li>Edit the page, place the cursor where the diff should appear, and type <code>/attachment</code> or open the macro browser with <b>Insert → View more</b> and choose <b>Attachment Diff</b>.</li>
 <li>Publish the page. The macro shows <b>Attachment diff</b> with a picker listing the page&#x27;s attachments; a page with no attachments shows <b>This page has no attachments.</b></li>
 </ol>
+<figure style="margin:18px 0">
+<img src="https://prometheus-maker.github.io/jira/attachment-version-diff/shots/step-pick-versions.png" alt="The Attachment diff macro on a Confluence page: pick an attachment, choose two versions, click Compare" style="max-width:100%;height:auto;border:1px solid #d6dbe2;border-radius:10px">
+<figcaption class="mut">The macro on a Confluence page: pick the attachment, choose two different versions, then click Compare.</figcaption>
+</figure>
 <h2>How it works</h2>
 <ol>
 <li>Open the attachment picker and choose a file. Each row shows the file name, its current version and whether its format can be diffed. Unsupported files are marked <b>unsupported</b> and show a message explaining why.</li>
@@ -35,6 +39,10 @@
 <li>Repeat a comparison within ten minutes and the result comes from the cache, marked <b>Cached result</b>, without downloading the files again. To clear the cache and list attachments fresh, reload the macro or edit the page.</li>
 <li>To switch files, choose another attachment from the picker; the version lists and any previous result reset.</li>
 </ol>
+<figure style="margin:18px 0">
+<img src="https://prometheus-maker.github.io/jira/attachment-version-diff/shots/step-read-diff.png" alt="Annotated diff result: line counts, From and To line numbers, removed lines marked minus and added lines marked plus" style="max-width:100%;height:auto;border:1px solid #d6dbe2;border-radius:10px">
+<figcaption class="mut">The result: added and removed line counts, From/To line numbers, minus for removed lines and plus for added lines.</figcaption>
+</figure>
 <h2>Supported files and limits</h2>
 <ul>
 <li>Diffable formats: <code>.txt .md .csv .tsv .json .log .xml .yaml .yml .docx</code>. Word documents are compared as their paragraph text.</li>
@@ -56,7 +64,7 @@ beyond what the app needs to do its job. Removing the app removes what it stored
 <a href="https://prometheus-maker.github.io/jira/privacy.html">privacy policy</a>.</p>
 <h2>Support</h2>
 <p>Email <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> or see the
-<a href="https://prometheus-maker.github.io/jira/support.html">support page</a> for what to include and how quickly a reply comes.
+<a href="https://prometheus-maker.github.io/jira/attachment-version-diff/support.html">Attachment Version Diff support page</a> for what to include and how quickly a reply comes.
 Send the site address, what you expected and what happened. We answer within one business day, Monday to Friday, 09:00 to 17:00 CET.</p>
 <p class="mut">This page is the documentation for Attachment Version Diff.</p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
