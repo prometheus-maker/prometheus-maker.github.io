@@ -1,0 +1,22 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What is in a Bookings Backup ZIP</title>
+<meta name="description" content="The bookings file, the Premium clients file, every column, and what the app does not read.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Bookings Backup guides</a> · <a href="../support.html">Support</a></p>
+<h1>What is in a Bookings Backup ZIP</h1>
+<p>Every backup is a dated snapshot kept in your site. Press ZIP on a backup row to download it. The ZIP holds one or two CSV files that open in any spreadsheet.</p>
+<h2>bookings.csv</h2>
+<p>One row per booking, on every plan. The columns are:</p>
+<ul><li><b>Booking id</b>: the booking&#x27;s reference in Wix Bookings.</li><li><b>Service</b>: the service or session booked.</li><li><b>Start</b> and <b>end</b>: the date and time, with the <b>time zone</b> and <b>duration</b>.</li><li><b>Status</b> and <b>payment status</b>: for example booked or cancelled, paid or unpaid, plus the payment option.</li><li><b>Staff</b> and <b>location</b>: who runs the session and where it is.</li><li><b>Participants</b>: how many people the booking is for.</li><li><b>First name</b>, <b>last name</b>, <b>e-mail</b>, <b>phone</b>: the client&#x27;s details from the booking.</li><li><b>Created</b> and <b>updated</b>: the booking timestamps.</li></ul>
+<h2>clients.csv (Premium only)</h2>
+<p>One row per client, built from the bookings that name them. It lists name, e-mail, phone, number of bookings, first and last booking, upcoming bookings and cancelled bookings. Clients are grouped by e-mail, or by name when there is no e-mail. They are derived from bookings, so the app never needs a separate contacts read.</p>
+<h2>What is not in the ZIP</h2>
+<ul><li><b>Booking-form answers</b>: Wix refuses the form-submissions read for apps, so the app does not promise them.</li><li><b>Payment amounts</b>: the bookings read exposes the payment status and payment option, not the order total. The CSV records those fields as they are instead of inventing an amount.</li><li><b>A restore button</b>: Wix Bookings cannot re-create a deleted or cancelled booking as it was, and a re-created booking would notify participants and duplicate payments. The backup keeps the record.</li></ul>
+<h2>The change list</h2>
+<p>After each save the app compares the new snapshot with the one before it. It notes how many bookings are new, missing or changed. The first backup has nothing to compare against yet.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
