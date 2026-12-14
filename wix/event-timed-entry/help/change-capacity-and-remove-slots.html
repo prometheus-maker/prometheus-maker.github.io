@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Change the places in a slot or remove a slot</title>
+<meta name="description" content="Read the Places, Sold and Left columns, save a new capacity, remove a window and its ticket type, and understand how spots left are counted.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Timed Entry guides</a> · <a href="../support.html">Support</a></p>
+<h1>Change the places in a slot or remove a slot</h1>
+<p>Once slots exist on an event, the <b>Slots on this event</b> card lists them earliest first. Every change is saved to Wix and read back, so the table always matches what Wix stores.</p>
+<h2>Reading the table</h2>
+<p>The card subtitle says <i>Places left come from Wix after every change. Sold is capacity minus left.</i> The columns are:</p>
+<ul><li><b>Slot</b>: the window, without the word Arrival, for example 10:00–10:30.</li><li><b>Places</b>: the capacity you set for the slot.</li><li><b>Sold</b>: capacity minus the places left that Wix reports.</li><li><b>Left</b>: the live unsold count from Wix, shown in red at 0 and green otherwise.</li><li><b>Door list</b>: opens the guests for that window (Premium, see <a href="door-list-and-check-in.html">door list and check-in</a>).</li><li><b>Change capacity</b>: a number box and <b>Save</b> for that row.</li><li><b>Remove</b>: deletes the slot.</li></ul>
+<h2>Change a slot&#x27;s capacity</h2>
+<p>Type the new number of places (1 to 500) in the <b>Change capacity</b> box on that row and press <b>Save</b>. The app writes the new limit to the slot&#x27;s ticket type in Wix and reads the slot back. A note confirms <i>…: capacity now 24, read back from Wix.</i> The table updates with the new Places and Left. Raising capacity adds places immediately; lowering it below the number already sold is not a way to cancel tickets already bought in Wix Events.</p>
+<h2>Remove a slot</h2>
+<p>Press <b>Remove</b> on the row. The app deletes that slot and its ticket type from the event and reads the list back. A note confirms the slot was removed. Tickets already sold under that ticket type stay in Wix Events orders; if you need to cancel a window, check its orders in Wix Events first.</p>
+<h2>Add more slots later</h2>
+<p>To add another window on the same event, set the form fields again and press <b>Generate slots</b>. Windows that already exist are left as they are and only the new ones are created, so you can extend an afternoon into the evening without touching the morning slots. The note after saving says how many slots Wix now has and how many are new, for example <i>Saved. Wix now has 6 arrival slots on this event (2 new).</i></p>
+<h2>Why spots left change in the table</h2>
+<p>Spots left are the unsold count of the slot&#x27;s ticket type in Wix Events. A guest who buys the arrival ticket at the event&#x27;s normal checkout lowers it, and the table shows the same number Wix keeps. The widget on your page reads the same count. See <a href="guests-pick-a-window.html">what guests see</a>.</p>
+<h2>If a change does not save</h2>
+<p>The app shows a red message under the form, for example <i>Could not save the capacity.</i> or <i>Could not remove the slot.</i>, with the reason when Wix gives one. Reload the dashboard page to re-read the slots from Wix, then try again. If it keeps failing, write to <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address, the event name and the slot time.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

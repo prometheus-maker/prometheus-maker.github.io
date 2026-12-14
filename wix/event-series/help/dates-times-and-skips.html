@@ -1,0 +1,26 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dates, time zones and free-plan limits</title>
+<meta name="description" content="How local times survive daylight saving, how skipped dates and month patterns work, why an event is missing from the list, and the free limits.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Event Series guides</a> · <a href="../support.html">Support</a></p>
+<h1>Dates, time zones and free-plan limits</h1>
+<p>Event Series works with calendar dates and the event&#x27;s own time zone. A few rules explain the dates you get back.</p>
+<h2>Local time across daylight saving</h2>
+<p>Each copy is placed on its new date at the same local start time and length in the time zone of the original event. A class at 10:00 in <i>Europe/Berlin</i> stays at 10:00 in summer and winter, even when a date falls on the night the clocks change. The preview above the date list names the schedule and the time zone used, for example <i>Every week on Wednesday, 10:00 Europe/Berlin</i>. If a time looks shifted, check the time zone set on the original event in Wix Events.</p>
+<h2>The original date is never repeated</h2>
+<p>A schedule only creates dates after the original event&#x27;s date. Picking a weekly pattern on an event that already happened starts from the event&#x27;s own date forward, so the past dates in the schedule before today are still listed as new dates unless you skip them or start from a later event. Check the preview before pressing the create button and untick dates you do not want.</p>
+<h2>Skipped dates</h2>
+<p>Type skipped dates in YYYY-MM-DD form separated by commas. A skipped date does not count towards <b>New dates</b> when you end by a count; the schedule simply moves on to the next date. Skipped dates are also left out when you end by a last date.</p>
+<h2>Monthly patterns and short months</h2>
+<p>A monthly-on-day pattern on the 31st skips months that have fewer than 31 days. A monthly-on-the-same-weekday pattern uses the first, second, third, fourth or last such weekday of each month, so it lands once in every month.</p>
+<h2>Why an event is not in the list</h2>
+<ul><li><b>It ended or was canceled</b>: the list shows upcoming and draft events only.</li><li><b>Its date is to be decided</b>: an event with no date cannot be repeated on a schedule and is left out.</li><li><b>It is on another site</b>: the app reads events from the site you opened it from.</li><li><b>The Events permission is missing</b>: the app asks for Manage Events and draft event access; a failure message says when it is missing.</li></ul>
+<h2>Free-plan limits and how to work within them</h2>
+<p>On the free plan you can repeat an event up to <b>6</b> new dates per run and edit, cancel or delete up to <b>10</b> events at once. When your selection or date list is over the limit the page shows an upgrade panel and the create or apply button stays off. To stay on the free plan, repeat the same event again from the last date or with a second run for the remaining dates, and split a large edit into groups of 10. <a href="premium.html">Premium</a> raises the repeat limit to 200 dates per run and lifts the edit limit.</p>
+<h2>When some events fail</h2>
+<p>The app lists each date or event that failed and the reason. Common causes are a permission or a temporary Wix error. Nothing else is changed for a failed item; fix the cause if one is listed and run the same action again for just those.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>

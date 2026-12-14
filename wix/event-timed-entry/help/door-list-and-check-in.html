@@ -1,0 +1,25 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Door list, CSV download and check-in by slot</title>
+<meta name="description" content="Open the door list for an arrival window, check guests in or undo it, and download the door list as a CSV file for door staff.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Timed Entry guides</a> · <a href="../support.html">Support</a></p>
+<h1>Door list, CSV download and check-in by slot</h1>
+<p>On the Premium plan every arrival window has its own door list. It shows the guests who chose that window, lets you check them in as they arrive, and downloads as a CSV file for the door.</p>
+<h2>Open a door list</h2>
+<p>In the <b>Slots on this event</b> table press <b>Door list</b> on the row for the window. The <b>Door list: 10:00–10:30</b> card opens below the table. If nobody has picked that window yet it says <i>No tickets for this slot yet.</i> and names the window.</p>
+<h2>What the list shows</h2>
+<p>The list shows every ticket sold for that window&#x27;s ticket type, sorted by guest name and ticket number. The columns are <b>Guest</b>, <b>Ticket</b>, <b>Order</b> and <b>Checked in</b>, with <i>Yes</i> or <i>No</i> and a button at the end of each row. Above the table a count reads for example <i>2 tickets; 0 checked in.</i></p>
+<h2>Check a guest in, or undo it</h2>
+<p>Press <b>Check in</b> on the guest&#x27;s row as they arrive. The app saves the check-in to Wix Events, reads the list back, and the row changes to <b>Yes</b> with the button reading <b>Undo check-in</b>. Press <b>Undo check-in</b> to reverse a mistake; the row goes back to <b>No</b>. Wix Events keeps the same check-in state, so it matches what the app shows.</p>
+<h2>Download the CSV</h2>
+<p>Press <b>Download CSV</b> to save a file for the whole window. The file is named after the window, for example <i>door-list-arrival-10-00-10-30.csv</i>. It has one header row and one row per ticket:</p>
+<p><b>Name, Ticket number, Order number, Ticket type, Checked in</b></p>
+<p>The <b>Checked in</b> column uses <i>yes</i> or <i>no</i>. Names with commas or quotes are quoted so the columns line up. The file starts with a UTF-8 marker so spreadsheet apps open accented names correctly. A note confirms the download and how many guests it holds.</p>
+<h2>On the free plan</h2>
+<p>CSV door lists and check-in by window are Premium. On the free plan the door list card shows an upgrade panel instead, and no door list data is returned.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address, the event and the window time.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
