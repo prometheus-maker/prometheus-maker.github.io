@@ -1,0 +1,20 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Where the barcode on each label comes from</title>
+<meta name="description" content="The app uses the product's own EAN-13 or UPC-A barcode when valid, and draws a Code 128 from the SKU otherwise.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Shelf Labels guides</a> · <a href="../support.html">Support</a></p>
+<h1>Where the barcode on each label comes from</h1>
+<p>Each printed label carries a barcode. The app does not invent a product code; it uses what you saved in Wix Stores.</p>
+<h2>EAN-13 and UPC-A from the product</h2>
+<p>When the barcode saved on the product or variant is a valid EAN-13 or UPC-A, the app prints that barcode. Valid means the right length and a correct check digit. The small line under each product row on the dashboard names the format it found.</p>
+<h2>Code 128 from the SKU</h2>
+<p>When the saved barcode is missing or is not a valid EAN-13 or UPC-A, the app draws a Code 128 from the SKU. If the row has no SKU either, it uses the Wix product id. The dashboard line says "Code 128 from SKU", "from barcode" or "from id" so you can see which one was used.</p>
+<h2>Variants</h2>
+<p>Each variant with its own price or SKU becomes its own row. Its barcode comes from that variant first, so two sizes of the same shirt can carry different codes.</p>
+<h2>Check a label before a big print run</h2>
+<p>Print one sheet and scan a label with your till or a scanner app. If the scanner reads a Code 128 where you expected EAN-13, correct the barcode on the product in Wix Stores and build the sheet again.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
