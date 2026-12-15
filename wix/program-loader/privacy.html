@@ -5,23 +5,29 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Program Loader</h1>
-<p>Effective date: 2026-12-11</p>
+<p>Effective date: 2026-12-15</p>
 <p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
 <p>Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the Program Loader app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
 <p>The app is a page in your Wix dashboard. It reads a spreadsheet file you choose (or rows you paste) and creates an online program from it: sections, steps and quizzes. It can also read an existing program and save it as a file on your computer.</p>
+<p>On the Renewals &amp; Verification plan it also keeps a certificate list you give it (learner, email, program, issue date, optional expiry), works out when each certificate expires, lists who is due to renew, makes a due-list file, sends renewal emails when you press the button, and publishes a check page for a certificate number. The check page shows only what you choose to show.</p>
 <h2>Data the app reads</h2>
 <ul>
 <li>The file or pasted rows you load: read in your browser to build the preview and the program. The file itself is not uploaded anywhere.</li>
 <li>Your site&#x27;s online programs: titles, descriptions, sections, steps, quiz questions, answers and feedback, read when you export a program, pick one to add to, or open a program report, and written when you build a program.</li>
 <li>Participants and their quiz results: names, email addresses, each learner&#x27;s latest quiz score and pass status, and the latest quiz submissions (for the hardest-questions list on Exam analytics), read only when you open the Exam analytics or Academy report tab.</li>
 <li>An import log: for each import, the date, the program&#x27;s name and ID, and how many items were saved, stored in a collection on your own site. It counts the free plan&#x27;s monthly import and is shown to Premium users.</li>
-<li>Plan status: checked in the app&#x27;s Wix-hosted function, the only server-side part of the app. That function reads only whether your site is on the free or a paid plan; it never receives your programs, participants or answers.</li>
+<li>The certificate list for renewals: learner name, email, program, issue date and any expiry you set, plus one validity-in-months rule per program, an optional re-enrol link and the name setting for the public page. This is stored in the same collection on your own site, in one row reserved for it.</li>
+<li>Renewal emails: when you press &quot;Email these learners&quot;, the app sends one transactional email per chosen learner through Wix Email Transmissions, to the addresses in your certificate list. The email carries the learner&#x27;s name, the program, the issue and expiry dates, and your site&#x27;s name and address. Nothing is sent automatically.</li>
+<li>The public check page: a page on the app&#x27;s hosting address that answers a certificate number with the holder&#x27;s display name (as you configured it: full name, first name and surname initial, or no name), the program, the issue and expiry dates, and whether the certificate is valid today. It never shows email addresses, scores, the certificate list or any other learner. The page is marked noindex and is not linked from anywhere; only an exact certificate number opens it.</li>
+<li>Plan status: checked in the app&#x27;s Wix-hosted function, which reads whether your site is on the free or a paid plan. The app also counts anonymous usage events (an event name and a short hash of the app instance id, nothing else) and sends them to the developer&#x27;s counters service; this contains no personal data.</li>
 <li>Browser settings: whether you closed the intro and review boxes, and a copy of the import log, kept in your browser&#x27;s local storage.</li>
 </ul>
 <h2>Where the data goes</h2>
-<p>Everything above is read and written through Wix&#x27;s own APIs with your own Wix auth, while the page is open. The developer never receives, stores or sees your files, programs, participants or answers, and nothing is shared with anyone else.</p>
+<p>Everything is read and written through Wix&#x27;s own APIs. Two small routes run on the app&#x27;s own hosting address on Wix, and nowhere else: one sends the renewal emails you ask for, using Wix Email Transmissions; one answers the public check page for a certificate number, reading your saved certificate list from your own site. The developer has no separate server, never receives, stores or sees your files, program content, participants, answers, certificate list or the addresses you email, and nothing is shared with anyone else. The only outside service involved is Wix itself, which hosts the app and delivers the email.</p>
+<h2>Site visitors</h2>
+<p>Certificate holders who open a check link see only the facts the issuer chose to publish for that certificate. Renewal emails come from Wix on the site&#x27;s behalf (sender name = the site&#x27;s name), with the learner as the only recipient; there is no CC or BCC. A holder who does not want the email can ignore it; the app sends nothing unless the site owner presses send.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <h2>Contact</h2>
