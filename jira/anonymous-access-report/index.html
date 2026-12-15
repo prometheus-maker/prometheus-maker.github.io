@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Anonymous Access Report: documentation and setup</title>
-<meta name="description" content="Two report pages that find where anonymous or &quot;Anyone&quot; holders have been granted access, with a severity per finding.">
+<meta name="description" content="Install Anonymous Access Report in Jira and Confluence, scan permission schemes and spaces for anonymous access, read the severity table and fix what it finds.">
 <link rel="canonical" href="https://prometheus-maker.github.io/jira/anonymous-access-report/">
 <link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
 </head><body><main>
@@ -11,21 +11,63 @@
 <p class="mut">Every Jira permission scheme and Confluence space open to visitors.</p>
 <p>Two report pages that find where anonymous or &quot;Anyone&quot; holders have been granted access, with a severity per finding.</p>
 <h2>What it does</h2>
-<p>Anonymous access is granted once, for a public help centre or a marketing page, and then quietly stays in place for years. Finding it later means walking permission schemes one grant at a time in Jira, and spaces one at a time in Confluence, hoping to spot the one row that says Anyone.</p><p>Anonymous Access Report is a pair of pages, one in Jira and one in Confluence. In Jira it reads every permission scheme and reports each one that grants anything to an anonymous holder - the anyone holder, the Anyone group, or the anonymous user - listing which of eight tracked permissions are exposed. In Confluence it reads the space list and flags every space whose read permission allows anonymous access, including whether unlicensed access is allowed.</p><p>Findings carry a severity so the urgent ones come first: schemes that grant browse, edit or delete issues are high, create, comment, assign or manage watchers are medium, and anything else low; a Confluence space readable by anonymous visitors is always high. The list is filterable by severity, and each row links to the scheme administration page or the space.</p><p>A Jira scan needs the Administer Jira permission and a Confluence scan needs Confluence administrator rights; without them the page says so rather than showing an empty report. Confluence scans read up to 1000 spaces. The last result per product is kept so the page can be reopened without rescanning. Both pages are read-only - no permission or space setting is changed.</p>
+<p>Anonymous access is granted once, for a public help centre or a marketing page, and then quietly stays in place for years. Finding it later means walking permission schemes one grant at a time in Jira, and spaces one at a time in Confluence, hoping to spot the one row that says Anyone.</p><p>Anonymous Access Report is a pair of pages, one in Jira and one in Confluence. In Jira it reads every permission scheme and reports each one that grants anything to an anonymous holder - the anyone holder, the Anyone group, or the anonymous user - listing which of eight tracked permissions are exposed. In Confluence it reads the space list and flags every space whose read permission allows anonymous access, including the access class that grants it.</p><p>Findings carry a severity so the urgent ones come first: schemes that grant browse, edit or delete issues are high, create, comment, assign or manage watchers are medium, and anything else low; a Confluence space readable by anonymous visitors is always high. The list is filterable by severity, and each row links to the scheme administration page or the space.</p><p>A Jira scan needs the Administer Jira permission and a Confluence scan needs Confluence administrator rights; without them the page says so rather than showing an empty report. Confluence scans read up to 300 spaces. The last result per product is kept so the page can be reopened without rescanning. Both pages are read-only - no permission or space setting is changed.</p>
 <h2>Install</h2>
-<p>Where to install it: Confluence Cloud, from the Atlassian Marketplace.</p>
-<p>Open <b>Confluence settings → Apps → Find new apps</b>, search for the app name and click <b>Install</b>. After that the macro is available in the macro browser when you edit a page.</p>
+<p>Where to install it: Jira Cloud and Confluence Cloud, from the Atlassian Marketplace.</p>
+<h3>In Jira</h3>
+<ol>
+<li>Sign in to Jira Cloud as a site admin and open <b>Jira settings → Apps → Manage apps</b>.</li>
+<li>Click <b>Find new apps</b> (or <b>Find apps</b>), search for <b>Anonymous Access Report</b> and open its listing.</li>
+<li>Click <b>Install</b> and approve the requested scopes: Administer Jira and read Jira work (to read permission schemes and check your admin rights), read Confluence space summaries and spaces (for the Confluence page), and Forge storage (to keep the last report).</li>
+<li>Wait for the install to finish. No further configuration is needed.</li>
+<li>Open the page from the top navigation bar: <b>Apps → Anonymous Access Report → Anonymous Access (Jira)</b>.</li>
+</ol>
+<h3>In Confluence</h3>
+<ol>
+<li>Sign in to Confluence Cloud as a site admin and open <b>Confluence settings → Apps → Manage apps</b>.</li>
+<li>Click <b>Find new apps</b>, search for <b>Anonymous Access Report</b> and click <b>Install</b>, approving the same scopes.</li>
+<li>Open the page from the top navigation bar: <b>Apps → Anonymous Access Report → Anonymous Access (Confluence)</b>.</li>
+</ol>
+<h2>Run your first scan</h2>
+<ol>
+<li><b>Open the report page.</b> The page shows the heading <b>Anonymous Access Report</b>, a <b>Scan</b> button and three severity filter buttons: <b>High</b>, <b>Medium</b> and <b>Low</b>. Before the first scan it says <b>No report yet. Press Scan to read space permissions.</b></li>
+<li><b>Click Scan.</b> The app reads the configuration of the product you are in: in Jira every permission scheme and its grants, in Confluence every space and its space permissions. Nothing is changed in either product.</li>
+<li><b>Read the result line.</b> After a successful scan the page shows <b>Scanned &lt;n&gt; spaces; &lt;m&gt; expose data to anonymous visitors.</b> and, when findings exist, <b>&lt;m&gt; resources expose data to anonymous visitors</b>. When nothing was found it shows <b>No anonymous access found.</b></li>
+<li><b>Read the table.</b> Each finding is one row with four columns: <b>Resource</b> (the permission scheme name or Confluence space name), <b>Detail</b> (for Jira <code>Permission scheme</code>; for Confluence <code>Space key KEY, status current, access class ...</code>), <b>Severity</b> (a High, Medium or Low lozenge) and <b>Permissions</b> (the permission keys involved, for example <code>BROWSE_PROJECTS, ADD_COMMENTS</code>, or <code>read</code> for a space). Rows are sorted by severity, high first, then by resource name.</li>
+<li><b>Filter the list.</b> Click <b>High</b>, <b>Medium</b> or <b>Low</b> to switch a severity on or off; the table shows only the severities that are switched on. All three are on when the page opens.</li>
+<li><b>Come back later.</b> The last report per product is kept in Forge storage. Reopening the page shows the saved table with its <b>Last scanned &lt;date&gt;</b> line and no rescan happens until you click <b>Scan</b> again.</li>
+</ol>
+<figure style="margin:18px 0"><img src="shot-1.png" alt="Anonymous Access Report page in Confluence with the heading, Scan button and High, Medium and Low severity filter buttons" loading="lazy" style="max-width:100%;height:auto;border:1px solid #e3e3ea;border-radius:10px"><figcaption class="mut">The Confluence report page opened from Apps in the top bar: heading, Scan button and the High, Medium and Low severity filters. No anonymous access was found on this test site.</figcaption></figure>
+<figure style="margin:18px 0"><img src="shot-2.png" alt="Confluence report page after clicking Scan, showing the summary line Scanned 14 spaces; 0 expose data to anonymous visitors, the text No anonymous access found and the Last scanned line" loading="lazy" style="max-width:100%;height:auto;border:1px solid #e3e3ea;border-radius:10px"><figcaption class="mut">After clicking Scan: the page reports how many spaces were read, how many expose data to anonymous visitors, and when the scan ran. Spaces with anonymous read access appear in the table below with severity High.</figcaption></figure>
+<h2>How severity is decided</h2>
+<ul>
+<li><b>Jira - High:</b> the scheme grants any of <code>BROWSE_PROJECTS</code>, <code>EDIT_ISSUES</code> or <code>DELETE_ISSUES</code> to an anonymous holder.</li>
+<li><b>Jira - Medium:</b> no high permission, but the scheme grants any of <code>CREATE_ISSUES</code>, <code>ADD_COMMENTS</code>, <code>ASSIGN_ISSUES</code> or <code>MANAGE_WATCHERS</code> to an anonymous holder.</li>
+<li><b>Jira - Low:</b> any other grant from the tracked permissions, such as <code>TRANSITION_ISSUES</code> alone, to an anonymous holder.</li>
+<li><b>Confluence - High:</b> the space has a read permission entry for anonymous access. The Detail column names the space key, its status and the access class that grants the access.</li>
+</ul>
+<p>A Jira scheme is reported when it has a grant to the <code>anyone</code> holder, to the group named <code>Anyone</code>, or to the user named <code>anonymous</code>. Schemes with no such grant are not listed and count as clean.</p>
 <h2>What you can do with it</h2>
-<p>You find it under the Apps menu in the top bar → Anonymous Access Report.</p>
 <ul><li>A Jira page scanning every permission scheme for anonymous grants</li><li>Eight tracked Jira permissions, with high, medium and low severity</li><li>A Confluence page flagging every space readable by anonymous visitors</li><li>Unlicensed anonymous access called out separately</li><li>Filter the findings by severity</li><li>Rows link to the scheme administration page or the space</li><li>Last report kept per product; nothing is changed in either product</li></ul>
+<h2>Troubleshooting</h2>
+<ul>
+<li><b>Jira shows &quot;You need the Administer Jira permission to read permission schemes.&quot;</b> Ask a Jira administrator to open the page, or grant your account the Administer Jira global permission, then click Scan again. A scan without that permission shows this message instead of a report.</li>
+<li><b>A Jira scan shows an error beginning &quot;Jira returned 403&quot;.</b> The signed-in account cannot read permission schemes. Sign in with a Jira administrator account and click Scan again.</li>
+<li><b>Confluence shows &quot;Confluence returned 403. You need Confluence administrator rights to read space permissions.&quot;</b> Open the page as a Confluence administrator. The previous report stays visible until a scan succeeds.</li>
+<li><b>Confluence shows &quot;Confluence returned ... The space list could not be read.&quot;</b> The space list request did not finish. Reload the page and click Scan again; if it repeats, write to support with the site address and the exact message.</li>
+<li><b>A Confluence space is missing from the report.</b> The scan reads up to 300 current spaces. A space is listed only when its permissions include a read entry for anonymous access; spaces restricted to logged-in users are not listed.</li>
+<li><b>A Jira scheme is missing from the report.</b> Only the eight tracked permissions listed above are reported, and only for the anyone holder, the Anyone group or the anonymous user. Project roles and other groups are not treated as anonymous.</li>
+<li><b>Still stuck.</b> Write to <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> or use the dedicated <a href="https://prometheus-maker.github.io/jira/anonymous-access-report/support.html">support page</a> with the site address, product and what you saw.</li>
+</ul>
 <h2>Your data</h2>
 <p>The app runs on Atlassian Forge inside your own site. Settings and any cached results are stored in
 Forge storage, which belongs to your site; nothing is copied to another service, and nothing is read
 beyond what the app needs to do its job. Removing the app removes what it stored. Details:
 <a href="https://prometheus-maker.github.io/jira/privacy.html">privacy policy</a>.</p>
 <h2>Support</h2>
-<p>Email <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> with the site address, what you expected and what
-happened. I answer within one working day, Monday to Friday, 09:00 to 17:00 CET.</p>
+<p>Email <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> or see the dedicated
+<a href="https://prometheus-maker.github.io/jira/anonymous-access-report/support.html">Anonymous Access Report support page</a> for response times and what to include.
+Send the site address, what you expected and what happened. We answer within one business day, Monday to Friday, 09:00 to 17:00 CET.</p>
 <p class="mut">This page is the documentation for Anonymous Access Report.</p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
