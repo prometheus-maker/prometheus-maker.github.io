@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Warranty rules: default months and product rules</title>
+<meta name="description" content="How the app picks the cover length for a product and works out the warranty end date.">
+<link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
+</head><body><main>
+<header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../warrantycard/">Warranty Card: Registration</a> · <a href="../support.html">Support</a></header>
+<p class="mut"><a href="./">All Warranty Card: Registration guides</a> · <a href="../support.html">Support</a></p>
+<h1>Warranty rules: default months and product rules</h1>
+<p>Every registration gets its cover length from the <b>Warranty rules</b> card on the dashboard, and the end date is worked out from that and the purchase date.</p>
+<h2>Default cover</h2>
+<p><b>Default cover (months)</b> applies to any product that does not match a rule. The starting default is 24 months. Press <b>Save rules</b> after changing it.</p>
+<h2>Product rules</h2>
+<ol>
+<li>Press <b>Add a product rule</b>.</li>
+<li>In <b>Product name contains</b>, type a word from the product name, for example dishwasher.</li>
+<li>In <b>Months</b>, type the cover for that product, for example 36.</li>
+<li>Add more rules if you need them, then press <b>Save rules</b>.</li>
+</ol>
+<p>Rules match the product name without regard to upper or lower case, and the match can be anywhere in the name. When more than one rule matches, the first one in the list with a month value above 0 wins. A rule with 0 months is ignored.</p>
+<h2>The end date</h2>
+<p>The app adds the cover months to the purchase date. Month ends are clamped, so 31 January plus one month is 28 or 29 February. A purchase date in the future is refused on the customer form, and a purchase date before 1990 is refused too.</p>
+<p>The end date is saved with the registration when it is made. Changing a rule later only affects new registrations and registrations you edit by hand; existing ones keep their date. When you edit an existing registration, the cover months field is editable and the end date updates from it.</p>
+<p>On the registration list, cover shows as <b>Covered</b>, <b>Ending soon</b> when 30 days or fewer remain, and <b>Expired</b> the day after the end date.</p>
+<p>Next: <a href="registrations-and-claims.html">registrations, search and claims</a>, <a href="setup.html">set up Warranty Card: Registration</a>.</p>
+<p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
+<p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
