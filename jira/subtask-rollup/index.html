@@ -15,8 +15,17 @@
 <h2>Install</h2>
 <p>Where to install it: Jira Cloud, from the Atlassian Marketplace.</p>
 <p>Open <b>Apps → Manage your apps</b> in Jira, choose <b>Find new apps</b>, search for the app name and click <b>Install</b>.</p>
+<h2>Configure</h2>
+<p>There is no separate settings page: you configure the field on an issue that shows it. Configuration needs the <b>Administer Jira</b> permission.</p>
+<ol>
+<li>Add the <b>Child rollup</b> field to the screens where you want it: <b>Jira settings → Issues → Screens</b>, open the screen (for example the Task or Story screen) and add <b>Child rollup</b> from the available fields. You can also do this from <b>Jira settings → Issues → Custom fields → Child rollup → Screens</b>.</li>
+<li>Open an issue that shows the field on a screen. Until it is configured it reads <b>No source field chosen. An admin can configure this field.</b>, and a Jira admin also sees a <b>Configure</b> button.</li>
+<li>As a Jira admin, click <b>Configure</b> in the Child rollup field panel on that issue.</li>
+<li>Pick the <b>Source field</b> (a custom number field on your child issues, for example Story Points), the <b>Calculation</b> (Sum, Highest, Lowest, Average, or Count of children with a value) and the <b>Decimals</b> (0, 1 or 2).</li>
+<li>Click <b>Save configuration</b>. The field shows <b>Configuration saved.</b> and immediately shows the rollup of the parent's children. The same settings then apply to this field on every issue in the site; change them at any time with <b>Configure</b> on any issue that shows the field.</li>
+</ol>
+<p>After configuration, any user can click <b>Refresh</b> to recalculate the value on the issue; the value is also recalculated when a child issue changes and hourly by a background job.</p>
 <h2>What you can do with it</h2>
-<p>You find it under the custom field (add it to a screen in Jira settings → Issues → Screens).</p>
 <ul><li>One number field calculated from a parent&#x27;s children</li><li>Sum, highest, lowest, average, or a count of children with a value</li><li>Decimals from zero to two</li><li>Recalculated when a child issue changes, and hourly for up to 1000 issues</li><li>Written only when the value changes</li><li>Up to 500 children read per parent, with a notice when there are more</li><li>Admin-only configuration; read-only value and a Refresh button for everyone else</li></ul>
 <h2>Your data</h2>
 <p>The app runs on Atlassian Forge inside your own site. Settings and any cached results are stored in
