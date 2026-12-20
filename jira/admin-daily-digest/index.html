@@ -1,7 +1,7 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Admin Daily Digest: documentation and setup</title>
-<meta name="description" content="One daily comment on a tracking issue: new projects and users, issues created, resolved and open, and the high-priority work getting old.">
+<meta name="description" content="Set up Admin Daily Digest in Jira: choose the tracking issue, schedule and recipients, preview the digest, and see how the daily comment is built.">
 <link rel="canonical" href="https://prometheus-maker.github.io/jira/admin-daily-digest/">
 <link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
 </head><body><main>
@@ -11,21 +11,64 @@
 <p class="mut">The state of the Jira site, one comment a day.</p>
 <p>One daily comment on a tracking issue: new projects and users, issues created, resolved and open, and the high-priority work getting old.</p>
 <h2>What it does</h2>
-<p>A Jira administrator is asked &quot;has anything changed?&quot; and answers by opening four admin pages and three filters. The things worth knowing arrive one at a time, usually after somebody notices them.</p><p>Admin Daily Digest posts one comment a day on a tracking issue you choose, mentioning the recipients you list. It reports new projects since the last digest, new users first seen since then, issues created and resolved in the last 24 hours, the current open count, and the high-priority issues that are not done and were created more than a set number of days ago. Every count links to the matching Jira search and every at-risk row links to its issue, with priority, age and assignee.</p><p>The numbers have limits. Jira accounts carry no creation date, so &quot;new users&quot; means first seen since the previous digest: the first digest after install reports none and records the baseline. User lists are read up to 2000 accounts, and the comment says &quot;first 2000 accounts&quot; when it hit that. At-risk rows are limited to the number you set, 1 to 50.</p><p>You choose the hour, the time zone, the at-risk age (1 to 90 days) and the recipients. The admin page previews the exact comment text, shows the last run, and has Send now and Force send. Only users with the Administer Jira permission can change settings or send. The app does not report automation rules or SLA values, which have no public API, and keeps no data beyond its snapshots, settings and last run - all deleted on uninstall.</p>
+<p>A Jira administrator is asked &quot;has anything changed?&quot; and answers by opening four admin pages and three filters. The things worth knowing arrive one at a time, usually after somebody notices them.</p><p>Admin Daily Digest posts one comment a day on a tracking issue you choose, mentioning the recipients you list. It reports new projects since the last digest, new users first seen since then, issues created and resolved in the last 24 hours, the current open count, and the high-priority issues that are not done and were created more than a set number of days ago. Every count links to the matching Jira search and every at-risk row links to its issue, with priority, age and assignee.</p><p>The numbers have limits. Jira accounts carry no creation date, so &quot;new users&quot; means first seen since the previous digest: the first digest after install reports none and records the baseline. User lists are read up to 2000 accounts, and the comment says &quot;first 2000 accounts&quot; when it hit that. At-risk rows are limited to 10.</p><p>You choose the hour, the time zone, the at-risk age (1 to 90 days) and the recipients. The admin page previews the exact comment text, shows the last run, and has Send now and Force send. Only users with the Administer Jira permission can change settings or send. The app does not report automation rules or SLA values, which have no public API, and keeps no data beyond its snapshots, settings and last run, all deleted on uninstall.</p>
 <h2>Install</h2>
 <p>Where to install it: Jira Cloud, from the Atlassian Marketplace.</p>
-<p>Open <b>Apps → Manage your apps</b> in Jira, choose <b>Find new apps</b>, search for the app name and click <b>Install</b>.</p>
-<h2>What you can do with it</h2>
-<p>You find it under Jira settings → Apps → Admin Daily Digest.</p>
-<ul><li>Daily comment on a tracking issue at an hour and time zone you set</li><li>New projects and new users since the last digest</li><li>Issues created and resolved in the last 24 hours, and the open count, each linked to a search</li><li>At-risk high-priority issues older than 1 to 90 days, up to 50 rows</li><li>Recipients mentioned by name in the comment</li><li>Preview, Send now and Force send on the admin page</li><li>User list read up to 2000 accounts, with the cap stated; data removed on uninstall</li></ul>
+<ol>
+<li>Sign in to Jira Cloud as a site admin and open <b>Jira settings → Apps → Manage apps</b>.</li>
+<li>Click <b>Find new apps</b> (or <b>Find apps</b>), search for <b>Admin Daily Digest</b> and open its listing.</li>
+<li>Click <b>Install</b> and approve the requested scopes. The app asks to read Jira work, write Jira work (to post the daily comment), read Jira users and store settings in Forge storage.</li>
+<li>Wait for the install to finish, then open <b>Jira settings → Apps → Admin Daily Digest</b>.</li>
+</ol>
+<h2>Set up the digest</h2>
+<ol>
+<li>Open the admin page at <b>Jira settings → Apps → Admin Daily Digest</b>. It opens with hour <b>8</b>, time zone <b>UTC</b>, at-risk age <b>5</b> days, no recipients and the status <b>Digest is off.</b></li>
+<li>Set <b>Send hour (0-23)</b> and <b>Time zone</b> (a name such as <code>UTC</code> or <code>Europe/Zagreb</code>). The digest posts during that hour in that time zone.</li>
+<li>Set <b>At-risk after (days)</b> from 1 to 90. High-priority issues that are not done and were created that many days ago or earlier are listed.</li>
+<li>Enter the <b>Tracking issue key</b>: a key such as <code>OPS-1</code> or a pasted browse URL such as <code>https://yourcompany.atlassian.net/browse/OPS-1</code>. The app keeps the key and checks that the issue exists. Choose an issue the recipients can see, because the digest is posted as a comment on it.</li>
+<li>Add recipients under <b>Recipients</b>: type a name in <b>Search users by name</b>, then pick the user under <b>Pick a user to add</b>. Each recipient is mentioned in the comment. Click <b>(remove)</b> to take one off the list.</li>
+<li>Turn on the toggle next to the status. It reads <b>Next digest: today 08:00 (UTC)</b> with your hour and time zone.</li>
+<li>Click <b>Save</b>. <b>Settings saved.</b> appears and the settings persist after a reload.</li>
+<li>Click <b>Preview</b> to read the exact comment text for today without posting anything or changing the stored snapshots.</li>
+</ol>
+<figure style="margin:18px 0"><img src="shot-1.png" alt="Admin Daily Digest admin page with saved settings, tracking issue PAY-22, one recipient and the last run marked Posted" loading="lazy" style="max-width:100%;height:auto;border:1px solid #e3e3ea;border-radius:10px"><figcaption class="mut">Settings saved with the tracking issue key.</figcaption></figure>
+<figure style="margin:18px 0"><img src="shot-2.png" alt="Preview of the daily digest comment on the admin page, listing new projects, new users, 24-hour counts, open issues and at-risk issues" loading="lazy" style="max-width:100%;height:auto;border:1px solid #e3e3ea;border-radius:10px"><figcaption class="mut">Preview shows the comment before it is posted.</figcaption></figure>
+<h2>How the digest works</h2>
+<p>The app runs an hourly scheduled job. On each run it reads the site's local date and hour in the time zone you set. When the hour matches your <b>Send hour</b> and no digest has been sent on that local date, it builds the comment and posts it on the tracking issue. Because the job runs hourly, the comment goes out during the chosen hour rather than at an exact minute. <b>Send now</b> posts immediately; a second attempt on the same day returns <b>A digest was already sent today.</b> and shows <b>Force send</b>, which posts another comment anyway.</p>
+<p>The comment starts with <b>Admin digest for yourcompany.atlassian.net - YYYY-MM-DD.</b> and mentions every recipient. Then it lists:</p>
+<ul>
+<li><b>New projects</b>: projects created since the previous digest, with their keys and a link to the projects page.</li>
+<li><b>New users since the last digest</b>: active Atlassian accounts first seen since the previous digest, each name linked to its profile. The first digest after install reports none and records the baseline; accounts are read up to 2000 and the comment states <b>(first 2000 accounts)</b> when it stops at that limit.</li>
+<li><b>Created in 24h</b>, <b>Resolved in 24h</b> and <b>Open issues</b>: approximate counts for <code>created &gt;= -24h</code>, <code>resolutiondate &gt;= -24h</code> and <code>statusCategory != Done</code>, each number linked to that Jira search.</li>
+<li><b>At risk (high priority, older than N days)</b>: the count and up to 10 issues that are Highest or High priority, not done and old enough, oldest first. Each row links to the issue and shows its key, summary, priority, age in days and assignee.</li>
+</ul>
+<p>After a post the app saves snapshots of projects and users so the next digest can tell what is new. Empty sections read <b>none</b>. <b>Last run</b> on the admin page shows <b>Posted</b> or <b>Failed</b> with the digest date; it reads <b>No digest has been sent yet.</b> before the first post.</p>
+<figure style="margin:18px 0"><img src="shot-3.png" alt="The daily digest comment posted by the app on the tracking issue, mentioning the recipient and showing the counts" loading="lazy" style="max-width:100%;height:auto;border:1px solid #e3e3ea;border-radius:10px"><figcaption class="mut">The digest posted on the tracking issue.</figcaption></figure>
+<h2>Permissions and scopes</h2>
+<p>Only users with the Jira <b>Administer Jira</b> permission can change settings, preview or send. On the admin page the app checks <code>GET /rest/api/3/mypermissions?permissions=ADMINISTER</code>; without that permission the page is read-only and shows <b>You need the Administer Jira permission to use Admin Daily Digest.</b></p>
+<ul>
+<li><code>read:jira-work</code>: read projects, issue counts, the at-risk search, the site address and the tracking issue check.</li>
+<li><code>write:jira-work</code>: post the digest comment on the tracking issue.</li>
+<li><code>read:jira-user</code>: list active users for the new-users section and search users for the recipient picker.</li>
+<li><code>storage:app</code>: store settings, project and user snapshots, the last run and the cached site address in Forge storage.</li>
+</ul>
+<h2>FAQ and troubleshooting</h2>
+<ul>
+<li><b>Save says &quot;Tracking issue not found.&quot;</b> Enter a real issue key such as <code>OPS-1</code>, or paste the issue's browse URL and the app extracts the key. The issue must exist and be readable by the app. If it is correct and still fails, write to <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> with the site address, the key and the message.</li>
+<li><b>Save says &quot;Add at least one recipient.&quot;</b> Search for a user by name and pick one from the list before saving. At least one recipient is required even for Preview and Send now.</li>
+<li><b>Save says &quot;Hour must be between 0 and 23.&quot; or &quot;Days must be between 1 and 90.&quot;</b> Enter a whole number in that range. A time zone the app does not recognise returns <b>Unknown time zone.</b> Use a time zone name such as <code>UTC</code> or <code>Europe/Zagreb</code>.</li>
+<li><b>Send now says &quot;A digest was already sent today.&quot;</b> The app posts one digest per local date. Click <b>Force send</b> to post a second comment the same day, or wait until tomorrow.</li>
+<li><b>Send now says &quot;Save the settings first.&quot;</b> Save a tracking issue and at least one recipient before sending.</li>
+<li><b>New users shows none on the first run.</b> Jira accounts have no creation date. The first digest records the current accounts as the baseline; later digests list accounts first seen since then.</li>
+<li><b>At risk is 0 or has fewer rows than expected.</b> Only issues with priority Highest or High, a status outside the Done category, and a creation date at least the set number of days ago qualify. The list stops at 10 rows.</li>
+<li><b>No comment appeared at the chosen hour.</b> Check that the toggle is on and the settings were saved, that the hour and time zone match what you expect, and that <b>Last run</b> shows no failure. Use <b>Send now</b> to test the issue and permissions right away; the scheduled job checks once an hour.</li>
+<li><b>Recipients were not notified.</b> Recipients are mentioned in the comment, so Jira notifies them as usual for mentions. They need access to the tracking issue to see it.</li>
+<li><b>The app does not report automation rules, SLA values or billing data.</b> Jira has no public REST API for those, so the digest does not include them.</li>
+</ul>
 <h2>Your data</h2>
-<p>The app runs on Atlassian Forge inside your own site. Settings and any cached results are stored in
-Forge storage, which belongs to your site; nothing is copied to another service, and nothing is read
-beyond what the app needs to do its job. Removing the app removes what it stored. Details:
-<a href="https://prometheus-maker.github.io/jira/privacy.html">privacy policy</a>.</p>
+<p>The app runs on Atlassian Forge inside your own site. Settings, snapshots, the last run and the cached site address are stored in Forge storage, which belongs to your site; nothing is copied to another service, and nothing is read beyond what the app needs to do its job. Removing the app deletes all of it. Details: <a href="https://prometheus-maker.github.io/jira/privacy.html">privacy policy</a>.</p>
 <h2>Support</h2>
-<p>Email <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> with the site address, what you expected and what
-happened. I answer within one working day, Monday to Friday, 09:00 to 17:00 CET.</p>
+<p>Email <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> or see the dedicated <a href="https://prometheus-maker.github.io/jira/admin-daily-digest/support.html">Admin Daily Digest support page</a> for response times and what to include. Send the site address, what you expected and what happened. We answer within one business day, Monday to Friday, 09:00 to 17:00 CET.</p>
 <p class="mut">This page is the documentation for Admin Daily Digest.</p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
