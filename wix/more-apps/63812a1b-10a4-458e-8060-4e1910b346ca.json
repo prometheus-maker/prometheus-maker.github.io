@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-21T17:50:29Z",
+ "apps": [
+  {
+   "id": "16c70096-3603-4bcb-919a-910219c63a52",
+   "name": "Comments Backup",
+   "line": "Save blog comments and replies as a CSV",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9ef1fa9a176a41fdb72ba8e4d91a47e8~mv2.png"
+  },
+  {
+   "id": "f96e0491-7390-4ac4-a6f7-e90230d945b6",
+   "name": "Media Library Backup",
+   "line": "A dated backup list of every image and file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5c5b601495db44df9f3ded7b9d09b838~mv2.png"
+  },
+  {
+   "id": "117ca4ac-e5ae-4edd-ab2f-9f755c6ddcb8",
+   "name": "Blog RSS Feed",
+   "line": "Full-text RSS feeds of your blog for newsletters",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8c08c664e6ea4d82ab8d1dbfa3a885df~mv2.png"
+  },
+  {
+   "id": "25bb8d59-00ad-4763-83b0-0dadc25be8ff",
+   "name": "Most Read",
+   "line": "Your blog posts ranked by real views",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9ad608c343fc4aa2929222cd8dbfe9eb~mv2.png"
+  },
+  {
+   "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
+   "name": "Contacts Backup",
+   "line": "Every contact and member in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
+  },
+  {
+   "id": "2dc2eae1-6e87-42a3-9452-c66304f904c4",
+   "name": "Form Backup",
+   "line": "Every form answer saved to a CSV you can keep",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9d2de0de3d864dad922013bb4bc3034d~mv2.png"
+  }
+ ]
+}
