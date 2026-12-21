@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-21T20:54:20Z",
+ "apps": [
+  {
+   "id": "a8dd90c9-8cc7-4cad-99d0-dfdb1a4cb320",
+   "name": "Christmas Gift Guide",
+   "line": "Holiday gift guide for every sale season",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3ca78827750f4845881418e238c02261~mv2.png"
+  },
+  {
+   "id": "062d2ba7-7cd5-4ea7-be03-075065cb1e85",
+   "name": "Advent Calendar",
+   "line": "An advent calendar with a deal behind every door",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_e5f6f471d14e422ba5e49e5a9decbbb2~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  },
+  {
+   "id": "aca6fd17-6113-4c82-9377-ed042496b7ba",
+   "name": "Visitor Counter",
+   "line": "Hit counter and page views for your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9b1a11bbcfa846fabbfadc920ffd854f~mv2.png"
+  },
+  {
+   "id": "087c462c-98e7-46b7-ae1f-70d2ed4db4b1",
+   "name": "Free Shipping Bar & Cart Goal",
+   "line": "A bar showing the amount left for free shipping",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2be4fb17e49347148a85cfdb9b9caff9~mv2.png"
+  },
+  {
+   "id": "58e61bef-57eb-4b80-b614-847e2e2512c8",
+   "name": "Exit Intent Popup",
+   "line": "Catch leaving visitors with a coupon code",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bebf0bd5450c424bb188a3c9c3c6bbe7~mv2.png"
+  }
+ ]
+}
