@@ -17,7 +17,15 @@
 <p>Open <b>Confluence settings → Apps → Find new apps</b>, search for the app name and click <b>Install</b>. After that the macro is available in the macro browser when you edit a page.</p>
 <h2>Set up, step by step</h2>
 <ol>
-<li><b>Install in both products.</b> Retro Board is a Confluence macro that reads your sprint from Jira. Install it from the Marketplace and make sure it is installed on Confluence and on Jira of the same site (Settings &rarr; Manage apps shows it in both). It needs no account outside Atlassian and no extra sign-in.</li>
+<li><b>Install in Confluence, then connect Jira once.</b> Retro Board is a Confluence macro that reads your sprint from Jira. Install it from the Marketplace into Confluence (see Install above). Forge does not connect the app to Jira automatically, so a site admin connects it once:
+<ol>
+<li>Open Atlassian Administration (<code>admin.atlassian.com</code>) and select your site.</li>
+<li>Open <b>Apps</b> &gt; <b>Sites</b> and choose your site, then open <b>Connected apps</b>.</li>
+<li>Select <b>Retro Board for Confluence</b> (<b>View app details</b>), then open the <b>Connections</b> tab.</li>
+<li>Click <b>Connect</b> next to <b>Jira Apps</b>, review the <b>Actions in Jira</b> permission and click <b>Connect</b>.</li>
+<li>Reload the Confluence page: boards and sprints load from Jira.</li>
+</ol>
+From Jira, <b>Settings &gt; Apps &gt; Manage apps</b> shows a button that takes you to Connected apps in Administration. It needs no account outside Atlassian and no extra sign-in.</li>
 <li><b>Insert the macro.</b> Edit a Confluence page, type <code>/</code> and choose <b>Sprint Retro Board</b>, or pick it in the macro browser.</li>
 <li><b>Connect a sprint.</b> A new board shows <b>Connect sprint</b>. Pick your Jira board, then an active or future sprint (closed sprints are refused). The choice is saved for that page.</li>
 <li><b>Run the retro.</b> The sprint's issues appear in two groups by status: Done issues under Went well, all others under To improve. Add notes in the three columns, vote with the vote button (a second click removes your vote).</li>
@@ -26,7 +34,7 @@
 <p><img src="macro-on-page.png" alt="The Sprint Retro Board macro on a Confluence page before a sprint is connected" width="720"></p>
 <p><img src="pick-board.png" alt="Choosing the Jira board for the macro" width="720"></p>
 <h2>If something does not load</h2>
-<ul><li><b>&ldquo;The app is not installed on this instance&rdquo;</b>: the app is missing in Jira. Install it there too (step 1).</li><li><b>No boards in the list</b>: your account needs Browse projects permission on the board's project.</li><li><b>Action button fails</b>: you need Create issues permission in that project, and the sprint must still be open or future.</li></ul>
+<ul><li><b>&ldquo;The app is not installed on this instance&rdquo;</b> or <b>&ldquo;Jira is not connected to Retro Board on this site yet&rdquo;</b> (the newer message): the app is installed in Confluence but not connected to Jira. A site admin connects it once (step 1), then reload the page.</li><li><b>No boards in the list</b>: your account needs Browse projects permission on the board's project.</li><li><b>Action button fails</b>: you need Create issues permission in that project, and the sprint must still be open or future.</li></ul>
 <h2>What you can do with it</h2>
 <p>You find it under the macro browser while editing a Confluence page.</p>
 <ul><li>Sprint issues grouped by real status: Done under Went well, rest under To improve</li><li>Three note columns with per-person voting on every note</li><li>One-click action: a note becomes a Task in the same sprint, with a link back</li><li>Board and sprint picked in the macro; closed sprints are refused</li><li>Issue list cached for 300 seconds, up to 500 issues, with force refresh</li><li>Up to 200 notes per page, 500 characters each, own notes only for deletion</li><li>Settings and notes stored per Confluence page</li></ul>
