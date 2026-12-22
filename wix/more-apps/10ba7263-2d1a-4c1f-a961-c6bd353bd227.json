@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-22T21:43:50Z",
+ "apps": [
+  {
+   "id": "35d5265d-78d8-4d2c-b75a-87124bfc843c",
+   "name": "Team Fundraising",
+   "line": "Supporters run their own pages for one campaign",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_11e80ecfdf2447ba89ed8705fd93c298~mv2.png"
+  },
+  {
+   "id": "b6087a04-ad8b-4617-bccc-6dbbede80d89",
+   "name": "Donor Receipts",
+   "line": "Tax receipts and year-end statements for donors",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_24327f21ebd146a3ad296a7fc12f0711~mv2.png"
+  },
+  {
+   "id": "a169994e-1e3f-4f8e-9e3c-303448f1b735",
+   "name": "Donor Wall",
+   "line": "Thank every recent donor by name on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9060e5612d6141669cd5f45c3ffb2978~mv2.png"
+  },
+  {
+   "id": "0b76ce5c-f926-4ec7-80ed-461a4a4eeddc",
+   "name": "Silent Auction",
+   "line": "Run a silent auction with live online bids",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_98d4d3ddde3349a8a49952dae191fe0a~mv2.png"
+  },
+  {
+   "id": "803cfaa9-fa5d-404a-b49d-8074f37dacb8",
+   "name": "Pledge-a-thon",
+   "line": "Pledges per book, and what each family owes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_887682bd4ac742e283ba443175079f49~mv2.png"
+  },
+  {
+   "id": "b7c403b7-1960-4d06-b588-a66a91b5d62a",
+   "name": "Sponsor Wall",
+   "line": "Sponsor logos by tier, ready for Giving Tuesday",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d00be167f3d84a4cbd868f0dee05ccc6~mv2.png"
+  }
+ ]
+}
