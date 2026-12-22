@@ -5,26 +5,51 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Visitor Counter: Live Stats</h1>
-<p>Effective date: 2026-11-10</p>
+<p>Effective date: 2026-12-22</p>
 <p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
 <p>Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the Visitor Counter: Live Stats app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app adds a widget to pages of your Wix site that shows how many people visited the site, for example &quot;12,480 visitors in the last 30 days&quot;.</p>
+<p>The app adds a widget to pages of your Wix site that shows how many people visited the site, for example &quot;12,480 visitors in the last 30 days&quot;. Its dashboard page shows you the same numbers, your history and, on the paid plans, more detail.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Site analytics totals: the app&#x27;s backend reads daily site-wide totals from your site&#x27;s Wix Analytics: unique visitors, visits (sessions), clicks to contact and forms sent. These are counts for the whole site. The app never reads anything about a single visitor: no IP address, no device, no location, no pages they viewed.</li>
-<li>Monthly totals: the app stores one row per month (month, visitors, visits, first day counted) in a data collection on your own site, so the all-time total survives after Wix Analytics drops days older than about two months. You can see these rows in your site&#x27;s CMS.</li>
-<li>Plan: the backend reads whether your site has the free or the paid plan.</li>
+<li>Site analytics totals: the app&#x27;s backend on Wix reads daily site-wide totals from your site&#x27;s Wix Analytics: unique visitors, visits (sessions), clicks to contact and forms sent, for about the last two months. These are counts for the whole site. The app never reads anything about a single visitor from Wix Analytics: no IP address, no device, no location.</li>
+<li>Monthly totals: the app stores one row per month (month, visitors, visits, first day counted) in a data collection on your own site, so the all-time total keeps growing after Wix Analytics drops days older than about two months. Only you and the app can read it; you can see the rows in your site&#x27;s CMS.</li>
+<li>Plan: the backend reads whether your site has the free plan, Premium or Studio, and keeps that answer in memory for about 10 minutes.</li>
+<li>Site name and address: the backend reads your site&#x27;s name (for the Studio report and share link) and its address (to check that the widget is on your published pages, see below).</li>
+</ul>
+<h2>Optional: visitors online now and page counting</h2>
+<p>These are off until you switch them on in the widget&#x27;s settings: &quot;visitors online now&quot;, &quot;Only this page&quot; counting, and (on the paid plans) counting views for &quot;Most-viewed pages&quot;.</p>
+<ul>
+<li>While &quot;visitors online now&quot; is on, each visitor&#x27;s browser sends a small signal to the app&#x27;s backend about once a minute. It carries a random id made for that one page load and the page&#x27;s path (for example /menu), nothing else. The app stores no name and no IP address, and sets no cookie. The ids are kept in one row of a data collection on your site, each with the time it was last seen. An id not seen for five minutes is no longer counted and is deleted the next time any visitor&#x27;s signal arrives; at most 120 ids are kept.</li>
+<li>While any of the three is on, the first signal of each page load also adds one to that page&#x27;s view count for the day. The app stores, in a data collection on your site, the page path and one number per day for the last 62 days, for at most 40 pages. It stores no visitor id with these counts. When only page counting is on, the signal carries no id at all.</li>
+</ul>
+<h2>In your visitors&#x27; browsers</h2>
+<p>The app sets no cookie. The widget remembers the last site-wide totals it loaded (the same numbers every visitor sees) in the visitor&#x27;s browser storage, so they show at once on the next page.</p>
+<h2>Studio share link and report</h2>
+<ul>
+<li>Share link (Studio): when you create it, a random link token is stored in your site&#x27;s monthly-totals collection. Anyone with the link sees your site&#x27;s name and its visitors for the last 30 days, this month and all time, as a page or a badge picture. Regenerating the link makes the old one stop working at once; switching sharing off does too.</li>
+<li>Monthly report (Studio): a page in your dashboard built from your stored monthly totals, which you can print or save as PDF in your own browser. It is not sent anywhere.</li>
+</ul>
+<h2>Your dashboard</h2>
+<ul>
+<li>The dashboard&#x27;s numbers, history, CSV export, traffic insights and most-viewed pages are built from the data above and shown only to you and your site&#x27;s collaborators. The CSV export is made by the app&#x27;s backend for you alone.</li>
+<li>To show whether the widget is live, the backend reads your published home page and up to 8 of its links, as any visitor could, and looks for the widget. Nothing from those pages is stored.</li>
+<li>The dashboard remembers small choices, such as a card you closed, in your own browser.</li>
+<li>If you or a collaborator ask Wix&#x27;s AI assistant about your visitor numbers, the app answers with the same site-wide totals. What it returns goes to Wix&#x27;s assistant, under Wix&#x27;s own privacy policy.</li>
 </ul>
 <h2>What the app does not do</h2>
 <ul>
-<li>It adds no tracking script and sets no cookie for your visitors. The widget only loads the totals and remembers the last ones in the visitor&#x27;s browser storage so they show at once on the next page.</li>
-<li>It does not sell, share or use any data for advertising.</li>
-<li>Our backend keeps the totals in memory for about an hour to answer quickly, and keeps no logs of visitors.</li>
+<li>It does not read or store anything that identifies a visitor, and it does not follow visitors across sites.</li>
+<li>It does not sell, share or use any data for advertising. Nothing is sent to other companies.</li>
+<li>The app&#x27;s backend keeps totals in memory for about an hour to answer quickly. Its logs hold only error messages, never visitor ids or page paths.</li>
 </ul>
+<h2>Our own server (paid plans)</h2>
+<p>To spot a broken counter early, our own server may check sites on a paid plan: it reads the plan status with the app&#x27;s access, and the same site-wide totals and widget settings any visitor&#x27;s browser receives on your published page. It keeps the result (totals, settings, whether the widget was found) for our support. It never sends the online-now signal and never adds a page view.</p>
 <h2>Retention and deletion</h2>
-<p>The monthly rows stay in your site&#x27;s data collection until you delete them or remove the app. Totals cached in memory expire within an hour.</p>
+<p>The monthly rows, page counts and online-now ids stay in your site&#x27;s data collections until you delete them or remove the app; removing the app removes them, so reinstalling starts the all-time count again. Totals cached in memory expire within an hour.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <h2>Contact</h2>
 <p>Questions or requests: prometheus.maker@proton.me.</p>
 <p class="mut">Visitor Counter: Live Stats: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
