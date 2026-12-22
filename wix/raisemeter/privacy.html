@@ -5,22 +5,36 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Raisemeter</h1>
-<p>Effective date: 2026-11-08</p>
+<p>Effective date: 2026-12-22 (replaces the version of 2026-11-08)</p>
 <p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
 <p>Contact: prometheus.maker@proton.me</p>
-<p>This policy describes what the Raisemeter app (&quot;the app&quot;) does with data.</p>
+<p>This policy describes what the Raisemeter app (&quot;the app&quot;) does with data. The earlier version said that amounts never leave Wix and that the developer never receives them. That was wrong for sites that use the form relay described below, and this version corrects it.</p>
 <h2>What the app does</h2>
-<p>The app adds a fundraising goal meter to pages of your Wix site. It shows the goal, the amount raised and the other text and numbers you type into its settings panel.</p>
-<h2>Data the app handles</h2>
+<p>The app adds a fundraising goal meter to pages of your Wix site. It shows the goal, the amount raised and the other text and numbers you set in its settings panel. On paid plans it can also take its totals from the site&#x27;s Wix Donations campaigns and from donation forms.</p>
+<h2>Data the app handles inside Wix</h2>
 <ul>
-<li>Widget settings: the title, message, goal, amount raised, currency, button link, colours, font and display options you choose. Wix stores them with your site, like the settings of any other element.</li>
-<li>Plan status: the widget and its settings panel ask the app&#x27;s backend on Wix whether your site is on the free or the paid plan. The backend asks Wix and answers with that one fact and the app instance ID. It stores nothing and keeps no logs of visitors.</li>
-<li>Browser settings: whether you closed the intro box on the app&#x27;s dashboard page, kept in your browser&#x27;s local storage.</li>
+<li>Widget settings: the title, message, goal, amount raised, currency, button link, colours, font, milestones, matching gift and display options you choose. Wix stores them with your site, like the settings of any other element.</li>
+<li>Plan status: the widget, its settings panel and the dashboard page ask the app&#x27;s backend, which runs on Wix&#x27;s own hosting, whether your site is on the free plan, Premium, Pro or Campaign Hub. The backend asks Wix and keeps the answer in its memory for up to 10 minutes.</li>
+<li>Wix Donations totals (Premium, when you pick a campaign; and the Pro year-end report and the dashboard&#x27;s summary card): the backend asks Wix for your campaigns&#x27; names, goals, dates, amounts raised and numbers of donations. On the free plan the settings panel only asks how many campaigns exist and for up to three of their names, to show a hint. It reads campaign totals only, never donor names, e-mails or payment details. Totals are kept in the backend&#x27;s memory for 60 seconds for the meter and up to 5 minutes for the dashboard card.</li>
+<li>Wix Forms gifts (Pro, when you pick a form and its amount field; and the dashboard&#x27;s summary card): the backend reads the submissions of that form through Wix, counts only the ones Wix marks as paid, and keeps only the total, the count and the time of the last gift, in its memory for 60 seconds for the meter and up to 5 minutes for the dashboard card. The submissions themselves (names, e-mails and other answers) pass through the backend&#x27;s memory while they are counted and are not stored or sent anywhere else.</li>
+<li>Your site&#x27;s address: the dashboard page reads your site&#x27;s published address from Wix and opens your public pages to check whether the meter is on them. Nothing from those pages is kept beyond that answer.</li>
+<li>Browser storage: the dashboard and the settings panel remember a few choices in your browser&#x27;s local storage (for example that you closed a box or answered a question). Visitors&#x27; browsers keep the last totals they saw, so the meter shows at once on the next visit.</li>
 </ul>
+<h2>Data the developer receives: the form relay</h2>
+<p>Wix Automations can send a form submission only to an address outside Wix. So if you use &quot;Numbers from a Wix Forms form&quot; on Premium and set up the automation from the guide in the settings panel, your site&#x27;s automation sends each form submission to a small relay the developer runs on Cloudflare (raisemeter-ingest.prometheus-maker.workers.dev). The relay receives whatever fields you chose in the automation. The guide asks you to send only the amount, the payment status and the submission id; if you choose &quot;All automation data&quot;, the donor&#x27;s name, e-mail and phone are sent too.</p>
+<p>The relay keeps, for your site&#x27;s app instance:</p>
+<ul>
+<li>a secret code that makes up the private address you paste into the automation. Regenerate replaces it with a new one;</li>
+<li>the running total: the sum of the gifts it counted, how many there were, the time of the last one and the currency. Reset total sets it back to zero. Anyone who knows your site&#x27;s app instance id can read this total, which is the same number your meter shows in public. The app sends this id only to you, the site owner; it does not send it to your visitors;</li>
+<li>a marker for each counted submission: its id, the amount it added and when, so that no gift is counted twice. Markers do not expire; Reset total keeps them, so a gift already counted is not counted again;</li>
+<li>a copy of the last submission it received (up to 4,000 characters, including any donor details you chose to send), for 1 hour, so that a failed setup can be diagnosed;</li>
+<li>if you turn off auto-renew and answer the question on the dashboard about why: your chosen answer, your plan&#x27;s end date and the time you answered.</li>
+</ul>
+<p>The secret code, the last submission and your renewal answer are stored in Cloudflare Workers KV. The running total and the markers are stored in a Cloudflare Durable Object that belongs to your site alone. The app&#x27;s backend reads the running total from the relay to add it to your meter, keeps it in its memory for 60 seconds, and keeps the last total it read for up to a day so that a relay outage does not drop your meter. Cloudflare also keeps a log entry for each request to the relay (the address called, which includes the secret code, the request headers and the result, but not the body) for up to 7 days. The developer can read the stored data with an administrator key, only to run and support the app. It is not sold or shared with anyone else.</p>
 <h2>Site visitors</h2>
-<p>The widget does not set cookies, does not track visitors and does not collect anything they do. It only shows your meter. If you add a Donate button, visitors who click it go straight to the link you entered; the app does not see or handle any payment.</p>
-<h2>Where the data goes</h2>
-<p>Nowhere outside Wix. The developer never receives your settings, your amounts or anything about your visitors, and nothing is shared with anyone else.</p>
+<p>The widget does not set cookies, does not track visitors and does not collect anything they do. It shows your meter and, on paid plans, asks the app&#x27;s backend on Wix for the current totals. If you add a Donate button, visitors who click it go straight to the link you entered; the app does not see or handle any payment.</p>
+<h2>Deleting data</h2>
+<p>Press Reset total in the settings panel to set the running total back to zero, or Regenerate to make the old address stop working. Once a day, our server looks for sites the app was removed from at least 30 days ago and not added back, and deletes everything the relay keeps for those sites: the secret code, the running total, the markers, the copy of the last submission and the renewal answer. To have it deleted sooner, write to prometheus.maker@proton.me with your site address. Data kept in Wix (your settings, your campaigns, your forms) stays under your control in Wix and goes away with the app or the site.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <h2>Contact</h2>
