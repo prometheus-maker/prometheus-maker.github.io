@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-22T14:26:28Z",
+ "apps": [
+  {
+   "id": "4ba2c0de-fdad-46d1-99be-f22eb54b22d7",
+   "name": "Headcount",
+   "line": "Live member count on your site, kept up to date",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_eecba1cf4f7d460fbada5baf16835f6e~mv2.png"
+  },
+  {
+   "id": "25bb8d59-00ad-4763-83b0-0dadc25be8ff",
+   "name": "Most Read",
+   "line": "Your blog posts ranked by real views",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9ad608c343fc4aa2929222cd8dbfe9eb~mv2.png"
+  },
+  {
+   "id": "72fb4461-7d84-4169-b216-669f3550b378",
+   "name": "Sold Count",
+   "line": "Show real sold counts on product pages",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ddca18eb6cbe4c93bc248e488c2f77ea~mv2.png"
+  },
+  {
+   "id": "7ed53308-28e5-4069-93a9-a70702e89985",
+   "name": "Tallymark",
+   "line": "A live tally of signups on your page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d4ab366b00924fb5956f964cf1459b14~mv2.png"
+  },
+  {
+   "id": "10ba7263-2d1a-4c1f-a961-c6bd353bd227",
+   "name": "Raisemeter",
+   "line": "Fundraising thermometer and donation goal bar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_66f17b38e0e2400494fdaddcc45101a8~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-22T14:26:28Z",
+ "apps": [
+  {
+   "id": "5a6c0eeb-fac1-45be-8a43-5ef26fe0cd7a",
+   "name": "Turnover",
+   "line": "Every checkout becomes a job for your cleaner",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9f13d4fce6534bb7a685e4f9bbba2a1e~mv2.png"
+  },
+  {
+   "id": "fd54d85b-2fab-4f15-bdc0-db3c038bb5ae",
+   "name": "Guest Register",
+   "line": "Guests type their details; you export the file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9a5b19b5a9754f7185150e4ea980b045~mv2.png"
+  },
+  {
+   "id": "dc6d4764-3945-44e3-acaf-1e35c681b797",
+   "name": "Arrival Guide",
+   "line": "Check-in time, address and parking in one link",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8df1b4ff00d04f7ba7257b42fdcb998b~mv2.png"
+  },
+  {
+   "id": "b75c1f2b-f173-4551-87c6-b903fa1a8fa1",
+   "name": "Rental Agreement",
+   "line": "Per-booking rental contracts your guests sign",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5655d5ab5b3746679301f6b1ba0acc90~mv2.png"
+  },
+  {
+   "id": "d02da1cd-7267-4953-8ba9-7ce6f35a7270",
+   "name": "Inspection",
+   "line": "Condition reports at check-in and check-out",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f3049a6047ea4cf0aaf42696275850b0~mv2.png"
+  },
+  {
+   "id": "8d44c7e5-6a5d-45dd-91c5-0b4c6f098cc6",
+   "name": "Deposit Ledger",
+   "line": "Hold, note damage and refund each rental deposit",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f95dd471f47549b7a71c8f91ab5e9ee4~mv2.png"
+  }
+ ]
+}
