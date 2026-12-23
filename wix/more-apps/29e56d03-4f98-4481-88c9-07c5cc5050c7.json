@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-23T10:16:37Z",
+ "updated": "2026-12-23T19:56:27Z",
  "apps": [
   {
    "id": "2c084656-0031-4441-a730-3692e078b66d",
@@ -21,6 +21,12 @@
    "icon": "https://static.wixstatic.com/media/a1a0a7_cf0185529b284a81a0c9263aa5466c02~mv2.png"
   },
   {
+   "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
+   "name": "Weekly Timetable",
+   "line": "Your weekly classes as a timetable on any page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_af25c83af07f41148b0cc784c822ae3e~mv2.png"
+  },
+  {
    "id": "8d635573-2c21-44db-b236-a41c7801c21f",
    "name": "Club Membership",
    "line": "See who renewed and who is due this club year",
@@ -31,12 +37,6 @@
    "name": "Family Plans",
    "line": "One family membership covering every member",
    "icon": "https://static.wixstatic.com/media/a1a0a7_8833ce68ea2240b49de04b1a30df1ef5~mv2.png"
-  },
-  {
-   "id": "1e1490e5-c81c-4ce3-8989-a7055c7fb706",
-   "name": "Membership Applications",
-   "line": "Approve club members from your dashboard",
-   "icon": "https://static.wixstatic.com/media/a1a0a7_df9c2325c6084fdc9d37bf3f966fd58f~mv2.png"
   }
  ]
 }

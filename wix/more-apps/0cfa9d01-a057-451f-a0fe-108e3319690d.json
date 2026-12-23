@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "updated": "2026-12-23T19:56:27Z",
+ "apps": [
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "529a184b-c101-4f27-8a7a-da47bff6eeda",
+   "name": "Subscribe",
+   "line": "One click adds your events to their calendar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9292ffcf5b8648c39bbbf428351cbb69~mv2.png"
+  },
+  {
+   "id": "5ed585b4-cbb1-4c85-a5e3-96a2e0e810e2",
+   "name": "Roll Call",
+   "line": "An attendance list showing who has paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_6be650f6dbad4c7992613e783790881b~mv2.png"
+  }
+ ]
+}
