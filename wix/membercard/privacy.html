@@ -5,27 +5,67 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Membership Card</h1>
-<p>Effective date: 2026-11-10</p>
+<p>Effective date: 2026-12-23</p>
 <p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
 <p>Contact: prometheus.maker@proton.me</p>
-<p>This policy describes what the Membership Card app (&quot;the app&quot;) does with data.</p>
+<p>This policy describes what the Membership Card app (&quot;the app&quot;) does with data. The app runs on Wix, and the member data it works with stays in your own Wix site unless this page says otherwise.</p>
 <h2>What the app does</h2>
-<p>The app adds a widget to pages of your Wix site that shows each logged-in member a card for their own pricing plan, and a dashboard page where your staff can check whether a card is active.</p>
-<h2>Data the app handles</h2>
+<p>The app shows each logged-in member a membership card on your site. It gives you a list of your members, and on the paid plans it lets your staff check a card, keeps a list of those checks and shows whose plan is ending.</p>
+<h2>What the app reads</h2>
 <ul>
-<li>The logged-in member&#x27;s own membership: when a member opens a page with the card, the app&#x27;s backend on Wix learns who is asking from the member&#x27;s Wix session (never from anything the browser sends), reads that one member&#x27;s Pricing Plans orders (plan name, status, start, end and renewal dates, order ID) and their name and profile photo from Members, and sends the card back to that member&#x27;s browser only. Other members&#x27; data is never sent to a visitor. The app never reads or shows email addresses.</li>
-<li>Staff check page: in your dashboard, the check page looks up the order behind a card number or QR code and shows the member&#x27;s name, plan and whether it is active today. Only people with access to your site dashboard can open it.</li>
-<li>The QR code holds a link to that dashboard page with the order ID. It contains no name, email or other personal detail.</li>
-<li>Widget settings: title, colours, style, font, words and display options. Wix stores them with your site, like the settings of any other element.</li>
-<li>Plan status: the backend asks Wix whether your site is on the free or the paid plan of this app.</li>
+<li>Orders in Wix Pricing Plans: who bought which plan, its status, and its start, end and renewal dates. The card number is made from the order&#x27;s ID.</li>
+<li>Members of your site: name, profile photo and email address. The email address is used to match a logged-in member with someone you added by hand, or with a card number you set. You see it in your member list and in the CSV file you download.</li>
+<li>Your plan names and links, your site&#x27;s name and address, and your plan for this app.</li>
+<li>Your published pages, to tell you whether the card is on your site.</li>
 </ul>
-<p>The backend stores nothing and keeps no logs of members or visitors. The widget sets no cookies and stores nothing in the browser.</p>
-<h2>Where the data goes</h2>
-<p>Nowhere outside Wix. The developer never receives your members, their plans or anything about your visitors, and nothing is shared with anyone else.</p>
+<p>When a member opens the card, the app learns who they are from their login on your site. It sends that member only their own card. On the paid plans the card can also show their own last five checks.</p>
+<h2>What the app stores in your site</h2>
+<p>The app keeps the following in its own private collections on your Wix site. Visitors and members cannot open them.</p>
+<ul>
+<li>Members you add by hand or import: name, email address, plan name, start and end date, card number and the day you added them.</li>
+<li>Card numbers you set yourself: the number, the member&#x27;s email address and member ID, and when you set it.</li>
+<li>The check list: for every card check on a paid plan, the card number, the result, the plan, the time and a shortened name such as &quot;Alex M.&quot;. The app shows the last 500 checks; older ones stay stored until they are deleted.</li>
+<li>The staff PIN, only as a hash. We cannot read the PIN back from it.</li>
+<li>Settings: a count of wrong PIN entries, the version of your QR codes, whether the front-desk link is on and its secret code, and the card design for each plan.</li>
+<li>A short-lived note of your plan for this app.</li>
+<li>Whether you were asked for a review and whether you have left one.</li>
+</ul>
+<p>The card&#x27;s title, colours, logo and words are saved by Wix with the page, like the settings of any other element.</p>
+<h2>Who can open the check pages</h2>
+<ul>
+<li>The QR code on a card holds a link with your site&#x27;s ID for this app and the card number, protected by a signature. It does not hold a name or an email address. Anyone who has the link and the staff PIN can see that member&#x27;s name, plan, status and date. Five wrong PINs lock the page for a while.</li>
+<li>The front-desk link is off until you turn it on. It needs no PIN: anyone who has this secret link can type a card number and see that member&#x27;s name, plan, status and date. Share it only with your staff. You can switch it off or replace it in the app at any time, and the old link then stops working.</li>
+<li>People with access to your site&#x27;s dashboard can see your member list and check cards in the app.</li>
+</ul>
+<p>Both pages show one card at a time and never a list of members.</p>
+<h2>What our server receives and keeps</h2>
+<p>Our own server is separate from the app on your site. It uses the following to support the app, to see that it works and to write to you:</p>
+<ul>
+<li>What Wix tells us about each site that installs the app: site address and IDs, business name, business email address, country, type of business, install dates, and your plan and trial for this app. We keep this, and we keep the email address after you uninstall.</li>
+<li>Your public pages, to see whether the card is on a page and which version runs there.</li>
+<li>On sites with a paid plan, a regular check that the app answers. It asks Wix how many members the site has. Wix answers with that number and one member record; we keep the number, not the record.</li>
+<li>Reviews of the app in the Wix App Market. If you have left one, our server can note that in the app&#x27;s storage on your site, so the app does not ask you again.</li>
+<li>Emails you write to us, and our answers.</li>
+</ul>
+<p>We may send you a setup email after you install, a later email asking how the app is working, and one question after you uninstall. We do not write to your members. The app itself sends no messages to them: the renewal messages are texts that you copy and send yourself.</p>
+<p>If something fails, the app may write an error to its log at Wix, which we can read. Such an error can contain the ID of a member or an order.</p>
+<h2>Browsers</h2>
+<p>The card sets no cookies and saves nothing in your visitors&#x27; browsers. In your own browser the app remembers small things, such as a message you closed. The &quot;More apps by us&quot; section loads a public list from our website, which is hosted by GitHub. Like any website, GitHub sees the internet address of the browser that loads it. No site or member data is sent.</p>
+<h2>What is never shared</h2>
+<p>We do not sell your data or your members&#x27; data, and we do not use it for advertising. We do not copy your member list, your members&#x27; names or email addresses, their photos, the check list or your PIN to our server. Wix stores your site and handles payments under its own privacy policy (<a href="https://www.wix.com/about/privacy" target="_blank" rel="noopener">https://www.wix.com/about/privacy</a>). Our emails to you go through our email provider, Proton. We do not receive card details.</p>
+<h2>Having data removed</h2>
+<ul>
+<li>You can remove members you added by hand, clear card numbers you set and turn off the staff PIN in the app.</li>
+<li>To have the check list or anything else the app stored in your site deleted, write to prometheus.maker@proton.me from the address of your business. Please do this before you uninstall: uninstalling ends our access to your site.</li>
+<li>To have what our server keeps about your site deleted, or to get no more emails from us, write to the same address.</li>
+<li>If you are a member of a site that uses the app, ask the owner of that site. They decide what is kept about you. If they need our help, we give it.</li>
+</ul>
+<h2>Children</h2>
+<p>The app is a business tool for site owners and is not directed at children.</p>
 <h2>Changes</h2>
-<p>If this policy changes, the new version is posted at this address with a new effective date.</p>
+<p>If the app changes what it does with data, we update this policy and its effective date.</p>
 <h2>Contact</h2>
-<p>Questions: prometheus.maker@proton.me.</p>
+<p>Questions or requests: prometheus.maker@proton.me.</p>
 <p class="mut">Membership Card: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
