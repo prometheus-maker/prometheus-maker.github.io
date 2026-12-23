@@ -5,29 +5,66 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: PDF Viewer: Document Library</h1>
-<p>Effective date: 2026-11-10</p>
+<p>Effective date: 2026-12-23</p>
 <p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
 <p>Contact: prometheus.maker@proton.me</p>
-<p>This policy describes what the PDF Viewer: Document Library app (&quot;the app&quot;) does with data.</p>
+<p>This policy describes what the PDF Viewer: Document Library app (&quot;the app&quot;) does with data. &quot;You&quot; is the owner of the site the app is installed on.</p>
 <h2>What the app does</h2>
-<p>The app adds a list to pages of your Wix site that shows the documents in one or more folders of your site&#x27;s Media Manager, and lets visitors open or download them.</p>
-<h2>Data the app handles</h2>
+<p>The app adds a list to pages of your Wix site that shows the documents in one or more folders of your site&#x27;s Media Manager, and lets visitors open or download them. On the Pro plan it can also count views and downloads and ask visitors for an email address.</p>
+<h2>Files the app reads</h2>
 <ul>
-<li>Document details: the app&#x27;s backend on Wix asks the Wix Media Manager for the public documents in the folders you picked: file name, file address, size and the date it was added. It never reads private files, and it never copies, stores or changes any file.</li>
-<li>Folder names: the settings panel lists your Media Manager folders by name, with how many documents each one holds, so you can pick one. This list is only answered for the site&#x27;s owners and collaborators, not for visitors.</li>
-<li>Widget settings: the folders you picked, your heading, colours, font and display options. Wix stores them with your site, like the settings of any other element.</li>
-<li>Plan status: the widget and its panel ask the app&#x27;s backend whether your site is on the free or the paid plan. The backend asks Wix and answers with that one fact and the app instance ID.</li>
-<li>Browser storage: the visitor&#x27;s browser keeps the last document list it saw (names, addresses, sizes, dates) so the list shows at once on the next visit; the dashboard page remembers whether you closed its intro box.</li>
+<li>Documents: the app&#x27;s backend on Wix asks the Media Manager for the public documents in the folders you picked: file name, file address, size and the date it was added. It never lists private files, and it never copies, moves or changes any file.</li>
+<li>No folder picked yet: until you pick one, the list shows the public documents at the top level of the Media Manager or, if there are none, those of the fullest public folder, so the page is not empty. A folder whose name marks it as members-only is never chosen this way.</li>
+<li>Top level of the Media Manager: public documents that lie outside any folder can be listed too. Anyone who can see your site can ask the app for that list, even if you picked another folder. Keep a document private in the Media Manager if you do not want it listed.</li>
+<li>Folder names: the settings panel and the app&#x27;s dashboard list your folders by name, with how many documents each one holds. That full list is given only to you and your site&#x27;s collaborators. Visitors&#x27; browsers get the names of the folders you show as tabs, members-only ones included, and the name of the folder the app shows until you pick one.</li>
+<li>Members-only folders: if the name of a folder, or of a folder above it, starts with [Members] or a lock, the app gives its documents only to logged-in members of your site, to you and to your collaborators. The mark works within seconds. The app reads from Wix whether the caller is logged in and does not save who it was. This hides the list; it does not lock the files. Anyone who already has a file&#x27;s direct address can still open it.</li>
+<li>Pictures (Pro): for cover pictures the app reads the public image files in the same folders and the pictures you pick in the dashboard. It keeps only the picture&#x27;s address.</li>
 </ul>
-<p>The backend stores nothing and keeps no logs of visitors.</p>
-<h2>Site visitors</h2>
-<p>The widget does not set cookies, does not track visitors and does not collect anything they do. When a visitor opens or downloads a document, their browser loads the file from Wix&#x27;s own file servers, as it would for any file linked on your site.</p>
+<h2>What is stored on your site</h2>
+<p>Your settings (the folders you picked, heading, colors, font and display options) are stored by Wix with your site, like those of any other element. The app also has its own storage inside your site at Wix. Visitors cannot read it.</p>
+<ul>
+<li>Emails (Pro, off until you switch it on): when a visitor types an email address to open or download a document, the app stores the address with the document, its folder, the day and the time. When the same browser later opens or downloads another document, the app stores the same address for that document too, without asking again.</li>
+<li>Counts (Pro): one row per document per day with the number of views and downloads, and short codes made from random visitor ids, so the same visitor counts once a day for each document, views and downloads separately. Rows saved by an earlier version may hold the random ids themselves.</li>
+<li>Cover pictures (Pro): the document, its folder and the address of the picture you picked.</li>
+<li>Review request (every plan): a short note of whether and when the app asked you for a review, since when your published list has had documents, and whether and since when you have a paid plan. Our server may add a note that your site has already left a review, so the app stops asking. It holds nothing about your visitors.</li>
+</ul>
+<h2>In your visitors&#x27; browsers</h2>
+<p>The app sets no cookies and does not follow visitors across sites. It keeps these in the browser&#x27;s own storage for your site:</p>
+<ul>
+<li>the last document list, so it shows at once on the next visit; a list with a members-only folder is never kept,</li>
+<li>which plan your site is on and the app&#x27;s id for your site, used for 15 minutes,</li>
+<li>on Pro, a random id made for that browser, used only to count a visitor once a day,</li>
+<li>on Pro with the email request on, the email address the visitor typed, so the same browser is not asked again,</li>
+<li>on Pro with the email request on, a short code for each email and document saved that day, so the same one is not sent twice.</li>
+</ul>
+<p>Visitors can clear these with their browser&#x27;s site data. To stop floods of requests, the app&#x27;s backend on Wix also remembers for about five minutes, in memory only, how many counts and emails came from one visitor pass. When a visitor opens or downloads a document, the browser loads the file from Wix&#x27;s file servers, like any file linked on your site.</p>
+<h2>If you ask visitors for an email</h2>
+<p>The addresses are collected for you, and you decide how to use them. You are responsible for telling your visitors why you ask and what you do with their address, for example in your own privacy policy, and for having any consent the law requires. The request does not make the files private.</p>
+<h2>Exporting and deleting</h2>
+<ul>
+<li>Export: on Pro, &quot;Download CSV&quot; on the app&#x27;s dashboard page gives you the last 30 days of counts and every email collected so far.</li>
+<li>Delete emails: &quot;Delete collected emails&quot; on the same page removes one person&#x27;s address, for every document, or all collected emails. This cannot be undone. You and your collaborators can do this on any plan. The emails are not deleted on a schedule. A visitor who wants to be removed should ask you, because you hold the list.</li>
+<li>What deleting does not reach: a visitor&#x27;s own browser still remembers the address they typed. If they open a document there again while the email request is on, the address is stored again. Clearing the browser&#x27;s site data prevents that.</li>
+<li>Counts: they are not deleted on a schedule and there is no button to delete them. They hold no email addresses.</li>
+<li>If Pro ends: the app stops asking for emails and stops counting, and the table of views and downloads closes. The collected emails stay on your site, and the dashboard page still lets you download or delete them. The app does not delete the counts and cover choices; it uses them again if you return to Pro.</li>
+<li>If you remove the app: the list, the counting and the email request stop, and you can no longer reach the collected emails through the app. Download or delete them before you remove it. The app does not delete its storage when it is removed; what happens to it then is up to Wix.</li>
+</ul>
 <h2>Where the data goes</h2>
-<p>Nowhere outside Wix. The developer never receives your files, your folder names or anything about your visitors, and nothing is shared with anyone else.</p>
+<p>The app&#x27;s pages and its storage run on Wix. We do not sell data or use it for advertising. We receive only what is described here:</p>
+<ul>
+<li>Visitor pass: every app on a Wix site needs a pass from Wix to load its data. If Wix does not hand it over within a few seconds, the page asks a small relay of ours, hosted by Cloudflare. The relay receives your site&#x27;s address and, as with any web request, the visitor&#x27;s network address and browser details. It fetches the pass from your own site, keeps that pass for up to five minutes for the next visitor, and stores nothing about the visitor.</li>
+<li>Checks of sites: our server regularly opens the published home page and some linked pages of sites that have the app, as any visitor could, to see whether the list is there. It keeps the site address, the page, and the list&#x27;s settings. On sites with a paid plan it also asks the app for the plan and the document list, and keeps the app&#x27;s id for your site, the plan and its payment details as Wix reports them to us (not card numbers), the app version and the beginning of the public answer, which can include names and addresses of public documents. Results are kept on our server and in our private storage at GitHub, earlier ones included. These checks do not read collected emails or counts.</li>
+<li>Live check: when you open the app&#x27;s dashboard page, the backend reads your published home page and up to 20 pages it links to, as any visitor could, to tell you whether the list is live. It keeps the result in memory for up to 15 minutes and your site&#x27;s address for up to six hours.</li>
+<li>More apps list: the dashboard page downloads a public list of our other apps from our website, which is hosted by GitHub. The request does not name you or your site; as with any web request, the host sees your network address and browser details. Visitors&#x27; pages do not load it.</li>
+<li>Error messages: the backend writes technical error messages to its log at Wix. The app does not add visitors&#x27; email addresses to them.</li>
+</ul>
+<h2>Emails to you</h2>
+<p>Wix gives us a contact email address for a site that installs the app. We use it for two automatic emails: one with setup steps after you install, and one question if you remove the app. An address gets each of the two at most once, even if it has several of our apps. If you do not want them, tell us at prometheus.maker@proton.me. Our server keeps the address together with your site&#x27;s address, also after you remove the app, and a record of what we sent.</p>
+<p>These emails go to the address Wix gives us. The app does not send us the emails your visitors leave.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <h2>Contact</h2>
-<p>Questions: prometheus.maker@proton.me.</p>
+<p>Questions or requests: prometheus.maker@proton.me.</p>
 <p class="mut">PDF Viewer: Document Library: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
