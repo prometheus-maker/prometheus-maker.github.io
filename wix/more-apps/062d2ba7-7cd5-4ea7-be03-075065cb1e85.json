@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-23T09:53:42Z",
+ "apps": [
+  {
+   "id": "a8dd90c9-8cc7-4cad-99d0-dfdb1a4cb320",
+   "name": "Christmas Gift Guide",
+   "line": "Holiday gift guide for every sale season",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3ca78827750f4845881418e238c02261~mv2.png"
+  },
+  {
+   "id": "ebc117c0-49ba-4dcf-afd3-95ab454444fa",
+   "name": "Snow Effects",
+   "line": "Snowfall effect for Christmas and the holidays",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7976cf019f16418f9e423762af8e5125~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  },
+  {
+   "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
+   "name": "Bulk Coupon Generator",
+   "line": "Bulk coupon codes for every sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
+  },
+  {
+   "id": "087c462c-98e7-46b7-ae1f-70d2ed4db4b1",
+   "name": "Free Shipping Bar & Cart Goal",
+   "line": "A bar showing the amount left for free shipping",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2be4fb17e49347148a85cfdb9b9caff9~mv2.png"
+  },
+  {
+   "id": "58e61bef-57eb-4b80-b614-847e2e2512c8",
+   "name": "Exit Intent Popup",
+   "line": "Catch leaving visitors with a coupon code",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bebf0bd5450c424bb188a3c9c3c6bbe7~mv2.png"
+  }
+ ]
+}
