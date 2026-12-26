@@ -15,9 +15,15 @@
 <li><b>100*</b> matches every code that starts with 100.</li>
 <li><b>SW1A</b> matches a whole UK district.</li>
 <li><b>97214-1234</b> matches a ZIP+4 code.</li>
+<li><b>114 55</b>, <b>00-950</b>, <b>1011 AB</b>: spaces and dashes inside a code do not matter, in your list or in what the visitor types.</li>
 </ul>
+<p>Write a range with whole codes: 97200-97299, not 9720-9729. For everything that starts with 972, type 972*. One zone can hold 5,000 entries.</p>
+<h2>What Settings warns about</h2>
+<p>Entries that no code of your country can match, codes that are also in an earlier zone (the earlier zone answers), and a fee that is not one amount.</p>
+<h2>Typing errors</h2>
+<p>If a visitor types something that is no full code, such as 9721, the box asks again instead of saying no.</p>
 <h2>Mixed zones</h2>
-<p>A zone can hold several patterns at once, so one zone can cover a list of towns and a wildcard. Matching runs in the visitor's browser, so the answer is instant and no code leaves the page.</p>
+<p>A zone can hold several patterns at once, so one zone can cover a list of towns and a wildcard. Matching runs in the visitor's browser, so the answer is instant. A code leaves the page only if the visitor sends you their email.</p>
 <h2>Fees and terms</h2>
 <p>Each zone carries its delivery fee. Premium adds a minimum order, a free-delivery threshold and a delivery time, which appear with the yes answer.</p>
 <h2>Country matters for restaurant areas</h2>
