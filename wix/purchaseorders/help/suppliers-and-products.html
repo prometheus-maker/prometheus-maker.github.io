@@ -4,21 +4,20 @@
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../purchaseorders/">This app</a> · <a href="../support.html">Support</a></header>
-<p class="mut"><a href="./">All Purchase Orders: Reorder guides</a> · <a href="../support.html">Support</a></p>
+<p class="mut"><a href="./">All Reorder: Purchase Orders guides</a> · <a href="../support.html">Support</a></p>
 <h1>Add suppliers and connect products</h1>
 <h2>Add a supplier</h2>
-<p>Open the <b>Suppliers</b> tab and press <b>Add supplier</b>. Fill in:</p>
-<ul><li><b>Name</b>: required.</li><li><b>E-mail</b> and <b>Phone</b>: shown on the supplier row and used by the order sheet.</li><li><b>Lead time (days)</b>: how long delivery usually takes. The default is 7.</li><li><b>Notes</b>: anything you want beside the supplier.</li></ul>
-<p>Press <b>Save supplier</b>. The app refuses a supplier with no name and refuses a duplicate of a supplier you already have. Press <b>Edit</b> to change a supplier or <b>Delete</b> to remove it.</p>
+<p>Open Suppliers and press Add supplier. The name is required. Email, phone, lead time in days and notes are for you; the email is also printed on the order sheet. Press Save supplier. Edit changes a supplier. Delete asks first and tells you how many products use the supplier.</p>
 <h2>Pick a supplier for each product</h2>
-<p>Open the <b>Reorder list</b> tab. Each product that needs reordering has a supplier drop-down in its row. Pick the business you buy that product from. The choice is saved straight away and is remembered the next time the product drops below its point.</p>
-<h2>Product rules on Premium</h2>
-<p>On <b>Premium</b>, opening the supplier form also shows a <b>Product rules</b> card. There you can set a reorder point and an order quantity for each product. When a product has no rule, the defaults from <b>Settings</b> are used.</p>
-<h2>How the quantity to order is picked</h2>
-<p>When a product has its own order quantity on Premium and it is above zero, the app orders that quantity. Otherwise it orders enough to cover the gap between stock plus units on order and the reorder point. If the product is not below the point, or the gap rounds to zero, it falls back to the <b>Default order quantity</b>.</p>
-<h2>The free plan limits</h2>
-<p>Free covers up to 5 suppliers and 5 purchase orders in total. The reorder list shows how many of each are left. Premium removes both limits.</p>
-<p>Next: <a href="reorder-list-and-orders.html">work the reorder list and create purchase orders</a>, <a href="receive-goods-and-stock.html">receive goods and stock</a>.</p>
+<p>On the Reorder list each product has a supplier menu. The choice is saved at once and remembered.</p>
+<h2>A rule for each product (Premium)</h2>
+<p>Use Find a product at the top of the Reorder list. Search by SKU or name and set the supplier, supplier product number, reorder point and order quantity. Import CSV sets them for many products at once.</p>
+<h2>How many are ordered</h2>
+<p>On Premium, a product with its own order quantity is ordered in that quantity. Otherwise the app orders what is missing to reach the reorder point, and never less than the Default order quantity in Settings.</p>
+<h2>Prices (Premium)</h2>
+<p>Press Prices beside a supplier to see what each product cost on orders you marked as sent, and the cost before it.</p>
+<h2>Free plan limits</h2>
+<p>Free covers 5 suppliers and 5 purchase orders in total. Premium removes both limits.</p>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
