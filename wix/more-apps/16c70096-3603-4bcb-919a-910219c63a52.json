@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T09:49:56Z",
+ "apps": [
+  {
+   "id": "63812a1b-10a4-458e-8060-4e1910b346ca",
+   "name": "Blog Backup",
+   "line": "Back up every blog post as a ZIP file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_373683fde5ac4c60b5cfa37b1f78a53f~mv2.png"
+  },
+  {
+   "id": "15410030-afca-49e1-9b51-742fc414040b",
+   "name": "Blog Comment Alerts",
+   "line": "Every new blog comment, sent to your inbox",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2fb80e2e67d84cd7a65c2b040da14db6~mv2.png"
+  },
+  {
+   "id": "117ca4ac-e5ae-4edd-ab2f-9f755c6ddcb8",
+   "name": "Blog RSS Feed",
+   "line": "Full-text RSS feeds of your blog for newsletters",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8c08c664e6ea4d82ab8d1dbfa3a885df~mv2.png"
+  },
+  {
+   "id": "9d7b6ddb-ff06-450b-9998-2eafbf764b30",
+   "name": "Reviews Export",
+   "line": "Back up every product review as a CSV file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_14662a33013d4f0eb78235d1facc1638~mv2.png"
+  },
+  {
+   "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
+   "name": "Contacts Backup",
+   "line": "Every contact and member in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
+  },
+  {
+   "id": "f96e0491-7390-4ac4-a6f7-e90230d945b6",
+   "name": "Media Library Backup",
+   "line": "A dated backup list of every image and file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5c5b601495db44df9f3ded7b9d09b838~mv2.png"
+  }
+ ]
+}
