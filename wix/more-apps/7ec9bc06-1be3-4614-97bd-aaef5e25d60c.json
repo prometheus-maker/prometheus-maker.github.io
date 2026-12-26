@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T09:48:20Z",
+ "apps": [
+  {
+   "id": "cc5949a7-a75a-4519-ab25-109b9c480781",
+   "name": "Class Quorum",
+   "line": "Cancels a class that misses its minimum bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7f615c1ea6264804b52b335f6df2b6ed~mv2.png"
+  },
+  {
+   "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
+   "name": "Weekly Timetable",
+   "line": "Your weekly classes as a timetable on any page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_af25c83af07f41148b0cc784c822ae3e~mv2.png"
+  },
+  {
+   "id": "531723e6-cbd7-4b07-96cf-056e1eed60ae",
+   "name": "Day Sheet",
+   "line": "A printable day sheet of today's bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d3fe9bea89b44fafb2c181ca286af6fb~mv2.png"
+  },
+  {
+   "id": "5ed585b4-cbb1-4c85-a5e3-96a2e0e810e2",
+   "name": "Roll Call",
+   "line": "An attendance list showing who has paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_6be650f6dbad4c7992613e783790881b~mv2.png"
+  },
+  {
+   "id": "9077f88d-889d-4ec9-831d-0467cf2c4000",
+   "name": "Room Guard",
+   "line": "Stops two bookings taking the same room dates",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_77ae0fb02df94ad98856edbf9ef90057~mv2.png"
+  },
+  {
+   "id": "b5d750db-f9fe-401f-ab47-d5392496096d",
+   "name": "Shift Roster",
+   "line": "Shift roster and staff rota planner, weekly",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ba7f7dae5864319b45ab27ddbc73d43~mv2.png"
+  }
+ ]
+}
