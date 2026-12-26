@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T08:05:52Z",
+ "apps": [
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
+   "name": "Contacts Backup",
+   "line": "Every contact and member in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
+  },
+  {
+   "id": "16c70096-3603-4bcb-919a-910219c63a52",
+   "name": "Comments Backup",
+   "line": "Save blog comments and replies as a CSV",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9ef1fa9a176a41fdb72ba8e4d91a47e8~mv2.png"
+  },
+  {
+   "id": "72fb4461-7d84-4169-b216-669f3550b378",
+   "name": "Sold Count",
+   "line": "Show real sold counts on product pages",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ddca18eb6cbe4c93bc248e488c2f77ea~mv2.png"
+  },
+  {
+   "id": "f96e0491-7390-4ac4-a6f7-e90230d945b6",
+   "name": "Media Library Backup",
+   "line": "A dated backup list of every image and file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5c5b601495db44df9f3ded7b9d09b838~mv2.png"
+  },
+  {
+   "id": "2dc2eae1-6e87-42a3-9452-c66304f904c4",
+   "name": "Form Backup",
+   "line": "Every form answer saved to a CSV you can keep",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9d2de0de3d864dad922013bb4bc3034d~mv2.png"
+  }
+ ]
+}

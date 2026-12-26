@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T08:05:51Z",
+ "apps": [
+  {
+   "id": "fe7b088d-464d-4ec7-90a6-b5272893fbb9",
+   "name": "Price Calculator",
+   "line": "Visitors pick services; the total updates live",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9b4cc56142bb4f269c447e43950e6188~mv2.png"
+  },
+  {
+   "id": "e0cb533a-f4d2-4847-a0f3-7a8d97d51a11",
+   "name": "Plan Compare",
+   "line": "A side-by-side plan table made from your plans",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b3d616069a9e48258e48e6e3cc7202a0~mv2.png"
+  },
+  {
+   "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
+   "name": "Bulk Coupon Generator",
+   "line": "Bulk coupon codes for every sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
+  },
+  {
+   "id": "1e023df1-98fb-47ab-8aa3-2244a44d4779",
+   "name": "ROI Calculator",
+   "line": "Visitors see payback time and yearly return",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0a6356244ef4473fac5812184259c331~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  },
+  {
+   "id": "12dddc53-6aad-4b0e-8508-1032579b2a84",
+   "name": "Loan Calculator",
+   "line": "Monthly mortgage and loan payment calculator",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a8bf79d80e8241019d0f0339c32e648d~mv2.png"
+  }
+ ]
+}
