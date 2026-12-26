@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T22:06:21Z",
+ "apps": [
+  {
+   "id": "12dddc53-6aad-4b0e-8508-1032579b2a84",
+   "name": "Loan Calculator",
+   "line": "Monthly mortgage and loan payment calculator",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a8bf79d80e8241019d0f0339c32e648d~mv2.png"
+  },
+  {
+   "id": "fe7b088d-464d-4ec7-90a6-b5272893fbb9",
+   "name": "Price Calculator",
+   "line": "Visitors pick services; the total updates live",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9b4cc56142bb4f269c447e43950e6188~mv2.png"
+  },
+  {
+   "id": "8f0e8af0-0284-459c-acbd-411761ecbdf0",
+   "name": "Graphlet",
+   "line": "Add bar, line, pie and donut charts, no code",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b34f19e6b68a49609cd9eedf81ea0cc3~mv2.png"
+  },
+  {
+   "id": "93251a4c-58a5-4077-aa05-6e48395bacb4",
+   "name": "Pricing Table",
+   "line": "Your plans side by side with prices and buttons",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_77d919b585c5414cafe7ae558954b0a3~mv2.png"
+  },
+  {
+   "id": "39fa5286-d2dd-4706-a414-8ec9aa06705d",
+   "name": "Catering Quote Calculator",
+   "line": "A catering quote form built from your menu",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b53d4d2d82434d54a96f151ece6c3b11~mv2.png"
+  }
+ ]
+}
