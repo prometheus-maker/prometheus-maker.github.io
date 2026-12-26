@@ -13,28 +13,37 @@
 </ul>
 <h2>Quick answers</h2>
 <h3>What is in the export?</h3>
-<p>One row per product and info section: product_id, product_name, product_slug, section_name, section_title and section_text. Products without info sections get one row with empty section cells, so you can fill them in.</p>
+<p>One row per product and info section: product_id, product_name, product_slug, section_name, section_title and section_text. Products without info sections get one row with empty section cells, so you can fill them in. Pictures and videos stay in the store and are not in the file.</p>
 <h3>How do I change a text on every product?</h3>
 <p>Info sections are shared between products. Put the new text on every row of that section (fill down in your spreadsheet) and import: the section is updated once and every product that uses it shows the new text. The dry run says how many products that is.</p>
 <h3>How do I give one product its own text?</h3>
 <p>Change the text only on that product&#x27;s row. The import makes a new section for it, named like &quot;Shipping Info (crew-t-shirt)&quot;, and leaves the shared one alone for the other products.</p>
 <h3>How do I add or remove a section?</h3>
-<p>Add a row with the product and the section name to add it. Delete the row to remove it. A product&#x27;s rows list all the sections it should have, in page order. Products that are not in the file are not touched.</p>
+<p>Add a row with the product and the section name to add it. Delete the row to remove it. A product&#x27;s rows list all the sections it should have, in page order. Products that are not in the file keep their list of sections. If you change the text of a shared section, it changes on every product that uses it; when some of those are not in the file, the app asks you to tick a box first.</p>
+<h3>How do I change a word in all sections at once?</h3>
+<p>Open Find &amp; replace (Premium). It searches titles and texts, in all sections or in one, and shows every change before it is saved. Pictures and formatting stay. A match that is part bold and part not is left as it is, and the page says so.</p>
 <h3>Can I write plain text instead of HTML?</h3>
 <p>Yes. Plain text becomes one paragraph per line. HTML with paragraphs, bold, italic, lists and links is kept.</p>
-<h3>How do I undo an import?</h3>
-<p>Open History &amp; undo, press Undo on the import and check the dry run. It puts the changed products back and deletes the sections the import created if nothing uses them. The undo files live in your browser; download them if you work from several computers.</p>
+<h3>How many products can I change on the free plan?</h3>
+<p>Up to 10 products per import. Products that share a section whose text changes count too. The export has no limit.</p>
+<h3>Why does a file download when I press Apply?</h3>
+<p>It is the undo file, named info-sections-undo with the date and time. Every run saves one to your computer before the first change: each import, category change, find and replace, and undo. Keep it. It works in any browser, for the same site.</p>
+<h3>How do I undo a run?</h3>
+<p>Open History &amp; undo, press Undo on the run and check the dry run. It puts back what that run changed, pictures included, leaves later changes to other products alone, and deletes the sections the run made if no product uses them.</p>
+<h3>My History &amp; undo list is empty</h3>
+<p>The list is kept in one browser and starts empty after an app update. Your store is not changed by that. Press &quot;Undo from a file&quot; and choose the undo file on your computer.</p>
+<h3>My undo file ends with .csv</h3>
+<p>It comes from an earlier version of the app. Load it under Import CSV: it puts the old titles, texts and section lists back. Pictures are not in a CSV file, and sections that run had made stay in the store, unused.</p>
+<h3>The page was closed during a run</h3>
+<p>The next time you open the app, a red notice names the run. Undo it in History &amp; undo, or do the same run again to finish it.</p>
+<h3>Some products were not written</h3>
+<p>The result names each one and says why. Press Reload and do the same run again: only what is missing is written. History &amp; undo keeps the names too.</p>
+<h3>What happens to pictures in a section?</h3>
+<p>If an import changes the text of a section that has a picture or video, the new text replaces it, and the dry run warns you first. Undo brings the picture back. Find &amp; replace leaves pictures where they are.</p>
+<h3>Letters like é, ł or č look wrong</h3>
+<p>The spreadsheet did not save the file as UTF-8. In Excel choose &quot;CSV UTF-8&quot;, or use the tab-separated format.</p>
 <h3>My store shows a note about the earlier catalog</h3>
 <p>The app works with the new product catalog (Catalog V3). On the earlier catalog the store&#x27;s own CSV export already includes the info section columns.</p>
-<h2>Guides</h2>
-<ul>
-<li><a href="help/setup.html">Set up Info Sections on your Wix site</a></li>
-<li><a href="help/export-your-sections.html">Export your product info sections to CSV</a></li>
-<li><a href="help/edit-and-import.html">Edit the CSV and import it back</a></li>
-<li><a href="help/one-product-text.html">Give one product its own text</a></li>
-<li><a href="help/premium.html">What Premium adds to Info Sections</a></li>
-<li><a href="help/">All Info Sections: CSV Export guides</a></li>
-</ul>
 <p class="mut">Info Sections: CSV Export: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
