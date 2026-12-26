@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LogGrid privacy note: LogGrid for JetBrains IDEs</title>
+<meta name="description" content="What the LogGrid plugin for JetBrains IDEs does with data.">
+<link rel="canonical" href="https://prometheus-maker.github.io/jetbrains/loggrid/privacy.html">
+<link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+</head><body><main>
+<nav class="nav"><a class="brand" href="https://prometheus-maker.github.io/"><img src="/mark.svg" width="28" height="28" alt=""> Prometheus</a>
+<a href="https://prometheus-maker.github.io/jetbrains/loggrid/eula.html">EULA</a><a href="https://prometheus-maker.github.io/jetbrains/loggrid/privacy.html">Privacy</a><a href="mailto:prometheus.maker@proton.me">Email</a></nav>
+<h1>LogGrid privacy note</h1>
+<p>LogGrid is a plugin for JetBrains IDEs published by RiverHub d.o.o. (&quot;we&quot;, &quot;us&quot;). This note explains what the plugin does with data. It applies to the LogGrid plugin only; the JetBrains IDE and JetBrains Marketplace have their own privacy policies.</p>
+<h2>What LogGrid does not do</h2>
+<p>LogGrid sends no data anywhere. The plugin has no network code: it opens no sockets, makes no HTTP or other requests, has no telemetry, analytics, crash reporting, usage statistics, ads or user accounts, and does not check for updates on its own. It does not send log contents, file names, paths, settings or identifiers to us or to anyone else.</p>
+<h2>What LogGrid reads and writes on your computer</h2>
+<ul>
+<li><strong>Log files you open.</strong> LogGrid reads only the local log files you open in the IDE, to show them as a table. It never modifies, moves or uploads those files.</li>
+<li><strong>Plugin settings.</strong> Your choices (custom regex formats, filter options, preferences) are stored locally by the IDE in the plugin&#x27;s settings file (<code>loggrid.xml</code>) in the IDE configuration directory.</li>
+<li><strong>Saved column layouts (paid feature).</strong> Layouts you save (name, file glob, columns and key aliases) are stored locally in <code>loggrid-layouts.xml</code> in the IDE configuration directory.</li>
+<li><strong>Temporary index files (paid feature, files over 50 MB).</strong> For local files over 50 MB opened with a license or trial, LogGrid creates a temporary index file under <code>&lt;IDE system directory&gt;/loggrid/index/</code> to keep the IDE responsive. These files contain only offsets, lengths, levels and timestamps read from the log file; they are deleted when the editor closes, and leftovers older than one day are deleted at the next IDE start.</li>
+<li><strong>Export files (paid feature).</strong> When you export filtered rows to CSV or JSONL, the plugin writes the file you choose with the IDE&#x27;s save dialog to your local disk.</li>
+</ul>
+<h2>License and trial</h2>
+<p>License activation, trial management and payment are handled by the JetBrains IDE and JetBrains Marketplace using the product code <code>PLOGGRID</code>. The plugin uses the IDE&#x27;s licensing API (<code>LicensingFacade</code>) to check locally whether a license or trial is present. The plugin does not contact JetBrains servers itself and does not receive or store your JetBrains account credentials or payment details. JetBrains&#x27; processing of licensing and purchase data is described in the JetBrains privacy policy.</p>
+<h2>Personal data</h2>
+<p>We do not collect, receive, store or share personal data through the plugin. Because the plugin sends nothing anywhere, there is no data controller relationship from us for plugin usage, no data transfers to third countries, no profiling and no automated decision-making by the plugin.</p>
+<h2>Contact</h2>
+<p>Questions about this notice: <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a>, RiverHub d.o.o., Croatia.</p>
+<p class="mut">Version 1.0 — 2026-12-26.</p>
+<footer>LogGrid is published by RiverHub d.o.o. · <a href="https://prometheus-maker.github.io/jetbrains/loggrid/eula.html">EULA</a> · <a href="https://prometheus-maker.github.io/jetbrains/loggrid/privacy.html">Privacy note</a></footer>
+</main></body></html>
