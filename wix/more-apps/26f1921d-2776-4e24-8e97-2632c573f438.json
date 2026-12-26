@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T17:35:23Z",
+ "apps": [
+  {
+   "id": "fe5fc097-1326-4312-a9d4-14e959177b46",
+   "name": "Shelf Labels",
+   "line": "Print shelf labels with prices and barcodes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_71a1e54e671b42ddbed789e105e97fbc~mv2.png"
+  },
+  {
+   "id": "31883c6a-082b-407d-8609-17bb36857636",
+   "name": "Pack & Ship",
+   "line": "Packing slips and pick lists from your orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ca84ccc9bd7480f9dea577f59323293~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "39369615-1011-4d60-95c8-95e132e82550",
+   "name": "Low Stock Alert",
+   "line": "Low stock alerts and one reorder list",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c26fa671764b42f8901e5324719be8b2~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  }
+ ]
+}
