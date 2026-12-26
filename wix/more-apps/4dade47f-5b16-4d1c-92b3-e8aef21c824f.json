@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T21:10:23Z",
+ "apps": [
+  {
+   "id": "b5d750db-f9fe-401f-ab47-d5392496096d",
+   "name": "Shift Roster",
+   "line": "Plan your team's shifts on one weekly board",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ba7f7dae5864319b45ab27ddbc73d43~mv2.png"
+  },
+  {
+   "id": "c53bddc7-2f9a-4d0f-9e5e-f0cfca944b3b",
+   "name": "Team",
+   "line": "Staff cards synced from your booking team",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bd2cb974ee054cdd8d41eac89bad28fa~mv2.png"
+  },
+  {
+   "id": "18da6bd8-d3ec-4cb5-b1ec-7b33fa1a478e",
+   "name": "Expense Claim",
+   "line": "Submit, approve and reimburse expense claims",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_15cfc1bec10a43798576c34ed0ed1726~mv2.png"
+  },
+  {
+   "id": "d3fa5ec3-e24d-4338-8744-6f59974ace44",
+   "name": "Payday",
+   "line": "A pay sheet for each staff member, from bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_dfbd13c0d933472da8e886ced8f35fdc~mv2.png"
+  },
+  {
+   "id": "3e8bac65-177f-4d67-b90d-846a764e5153",
+   "name": "Form to PDF",
+   "line": "Bulk-print form submissions as one PDF or ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63f43c4d04994bf597083429e5e1ca81~mv2.png"
+  },
+  {
+   "id": "4cab9d2f-ed9b-42c6-acf5-229b74fa69ba",
+   "name": "Badge Wall",
+   "line": "Members grouped by badge on a live badge wall",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bd8fc3d1a793426086e35deac53b1b8a~mv2.png"
+  }
+ ]
+}
