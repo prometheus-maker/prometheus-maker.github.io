@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T16:34:36Z",
+ "apps": [
+  {
+   "id": "2dc2eae1-6e87-42a3-9452-c66304f904c4",
+   "name": "Form Backup",
+   "line": "Every form answer saved to a CSV you can keep",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9d2de0de3d864dad922013bb4bc3034d~mv2.png"
+  },
+  {
+   "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
+   "name": "Contacts Backup",
+   "line": "Every contact and member in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
+  },
+  {
+   "id": "5ce0f6d1-a439-4be2-9e60-c519fc5d401c",
+   "name": "PDF Viewer",
+   "line": "Put your PDFs on a page to read or download",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63846f16b3484336b65e79f5da960ee1~mv2.png"
+  },
+  {
+   "id": "8e9e9836-224f-4cc3-9a5d-c7b668617d98",
+   "name": "E-Invoice",
+   "line": "XRechnung & ZUGFeRD XML plus PDF from orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c29cd34e505941cfa3c706b486980279~mv2.png"
+  },
+  {
+   "id": "96c68eb0-50b8-48b3-92ec-f3ff3997b14d",
+   "name": "Certificates",
+   "line": "Course completion & attendance certificates",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ee154fd260c34bff9ace87f4166d1bf7~mv2.png"
+  },
+  {
+   "id": "34b31f9d-2a61-4a29-bd21-15afdfa42bb0",
+   "name": "Save Contact",
+   "line": "A save-contact card with tap-to-call and QR",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3fcde77fb801458c829cf8de85c69814~mv2.png"
+  }
+ ]
+}
