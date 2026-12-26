@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-26T09:48:20Z",
+ "updated": "2026-12-26T11:06:39Z",
  "apps": [
   {
    "id": "cc5949a7-a75a-4519-ab25-109b9c480781",
    "name": "Class Quorum",
-   "line": "Cancels a class that misses its minimum bookings",
+   "line": "Cancel a class that misses its minimum bookings",
    "icon": "https://static.wixstatic.com/media/a1a0a7_7f615c1ea6264804b52b335f6df2b6ed~mv2.png"
   },
   {
@@ -35,7 +35,7 @@
   {
    "id": "b5d750db-f9fe-401f-ab47-d5392496096d",
    "name": "Shift Roster",
-   "line": "Shift roster and staff rota planner, weekly",
+   "line": "Plan your team's shifts on one weekly board",
    "icon": "https://static.wixstatic.com/media/a1a0a7_1ba7f7dae5864319b45ab27ddbc73d43~mv2.png"
   }
  ]

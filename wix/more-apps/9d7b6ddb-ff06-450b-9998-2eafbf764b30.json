@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T08:05:52Z",
+ "updated": "2026-12-26T11:06:39Z",
  "apps": [
   {
    "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
@@ -17,7 +17,7 @@
   {
    "id": "16c70096-3603-4bcb-919a-910219c63a52",
    "name": "Comments Backup",
-   "line": "Save blog comments and replies as a CSV",
+   "line": "Back up every blog comment and reply as a CSV",
    "icon": "https://static.wixstatic.com/media/a1a0a7_9ef1fa9a176a41fdb72ba8e4d91a47e8~mv2.png"
   },
   {

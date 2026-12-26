@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T11:06:39Z",
+ "apps": [
+  {
+   "id": "d3fa5ec3-e24d-4338-8744-6f59974ace44",
+   "name": "Payday",
+   "line": "A pay sheet for each staff member, from bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_dfbd13c0d933472da8e886ced8f35fdc~mv2.png"
+  },
+  {
+   "id": "18da6bd8-d3ec-4cb5-b1ec-7b33fa1a478e",
+   "name": "Expense Claim",
+   "line": "Submit, approve and reimburse expense claims",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_15cfc1bec10a43798576c34ed0ed1726~mv2.png"
+  },
+  {
+   "id": "044bad33-7339-4deb-9e40-165c5b38864c",
+   "name": "Volunteer Shifts",
+   "line": "Fill Giving Tuesday shifts without group chat",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3d50b6f52d934cdd834b17e831f57268~mv2.png"
+  },
+  {
+   "id": "c53bddc7-2f9a-4d0f-9e5e-f0cfca944b3b",
+   "name": "Team",
+   "line": "Staff cards synced from your booking team",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bd2cb974ee054cdd8d41eac89bad28fa~mv2.png"
+  },
+  {
+   "id": "bb35c49c-5eb9-418b-afa5-fd4e558652fb",
+   "name": "Volunteer Hours",
+   "line": "Add up volunteer hours before Giving Tuesday",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c50f1b2c36b445beb34be0bf367afaea~mv2.png"
+  },
+  {
+   "id": "5a6c0eeb-fac1-45be-8a43-5ef26fe0cd7a",
+   "name": "Turnover",
+   "line": "Every checkout becomes a job for your cleaner",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9f13d4fce6534bb7a685e4f9bbba2a1e~mv2.png"
+  }
+ ]
+}
