@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What learners see and how progress is saved</title>
-<meta name="description" content="Logging in, starting the course, resume, and the status line under the player.">
+<meta name="description" content="Logging in, starting the course, carrying on later, and the status line under the player.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../scormplayer/">SCORM Course Player</a></header>
@@ -10,10 +10,10 @@
 <h2>A visitor who is not logged in</h2>
 <p>A logged-out visitor reads: Log in to your account to take this course. The course does not open until they log in, because the app saves progress to a member account.</p>
 <h2>A logged-in member</h2>
-<p>They press Start course and the course runs inside the page. It is the newest course in your library. The course talks to the standard SCORM 1.2 interface, so packages from common authoring tools run without changes.</p>
+<p>They press Start course and the course runs inside the page. It is the course you chose in the player&#x27;s Settings, or the newest one you added. The course must be a SCORM 1.2 course of up to 150 KB when unpacked.</p>
 <h2>What is saved</h2>
-<p>Each time the course commits, the app saves the lesson status, the raw score, the session time, the resume point and any suspend data. The member can close the page and come back to the same screen.</p>
-<p>Under the player a status line shows the saved state in plain words, such as Passed · 100% — saved to your account. It refreshes when the course reports a new state.</p>
+<p>Each time the course reports, the app saves the status, the score, the time spent and the place in the course. The member can close the page and carry on later, also on another device. Which screen opens then is up to the course.</p>
+<p>Under the player a status line shows the state in plain words, such as In progress or Passed. Passed shows only when the result is saved. If the connection drops, the line says that the result is not saved yet, and the app keeps trying while the page stays open.</p>
 <h2>In the editor</h2>
 <p>The editor shows a sample card and the line Ready when you publish, so you can lay the page out without a member present.</p>
 <p>Next: <a href="scores-and-program-steps.html">scores and program steps</a>.</p>

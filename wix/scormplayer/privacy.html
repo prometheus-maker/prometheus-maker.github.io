@@ -5,24 +5,35 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: SCORM Course Player</h1>
-<p>Effective date: 2026-12-13 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
+<p>Effective date: 2026-12-26 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the SCORM Course Player app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app plays a SCORM 1.2 course package on your Wix site. The site owner uploads a package in the Wix dashboard; a logged-in member plays it in a widget on a member page, and the app saves the member's progress and score.</p>
+<p>The app plays SCORM 1.2 courses on your Wix site. You upload a course in your dashboard. A logged-in member takes it on your site, and the app saves the member&#x27;s status, score and place in the course.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Course packages: the files in the zip the owner uploads, stored in the site's own Wix Data collection and served by the app's backend.</li>
-<li>Member identity: the signed-in member's Wix member ID, used to tie progress to the member who played the course.</li>
-<li>Progress: one row per member and course with lesson status, score, session time, resume point and suspend data, stored in the site's own Wix Data collections and visible to the site owner. The app deletes nothing on its own.</li>
-<li>Plan status: the app asks Wix whether the site is on the free or the paid plan, to apply the free plan's limits.</li>
+<li>Courses: the files in the zip you upload.</li>
+<li>Learners: the member ID of the logged-in member. It ties a result to the person who took the course.</li>
+<li>Results: one record for each member and course, with status, score, time spent, the place in the course and the notes the course itself keeps for resuming. What a course writes into those notes is up to the course.</li>
+<li>Names: for members who are in one of your Online Programs, the app reads their first and last name or nickname from Wix to show them in your dashboard and in the file you download. Names are not stored by the app.</li>
+<li>Program steps: if you link a course to a step, the app tells Wix to mark that step complete for a member who passes.</li>
+<li>Plan status: the app asks Wix which plan the site has and remembers the answer, so that Pro stays on when Wix does not answer.</li>
+<li>Review question: the app notes that it has asked you for a review, or that you left one, so it does not ask again.</li>
+<li>Opens: when you open the app&#x27;s dashboard page, one daily counter goes up in the developer&#x27;s own counter service, under a scrambled code for the installation. No name, address, site name or learner is sent.</li>
+<li>Other apps: the dashboard page loads a short list of our other apps from our public website. Nothing about you, your site or your learners is sent with it beyond what every web request carries.</li>
+<li>The published site: when you open the dashboard page, the app looks at your site&#x27;s public pages to say whether the player is on them.</li>
 </ul>
-<p>The app does not collect payments, card details, passwords or email addresses, and it sends no email.</p>
-<h2>Where the data goes</h2>
-<p>Everything is read and written through Wix&#x27;s own APIs by the app&#x27;s code running on Wix&#x27;s platform. The developer has no other server and never receives your quizzes, members or attempt data. Nothing is shared with anyone else. Removing the app stops all processing.</p>
+<h2>Who sees what</h2>
+<p>A logged-in member gets only their own result. The list of learners, their results and the CSV file are given only to people who may open your site&#x27;s dashboard. A visitor who is not logged in gets none of it.</p>
+<h2>Where the data is kept</h2>
+<p>Courses, results and settings are stored on your own Wix site, in the app&#x27;s own data. The developer receives none of it and shares nothing with anyone else.</p>
+<h2>What the developer keeps</h2>
+<p>Install details: Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. They are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date. Write to the address above if you want them deleted.</p>
+<h2>Removing a course, a learner or the app</h2>
+<p>If you remove a course, learners can no longer open it and it leaves the dashboard; the results stay in the app&#x27;s data on your site. To have a member&#x27;s results deleted, write to us. Removing the app stops all processing.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <h2>Contact</h2>
-<p>Questions: prometheus.maker@proton.me.</p>
+<p>Questions, or a request to see or delete data: prometheus.maker@proton.me.</p>
 <p class="mut">SCORM Course Player: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
