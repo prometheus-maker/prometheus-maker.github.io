@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T09:36:08Z",
+ "apps": [
+  {
+   "id": "7ec9bc06-1be3-4614-97bd-aaef5e25d60c",
+   "name": "Class Schedule Bulk Editor",
+   "line": "Cancel or move many class sessions in one run",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7bbc0fbcf188471b90ce3ca8c9bb4079~mv2.png"
+  },
+  {
+   "id": "0d2770c2-e356-4145-8782-80d9fd3156d1",
+   "name": "Booking Limits",
+   "line": "Caps on bookings per day, week or month",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1f2aafd207dd48f59660ce5ddf78fae6~mv2.png"
+  },
+  {
+   "id": "12bf9964-04fc-4185-8f0e-cdd7bd545d59",
+   "name": "Attendance",
+   "line": "Badges for members who reach 100 classes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a61cdc5299214859a3912b51b1221b0d~mv2.png"
+  },
+  {
+   "id": "531723e6-cbd7-4b07-96cf-056e1eed60ae",
+   "name": "Day Sheet",
+   "line": "A printable day sheet of today's bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d3fe9bea89b44fafb2c181ca286af6fb~mv2.png"
+  },
+  {
+   "id": "5ed585b4-cbb1-4c85-a5e3-96a2e0e810e2",
+   "name": "Roll Call",
+   "line": "An attendance list showing who has paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_6be650f6dbad4c7992613e783790881b~mv2.png"
+  },
+  {
+   "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
+   "name": "Weekly Timetable",
+   "line": "Your weekly classes as a timetable on any page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_af25c83af07f41148b0cc784c822ae3e~mv2.png"
+  }
+ ]
+}
