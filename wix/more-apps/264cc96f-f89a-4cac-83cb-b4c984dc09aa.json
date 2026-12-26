@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T16:27:39Z",
+ "apps": [
+  {
+   "id": "92f4561b-5eba-40a6-a9cf-ce5396ac43ee",
+   "name": "Legal Docs",
+   "line": "Privacy, cookie and terms pages in minutes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_363e72e3eafe498d893ad4f7eccc8aa2~mv2.png"
+  },
+  {
+   "id": "9c6b64d3-e103-428e-8f77-3aa1e0d707ed",
+   "name": "Privacy Requests",
+   "line": "A GDPR request form with your DPO contact card",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_abd02a9d74e64befaec591840451f6b2~mv2.png"
+  },
+  {
+   "id": "8d6bab18-ccd9-4cdd-9f93-5cbd9fe3b401",
+   "name": "EU Withdrawal Button & Log",
+   "line": "An EU cancel button and a request log",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b3b231fffa344e1a9726276c553d25ff~mv2.png"
+  },
+  {
+   "id": "e6a7a2d6-267b-4871-9cbf-5a03dab5c9bc",
+   "name": "GPSR",
+   "line": "Each product's EU safety details in one place",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ce342a9a0a5243739f3e0eef6cfc024f~mv2.png"
+  },
+  {
+   "id": "8e9e9836-224f-4cc3-9a5d-c7b668617d98",
+   "name": "E-Invoice",
+   "line": "XRechnung & ZUGFeRD XML plus PDF from orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c29cd34e505941cfa3c706b486980279~mv2.png"
+  },
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  }
+ ]
+}
