@@ -1,35 +1,51 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy: AI Chatbot: Site Assistant for Wix</title>
-<meta name="description" content="Privacy Policy for the AI Chatbot: Site Assistant app on Wix.">
+<title>Privacy Policy: AI Chatbot for Wix</title>
+<meta name="description" content="Privacy Policy for the AI Chatbot app on Wix.">
 <link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css">
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
-<h1>Privacy Policy: AI Chatbot: Site Assistant</h1>
-<p>Effective date: 2026-11-13</p>
-<p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
-<p>Contact: prometheus.maker@proton.me</p>
-<p>This policy describes what the AI Chatbot: Site Assistant app (&quot;the app&quot;) does with data.</p>
+<h1>Privacy Policy: AI Chatbot</h1>
+<p>Effective date: 2026-12-26 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
+<p>This policy describes what the AI Chatbot app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app adds a chat bubble to every page of your Wix site. Visitors type questions and get short answers written from your site&#x27;s own content: business info, store products, booking services, upcoming events, blog post titles and excerpts, and an FAQ you write.</p>
-<h2>Data the app handles</h2>
+<p>The app adds a chat bubble to every page of your Wix site. Visitors type questions and get short answers written by an AI service from your site&#x27;s own content: business info, store products, booking services, upcoming events, blog post titles and excerpts, and an FAQ you write.</p>
+<h2>Where visitors&#x27; questions go</h2>
 <ul>
-<li>Site content: the app&#x27;s backend reads your business info (name, description, address, phone, email, opening hours), product names, prices and short descriptions, booking service names and prices, upcoming event names, dates and places, and blog post titles and excerpts. It keeps a short text summary of them, plus your FAQ and chatbot settings, in a data collection on your site.</li>
-<li>Visitor questions: when a visitor sends a question, the backend sends the question, the last few messages of that chat and the matching parts of your site summary to the AI provider to write the answer. The default provider is DeepSeek (api.deepseek.com). If you add your own OpenAI or DeepSeek API key, that provider is used instead, under your own account with them.</li>
-<li>Question log: the last 200 visitor questions are kept as text in your site&#x27;s data collection, with the time and whether the chatbot could answer, so you can read them in the dashboard. Answers, names, e-mails and IP addresses are not logged. Visitors should not type personal details into the chat.</li>
-<li>Limits: to enforce reply limits the backend counts replies per site, and per visitor per hour. The per-visitor count uses a one-way hash of the visitor&#x27;s IP address or a random chat id, is kept for one hour and is never shown to anyone.</li>
-<li>Your API key (optional): stored on the app&#x27;s backend storage for your site only, used only to answer your visitors, never shown again in full and never sent to visitors&#x27; browsers.</li>
-<li>Plan status: the backend asks Wix whether your site is on the free or the paid plan.</li>
+<li>Without your own API key, each question goes to DeepSeek, an AI company in China (api.deepseek.com), which writes the answer.</li>
+<li>With your own OpenAI key, it goes to OpenAI, a company in the United States, under your account there. With your own DeepSeek key, it goes to DeepSeek under your account there.</li>
+<li>What is sent: the question (up to 500 characters), up to six earlier messages of that chat, the parts of your site content that match the question, the chatbot&#x27;s name, your business name, your contact line, and the local weekday, date and time of your business.</li>
+<li>What we do not add: the visitor&#x27;s name, internet address or an ID. Email addresses, phone numbers and anything else a visitor types into the question are sent as typed.</li>
+<li>The questions you ask yourself in the &quot;Try it&quot; box go the same way.</li>
+<li>How long the AI company keeps what it receives, and what else it does with it, is set by its own policy: https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html and https://openai.com/policies/privacy-policy/.</li>
+<li>If your visitors&#x27; questions must not go to China, use your own OpenAI key or do not use the app.</li>
+</ul>
+<h2>What is kept with your site&#x27;s data at Wix</h2>
+<ul>
+<li>Question log: about the last 200 visitor questions, with the time, whether the chatbot could answer and, if not, why. Email addresses and long numbers are replaced by [email] and [number] before a question is saved. Other personal details a visitor types, such as a name, stay in the text. Answers and internet addresses are not saved. A question stays until newer ones replace it or you delete it; nothing is deleted because of its age.</li>
+<li>Site content: a short text summary of your business info (name, description, address, phone, email, opening hours), products, booking services, upcoming events and blog posts, plus your FAQ and chatbot settings.</li>
+<li>Your own API key, if you add one. It is used to answer your visitors, to check the key with the provider when you save it, and is never shown again in full or sent to visitors&#x27; browsers.</li>
+<li>Your plan: the last answer Wix gave about your plan, so that a paid site stays paid when Wix does not reply.</li>
+<li>Visitor limit: to stop one visitor from using up your replies, the app counts questions per visitor and hour. It uses a scrambled form (one-way hash) of the visitor&#x27;s internet address or a random chat ID. Entries older than an hour are removed the next time somebody uses the chat.</li>
+<li>A note that you were asked for a review or left one.</li>
+</ul>
+<h2>What the developer keeps</h2>
+<ul>
+<li>Reply counts: one entry per reply, in storage the developer has at Wix, with your app&#x27;s installation ID and the time. It never holds a question or an answer. Monthly entries are removed after about 45 days. Entries for the free replies stay, because those replies are a total.</li>
+<li>Install details: Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. They are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date. Write to the address above if you want them deleted.</li>
+<li>The developer&#x27;s server may also open your public pages, as any visitor can, to check that the chat bubble shows.</li>
 </ul>
 <h2>Site visitors</h2>
-<p>The chat bubble sets no cookies and does not track visitors. It keeps the open chat in the browser tab&#x27;s session storage so it survives page changes; closing the tab removes it.</p>
-<h2>AI provider</h2>
-<p>DeepSeek (or the provider of your own key) is a processor that receives the data above only to write answers. DeepSeek is based in China; see its privacy policy at <a href="https://platform.deepseek.com." target="_blank" rel="noopener">https://platform.deepseek.com.</a> If your visitors&#x27; data must stay in a particular region, use your own key with a provider you choose, or do not use the app.</p>
+<p>The chat bubble sets no cookies and does not track visitors. The open chat is kept in the visitor&#x27;s browser tab, so it survives a page change, and is gone when the tab is closed. The chat window says that it is an AI assistant, that answers come from an AI service and can be wrong, and asks visitors not to share personal details.</p>
 <h2>Deleting data</h2>
-<p>Clearing your FAQ and uninstalling the app stops all processing. Ask prometheus.maker@proton.me to delete the app&#x27;s reply counters for your site.</p>
+<ul>
+<li>&quot;Delete all questions&quot; in the app removes every saved question from your site. It does not reach what the AI company has already received; ask that company.</li>
+<li>Turning the chatbot off, or uninstalling the app, stops new questions from being sent. Delete the questions before you uninstall.</li>
+<li>Write to prometheus.maker@proton.me to have the reply counts and install details for your site deleted.</li>
+</ul>
+<h2>Other services</h2>
+<p>Nothing is sold. Apart from Wix and the AI company above, visitors&#x27; questions go to nobody. The list of our other apps in the dashboard is loaded from our public website, hosted by GitHub, and the app icons from Wix.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version is posted at this address with a new effective date.</p>
-<h2>Contact</h2>
-<p>Questions: prometheus.maker@proton.me.</p>
-<p class="mut">AI Chatbot: Site Assistant: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<p class="mut">AI Chatbot: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
