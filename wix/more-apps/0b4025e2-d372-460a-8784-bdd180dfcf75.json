@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T16:48:59Z",
+ "apps": [
+  {
+   "id": "5d6edf97-7976-4fb9-bb6f-eeb7dd360a35",
+   "name": "Happy Hour",
+   "line": "A happy hour menu with times, shown on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0f813a2f46f04562896ac1eed4220a6b~mv2.png"
+  },
+  {
+   "id": "34b31f9d-2a61-4a29-bd21-15afdfa42bb0",
+   "name": "Save Contact",
+   "line": "A save-contact card with tap-to-call and QR",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3fcde77fb801458c829cf8de85c69814~mv2.png"
+  },
+  {
+   "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
+   "name": "Weekly Timetable",
+   "line": "Your weekly classes as a timetable on any page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_af25c83af07f41148b0cc784c822ae3e~mv2.png"
+  },
+  {
+   "id": "499dd3ff-0e43-4d88-a52f-c6865bcbbc77",
+   "name": "Popular Dishes",
+   "line": "Your menu ranked by real orders, updated daily",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_56d1c4feb94b4064924515df50d9f921~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  },
+  {
+   "id": "014431e1-024c-4cbb-aaed-418be43af5bf",
+   "name": "Regiomap",
+   "line": "Interactive clickable world, US and region maps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5920a2b57be74092ad446cfc33a1b473~mv2.png"
+  }
+ ]
+}
