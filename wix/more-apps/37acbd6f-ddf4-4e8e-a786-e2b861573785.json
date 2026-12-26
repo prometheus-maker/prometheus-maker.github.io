@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T20:21:24Z",
+ "apps": [
+  {
+   "id": "cc5949a7-a75a-4519-ab25-109b9c480781",
+   "name": "Class Quorum",
+   "line": "Cancel a class that misses its minimum bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7f615c1ea6264804b52b335f6df2b6ed~mv2.png"
+  },
+  {
+   "id": "0d2770c2-e356-4145-8782-80d9fd3156d1",
+   "name": "Booking Limits",
+   "line": "Caps on bookings per day, week or month",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1f2aafd207dd48f59660ce5ddf78fae6~mv2.png"
+  },
+  {
+   "id": "014431e1-024c-4cbb-aaed-418be43af5bf",
+   "name": "Regiomap",
+   "line": "Interactive clickable world, US and region maps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5920a2b57be74092ad446cfc33a1b473~mv2.png"
+  },
+  {
+   "id": "28e9567c-224f-40c0-a8f4-89f1e22ee362",
+   "name": "Panora",
+   "line": "Show 360 panorama photos and virtual tours",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7129cbc8fe3e4ea9976aa4a7282d5681~mv2.png"
+  },
+  {
+   "id": "531723e6-cbd7-4b07-96cf-056e1eed60ae",
+   "name": "Day Sheet",
+   "line": "A printable day sheet of today's bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d3fe9bea89b44fafb2c181ca286af6fb~mv2.png"
+  }
+ ]
+}
