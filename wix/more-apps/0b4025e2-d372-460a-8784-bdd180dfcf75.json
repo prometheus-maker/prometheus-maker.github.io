@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-26T16:48:59Z",
+ "updated": "2026-12-26T21:58:40Z",
  "apps": [
   {
    "id": "5d6edf97-7976-4fb9-bb6f-eeb7dd360a35",
    "name": "Happy Hour",
-   "line": "A happy hour menu with times, shown on your site",
+   "line": "Shows today's deal: on now, or when it starts",
    "icon": "https://static.wixstatic.com/media/a1a0a7_0f813a2f46f04562896ac1eed4220a6b~mv2.png"
   },
   {
