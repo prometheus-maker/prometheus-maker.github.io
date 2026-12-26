@@ -1,11 +1,11 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Support: Blog Feed for Wix</title>
-<meta name="description" content="Support for the Blog Feed app on Wix.">
+<title>Support: Blog RSS Feed: Full-Text for Wix</title>
+<meta name="description" content="Support for the Blog RSS Feed: Full-Text app on Wix.">
 <link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css">
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
-<h1>Support: Blog Feed</h1>
-<p>Support is open to everyone, on the free and the paid plan.</p>
+<h1>Support: Blog RSS Feed: Full-Text</h1>
+<p>Support is open to everyone, on every plan.</p>
 <h2>How to get help</h2>
 <ul>
 <li>Email: prometheus.maker@proton.me. Include your site address, the feed address and what the feed reader showed. A screenshot helps.</li>
@@ -13,30 +13,27 @@
 </ul>
 <h2>Quick answers</h2>
 <h3>Where is my feed address?</h3>
-<p>Open the Blog Feed page in your site&#x27;s dashboard (Apps &gt; Blog Feed). The address is at the top, with a Copy button.</p>
-<h3>Why not the blog&#x27;s own feed?</h3>
-<p>The built-in feed carries a one-line summary of each post and the 20 newest posts only. Blog Feed carries the whole post with its images and links, and on Premium up to 100 posts and a feed per category or tag.</p>
+<p>Open the app in your site&#x27;s dashboard (Apps &gt; Blog RSS Feed: Full-Text). The address &quot;All posts&quot; is at the top, with a Copy button.</p>
 <h3>How fast do new posts show up?</h3>
-<p>Within about five minutes of publishing. Feed readers and newsletter tools check feeds on their own schedule, often every 15 to 60 minutes.</p>
-<h3>Do drafts or private posts show?</h3>
+<p>Within about five minutes of publishing. Feed readers and newsletter tools look on their own schedule, often every 15 to 60 minutes.</p>
+<h3>Do drafts show?</h3>
 <p>No. Only published posts are in the feed.</p>
-<h3>The feed says it needs Premium</h3>
-<p>Category, tag, Atom, JSON, excerpt and UTM feeds are on the paid plan. The main feed of the latest 20 posts is free.</p>
-<h3>What happens if I cancel Premium?</h3>
-<p>The main feed keeps working with the latest 20 posts. Category, tag, Atom and JSON addresses stop answering.</p>
+<h3>Do posts for paying members show?</h3>
+<p>A post you sell through a pricing plan is in the feed with its title, excerpt and cover picture, not with its full text.</p>
+<h3>The app shows a new address. Does my old one still work?</h3>
+<p>Yes. An address you copied earlier keeps working, so you do not have to change anything. Updates of the app come with a new address, though: to get the improvements, and to have fetches counted and webhooks sent on Publisher, copy the address again and replace the old one in your reader or newsletter tool.</p>
+<h3>What is free and what is paid?</h3>
+<p>Free: one RSS feed with your latest 20 posts in full. Premium: up to 100 posts, a feed for each category and tag, Atom and JSON Feed, excerpts, a &quot;Read more&quot; link, tracking tags and feeds from other platforms. Publisher: everything in Premium, plus a feed for each author, a feed for words you choose, fetch counts and webhooks.</p>
+<h3>What happens if my paid plan ends?</h3>
+<p>The feed &quot;All posts&quot; goes on with your latest 20 posts, also at an address with more posts, a &quot;Read more&quot; link or tracking tags. Feeds for categories, tags, authors and words, Atom, JSON, excerpts and outside feeds stop and say why. They work again at the same addresses when you take the plan again.</p>
+<h3>When are webhooks sent?</h3>
+<p>When one of your feeds is fetched, at most once a minute, and when you click &quot;Check for new posts&quot;. Your address should answer within 3 seconds; a message without a good answer is tried in up to 5 checks, so the same post can arrive twice (use the post ID to tell). Posts older than 7 days are not sent. If the app cannot read your categories quickly, a message goes out without them. Each one has the header X-BlogFeed-Signature, made with your signing key.</p>
+<h3>Why is there no author name?</h3>
+<p>Wix does not give the app the names of your authors on most sites. The app then names an author by the latest post, and the author feed carries your site&#x27;s name. The posts in it are the right ones.</p>
 <h3>What happens if I remove the app?</h3>
-<p>The feed address stops working.</p>
-<h2>How-to guides</h2>
-<ul>
-<li><a href="help/setup.html">Set up Blog Feed on your Wix site</a></li>
-<li><a href="help/your-feed-address.html">Find, copy and test your feed address</a></li>
-<li><a href="help/newsletters-and-readers.html">Use the feed in newsletters, readers and other tools</a></li>
-<li><a href="help/categories-and-tags.html">A feed for each category and tag</a></li>
-<li><a href="help/premium.html">What Premium adds to Blog Feed</a></li>
-<li><a href="help/">All Blog Feed guides</a></li>
-</ul>
+<p>The feed addresses stop working.</p>
 <h2>Privacy</h2>
-<p>See the privacy policy. In short: the feed holds what your published posts already show; the app stores nothing.</p>
-<p class="mut">Blog Feed: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<p>See the privacy policy. In short: the feed holds what your published posts already show. On Publisher the app stores fetch counts, your webhook addresses with their signing keys and the latest 20 deliveries on your own site. On every plan it keeps a short note there about the review question.</p>
+<p class="mut">Blog RSS Feed: Full-Text: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
