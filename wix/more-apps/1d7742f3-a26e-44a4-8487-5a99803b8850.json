@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T22:17:25Z",
+ "apps": [
+  {
+   "id": "531723e6-cbd7-4b07-96cf-056e1eed60ae",
+   "name": "Day Sheet",
+   "line": "A printable day sheet of today's bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d3fe9bea89b44fafb2c181ca286af6fb~mv2.png"
+  },
+  {
+   "id": "b5d750db-f9fe-401f-ab47-d5392496096d",
+   "name": "Shift Roster",
+   "line": "Plan your team's shifts on one weekly board",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ba7f7dae5864319b45ab27ddbc73d43~mv2.png"
+  },
+  {
+   "id": "0d2770c2-e356-4145-8782-80d9fd3156d1",
+   "name": "Booking Limits",
+   "line": "Caps on bookings per day, week or month",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1f2aafd207dd48f59660ce5ddf78fae6~mv2.png"
+  },
+  {
+   "id": "8a8a52a6-af19-40fa-a826-c8aa1926254e",
+   "name": "Zip Code Check",
+   "line": "Shoppers check their ZIP before they order",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8d27ae3c36e14c338398d418f443e9f9~mv2.png"
+  },
+  {
+   "id": "cb52e0ae-2f28-4818-9113-d9971964946b",
+   "name": "Booking Policy",
+   "line": "Cancellation and fee rules, synced from bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a5ea5fd20ac943edb59dd9e94d295abd~mv2.png"
+  },
+  {
+   "id": "33b0ce75-ba9f-477d-b346-b258a2fad653",
+   "name": "Unified Calendar",
+   "line": "Classes, bookings and events in one calendar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ce451070eb0341e191a795dbab3b6999~mv2.png"
+  }
+ ]
+}
