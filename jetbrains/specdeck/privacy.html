@@ -1,0 +1,34 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SpecDeck privacy note: SpecDeck for JetBrains IDEs</title>
+<meta name="description" content="What the SpecDeck plugin for JetBrains IDEs does with data.">
+<link rel="canonical" href="https://prometheus-maker.github.io/jetbrains/specdeck/privacy.html">
+<link rel="icon" href="/mark.svg" type="image/svg+xml"><link rel="stylesheet" href="/style.css">
+</head><body><main>
+<nav class="nav"><a class="brand" href="https://prometheus-maker.github.io/"><img src="/mark.svg" width="28" height="28" alt=""> Prometheus</a>
+<a href="https://prometheus-maker.github.io/jetbrains/specdeck/eula.html">EULA</a><a href="https://prometheus-maker.github.io/jetbrains/specdeck/privacy.html">Privacy</a><a href="mailto:prometheus.maker@proton.me">Email</a></nav>
+<h1>SpecDeck privacy note</h1>
+<p>SpecDeck is a plugin for JetBrains IDEs published by RiverHub d.o.o. (&quot;we&quot;, &quot;us&quot;). This note explains what the plugin does with data. It applies to the SpecDeck plugin only; the JetBrains IDE and JetBrains Marketplace have their own privacy policies.</p>
+<h2>What SpecDeck does not do</h2>
+<p>SpecDeck sends no data anywhere. The plugin&#x27;s own code has no network calls: it opens no sockets, makes no HTTP or other requests, has no telemetry, analytics, crash reporting, usage statistics, ads or user accounts, and does not check for updates on its own. It does not send spec contents, file names, paths, settings or identifiers to us or to anyone else.</p>
+<p>The preview is rendered in an embedded browser (JCEF) that loads only local bundled files. A Content-Security-Policy on the preview page blocks network connections (<code>connect-src &#x27;none&#x27;</code>), and the plugin never fetches remote <code>$ref</code> URLs: <code>http://</code> and <code>https://</code> references are reported as unresolved and left untouched. Exported HTML files are single self-contained files with the renderer bundle inlined and the same network-blocking policy; opening one makes no network requests.</p>
+<h2>What SpecDeck reads and writes on your computer</h2>
+<ul>
+<li><strong>API spec files you open (free).</strong> SpecDeck reads the local YAML or JSON spec file open in the editor to parse, validate and preview it. It never modifies that file, except when you explicitly apply a lint quick fix (paid feature), which is applied as an undoable editor edit.</li>
+<li><strong>Referenced local files (paid multi-file <code>$ref</code>).</strong> With a licence or active trial, SpecDeck reads local files referenced by relative <code>$ref</code> paths under the spec&#x27;s project folder (at most 200 files, 10 MB each). Remote URLs are never fetched.</li>
+<li><strong>Plugin settings.</strong> Your choices (default renderer, lint rule toggles, export renderer) are stored locally by the IDE in the plugin&#x27;s settings file (<code>specdeck.xml</code>) in the IDE configuration directory.</li>
+<li><strong>Extracted preview assets.</strong> The bundled renderer scripts (Redoc, Scalar, Swagger UI) and the preview page are extracted once from the plugin archive into <code>&lt;IDE system directory&gt;/specdeck/web/</code> so the embedded browser can load them from local files.</li>
+<li><strong>Diff input (paid feature).</strong> When you diff two specs, SpecDeck reads the second local spec file you pick; nothing is stored or sent.</li>
+<li><strong>Export files (paid feature).</strong> When you export a static HTML document, the plugin writes the file you choose with a save dialog to your local disk.</li>
+</ul>
+<h2>License and trial</h2>
+<p>License activation, trial management and payment are handled by the JetBrains IDE and JetBrains Marketplace using the product code <code>PSPECDECK</code>. The plugin uses the IDE&#x27;s licensing API (<code>LicensingFacade</code>) to check locally whether a license or trial is present (confirmation stamps are verified against JetBrains root certificates on your machine). The plugin does not contact JetBrains servers itself and does not receive or store your JetBrains account credentials or payment details. JetBrains&#x27; processing of licensing and purchase data is described in the JetBrains privacy policy.</p>
+<h2>Bundled third-party components</h2>
+<p>SpecDeck includes open-source renderer and parsing libraries (Redoc, MIT; Scalar API Reference, MIT; Swagger UI, Apache-2.0; SnakeYAML, Apache-2.0). Their licence texts ship with the plugin under <code>legal/</code> and are listed in <code>NOTICE</code>. These components run locally; SpecDeck does not send data to their authors.</p>
+<h2>Personal data</h2>
+<p>We do not collect, receive, store or share personal data through the plugin. Because the plugin sends nothing anywhere, there is no data controller relationship from us for plugin usage, no data transfers to third countries, no profiling and no automated decision-making by the plugin.</p>
+<h2>Contact</h2>
+<p>Questions about this notice: <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a>, RiverHub d.o.o., Croatia.</p>
+<p class="mut">Version 1.0 — 2026-12-26.</p>
+<footer>SpecDeck is published by RiverHub d.o.o. · <a href="https://prometheus-maker.github.io/jetbrains/specdeck/eula.html">EULA</a> · <a href="https://prometheus-maker.github.io/jetbrains/specdeck/privacy.html">Privacy note</a></footer>
+</main></body></html>
