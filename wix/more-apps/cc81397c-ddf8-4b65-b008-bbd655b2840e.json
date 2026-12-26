@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T19:41:46Z",
+ "apps": [
+  {
+   "id": "66393fcf-9028-4529-84d0-51e06c04748d",
+   "name": "Byline",
+   "line": "About the author box under each blog post",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a2d9a1232591463495548925ec91bf1e~mv2.png"
+  },
+  {
+   "id": "63812a1b-10a4-458e-8060-4e1910b346ca",
+   "name": "Blog Backup",
+   "line": "Back up every blog post as a ZIP file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_373683fde5ac4c60b5cfa37b1f78a53f~mv2.png"
+  },
+  {
+   "id": "117ca4ac-e5ae-4edd-ab2f-9f755c6ddcb8",
+   "name": "Blog RSS Feed",
+   "line": "Full-text RSS feeds of your blog for newsletters",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8c08c664e6ea4d82ab8d1dbfa3a885df~mv2.png"
+  },
+  {
+   "id": "15410030-afca-49e1-9b51-742fc414040b",
+   "name": "Blog Comment Alerts",
+   "line": "Every new blog comment, sent to your inbox",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2fb80e2e67d84cd7a65c2b040da14db6~mv2.png"
+  },
+  {
+   "id": "2dc2eae1-6e87-42a3-9452-c66304f904c4",
+   "name": "Form Backup",
+   "line": "Every form answer saved to a CSV you can keep",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9d2de0de3d864dad922013bb4bc3034d~mv2.png"
+  },
+  {
+   "id": "9ae694ae-6097-42ff-a749-7e7db56f1b8e",
+   "name": "Newsletter Archive",
+   "line": "Your past email newsletters, listed on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_acf49b49e8684f098ccc95bca1e96d3a~mv2.png"
+  }
+ ]
+}
