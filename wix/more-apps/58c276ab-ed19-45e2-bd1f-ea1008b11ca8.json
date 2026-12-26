@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T19:26:35Z",
+ "apps": [
+  {
+   "id": "ba56116b-a5ce-47e2-a246-1d4a98a9bd83",
+   "name": "Calorie Calculator",
+   "line": "Daily calorie and macro calculator for visitors",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8778288e3e0c45beb522421f46faffdf~mv2.png"
+  },
+  {
+   "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
+   "name": "Weekly Timetable",
+   "line": "Your weekly classes as a timetable on any page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_af25c83af07f41148b0cc784c822ae3e~mv2.png"
+  },
+  {
+   "id": "2d500e3d-2fe0-4ad8-af5e-b40868e54e04",
+   "name": "Gym Kiosk",
+   "line": "Members check in on a tablet; plans checked live",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cf0185529b284a81a0c9263aa5466c02~mv2.png"
+  },
+  {
+   "id": "5f7ad372-6ad3-4795-b6a3-c63a072b3b7a",
+   "name": "Leaderboard",
+   "line": "School fundraiser leaderboard: which class leads",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b7de25c87ff94ce4a4a640d8176eff85~mv2.png"
+  },
+  {
+   "id": "5ed585b4-cbb1-4c85-a5e3-96a2e0e810e2",
+   "name": "Roll Call",
+   "line": "An attendance list showing who has paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_6be650f6dbad4c7992613e783790881b~mv2.png"
+  }
+ ]
+}
