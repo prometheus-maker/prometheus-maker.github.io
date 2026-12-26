@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T20:34:45Z",
+ "apps": [
+  {
+   "id": "5743407e-3166-44a9-8da5-11de4995e4f1",
+   "name": "Returns Portal",
+   "line": "Self-serve RMA returns, refunds and exchanges",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d0bb161ebaeb44758149b882d7b50a45~mv2.png"
+  },
+  {
+   "id": "31883c6a-082b-407d-8609-17bb36857636",
+   "name": "Pack & Ship",
+   "line": "Packing slips and pick lists from your orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ca84ccc9bd7480f9dea577f59323293~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "a1204e80-d3b9-4069-acb6-45fed2a87390",
+   "name": "Order Status",
+   "line": "Ordering open or closed, and next pickup time",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cf52d75dbdc54383a12436bbbf6e6ac9~mv2.png"
+  },
+  {
+   "id": "5397ea48-0770-4b82-aeab-478197923af3",
+   "name": "Warranty Registration & Claims",
+   "line": "Product registration, warranty cards and claims",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_72c862760c4e4b39a5c1d10aec83191d~mv2.png"
+  },
+  {
+   "id": "8d6bab18-ccd9-4cdd-9f93-5cbd9fe3b401",
+   "name": "EU Withdrawal Button & Log",
+   "line": "An EU cancel button and a request log",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b3b231fffa344e1a9726276c553d25ff~mv2.png"
+  }
+ ]
+}
