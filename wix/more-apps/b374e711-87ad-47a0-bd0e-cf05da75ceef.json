@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T17:32:49Z",
+ "apps": [
+  {
+   "id": "b4d143ec-f4cb-4c2e-96f6-c2cbcc121dc6",
+   "name": "Shop the Look",
+   "line": "Pin products on any photo, prices stay live",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_98e11ee0b74f457eb4ca973e681dc242~mv2.png"
+  },
+  {
+   "id": "5eb851c8-e6ab-40be-9507-f7a1ca8bb564",
+   "name": "Size Chart",
+   "line": "Fewer size returns with a measuring guide",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f208eeeddee54fc2b8d894b22d992f3f~mv2.png"
+  },
+  {
+   "id": "385c6d7f-66f4-4df0-b22e-d496c91dff12",
+   "name": "Product Catalog",
+   "line": "Printable trade price list for your products",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bd326ab26c28442c86401e1912b19889~mv2.png"
+  },
+  {
+   "id": "f4d78228-5083-4ca0-adac-8be2488bdd78",
+   "name": "Sale Page",
+   "line": "Sale page ready for every holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2ab5cfe1cc93486ab345786acac3555e~mv2.png"
+  },
+  {
+   "id": "b4c6d437-0aec-495d-97f7-ffb5bae8ffe7",
+   "name": "Sold Works",
+   "line": "Artists: show sold out artwork in one gallery",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4b923d33eee84feeb09b3aaf5109e15a~mv2.png"
+  }
+ ]
+}
