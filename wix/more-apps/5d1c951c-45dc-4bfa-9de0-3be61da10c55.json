@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T21:04:06Z",
+ "apps": [
+  {
+   "id": "4409b3e8-6970-4edc-b62f-e1b3035f3de5",
+   "name": "Recurring Invoices",
+   "line": "Create and auto-send recurring invoices",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ac922639689144889df866f20c24dfd6~mv2.png"
+  },
+  {
+   "id": "8e9e9836-224f-4cc3-9a5d-c7b668617d98",
+   "name": "E-Invoice",
+   "line": "XRechnung & ZUGFeRD XML plus PDF from orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c29cd34e505941cfa3c706b486980279~mv2.png"
+  },
+  {
+   "id": "9f8f8a74-7420-4b25-9075-8b3d94fdb9e0",
+   "name": "Invoice CC",
+   "line": "Send one invoice to many recipients at once",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0cd9f5d13a24472da326955b8fb34168~mv2.png"
+  },
+  {
+   "id": "c27b22d3-59f5-479a-a765-e53b49916d4b",
+   "name": "Plan Invoices",
+   "line": "Turn Pricing Plan members into invoices",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3165a54f1f534f629bfb7783a12ab515~mv2.png"
+  },
+  {
+   "id": "5743407e-3166-44a9-8da5-11de4995e4f1",
+   "name": "Returns Portal",
+   "line": "Self-serve RMA returns, refunds and exchanges",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d0bb161ebaeb44758149b882d7b50a45~mv2.png"
+  }
+ ]
+}
