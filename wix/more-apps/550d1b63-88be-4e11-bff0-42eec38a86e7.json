@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T11:10:04Z",
+ "apps": [
+  {
+   "id": "8dfc111e-1f67-449a-be49-78b067bb1336",
+   "name": "Milestones",
+   "line": "Show your milestones and history on a timeline",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_723117a04b984b0ebb654aeb08aa0abf~mv2.png"
+  },
+  {
+   "id": "e30fd55d-ed00-4932-8c53-4649bd985422",
+   "name": "Flipwise",
+   "line": "Flip cards, flash cards and flip boxes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_44da2fdca4e84b33ae77c3c0801f4e1e~mv2.png"
+  },
+  {
+   "id": "93251a4c-58a5-4077-aa05-6e48395bacb4",
+   "name": "Pricing Table",
+   "line": "Your plans side by side with prices and buttons",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_77d919b585c5414cafe7ae558954b0a3~mv2.png"
+  },
+  {
+   "id": "5df1a69d-666c-4fb0-a87b-452110008ad1",
+   "name": "Info Sections",
+   "line": "Edit product info sections in a spreadsheet",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0669d6aa2505460195f5c14c15854298~mv2.png"
+  },
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  }
+ ]
+}
