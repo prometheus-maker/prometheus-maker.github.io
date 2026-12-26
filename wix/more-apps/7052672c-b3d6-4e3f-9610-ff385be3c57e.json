@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T09:26:42Z",
+ "apps": [
+  {
+   "id": "0727f7c4-bb32-4f24-b11d-b444b0dcb2d3",
+   "name": "Guest List Import",
+   "line": "Import your event guests from a spreadsheet",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bc680aa8987145c2b7ed72bea660e220~mv2.png"
+  },
+  {
+   "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
+   "name": "Events Backup",
+   "line": "Every event and guest in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
+  },
+  {
+   "id": "bdc6a6e3-a88c-4138-8e32-48b33ab26b3e",
+   "name": "Event Add-ons",
+   "line": "Sell meals, parking and merch with tickets",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0ce7ade783174bb5b62d4d8d39aec734~mv2.png"
+  }
+ ]
+}

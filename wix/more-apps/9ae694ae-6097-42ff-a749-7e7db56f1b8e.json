@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T09:26:42Z",
+ "apps": [
+  {
+   "id": "117ca4ac-e5ae-4edd-ab2f-9f755c6ddcb8",
+   "name": "Blog RSS Feed",
+   "line": "Full-text RSS feeds of your blog for newsletters",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8c08c664e6ea4d82ab8d1dbfa3a885df~mv2.png"
+  },
+  {
+   "id": "5ce0f6d1-a439-4be2-9e60-c519fc5d401c",
+   "name": "PDF Viewer",
+   "line": "Put your PDFs on a page to read or download",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63846f16b3484336b65e79f5da960ee1~mv2.png"
+  },
+  {
+   "id": "529a184b-c101-4f27-8a7a-da47bff6eeda",
+   "name": "Subscribe",
+   "line": "One click adds your events to their calendar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9292ffcf5b8648c39bbbf428351cbb69~mv2.png"
+  },
+  {
+   "id": "bd0d2a4b-7de3-4e57-bcb2-016865f0c7ff",
+   "name": "Church Bulletin",
+   "line": "Weekly church bulletin PDFs, newest on top",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b16d9c092b0f492d9389ad43251cd5db~mv2.png"
+  },
+  {
+   "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
+   "name": "Contacts Backup",
+   "line": "Every contact and member in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
+  }
+ ]
+}

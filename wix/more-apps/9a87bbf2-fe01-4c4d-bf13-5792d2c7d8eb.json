@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T09:26:42Z",
+ "apps": [
+  {
+   "id": "499dd3ff-0e43-4d88-a52f-c6865bcbbc77",
+   "name": "Popular Dishes",
+   "line": "Your menu ranked by real orders, updated daily",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_56d1c4feb94b4064924515df50d9f921~mv2.png"
+  },
+  {
+   "id": "31bca042-613a-4165-91aa-67c58a33e9fb",
+   "name": "Bulk Edit Menu",
+   "line": "Bulk edit dish prices from a CSV file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0fd8590125824ff5b519716ec25776d1~mv2.png"
+  },
+  {
+   "id": "5d6edf97-7976-4fb9-bb6f-eeb7dd360a35",
+   "name": "Happy Hour",
+   "line": "A happy hour menu with times, shown on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0f813a2f46f04562896ac1eed4220a6b~mv2.png"
+  },
+  {
+   "id": "01bde6b2-811a-48e4-b971-601b358a6641",
+   "name": "Menu Price Matrix",
+   "line": "Two prices for the same dish, one per menu",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_e041296991c94d6cb4b860d31f1c4267~mv2.png"
+  },
+  {
+   "id": "08734d68-836a-429c-8f60-c5cac3fe78fb",
+   "name": "Ingredient Inventory",
+   "line": "Cost each dish, track stock and reorder",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8c2ac5ef8b774e7b85ad24ef9a44f6cb~mv2.png"
+  },
+  {
+   "id": "39fa5286-d2dd-4706-a414-8ec9aa06705d",
+   "name": "Catering Quote Calculator",
+   "line": "A catering quote form built from your menu",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b53d4d2d82434d54a96f151ece6c3b11~mv2.png"
+  }
+ ]
+}

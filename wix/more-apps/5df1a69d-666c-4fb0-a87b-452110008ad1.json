@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T09:26:42Z",
+ "apps": [
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "686ece8f-ca1a-488d-a768-0f1e4917faf7",
+   "name": "Care Label",
+   "line": "Printable wash-care labels for every product",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c7def0a97a5247c08f6a567708796a50~mv2.png"
+  },
+  {
+   "id": "5eb851c8-e6ab-40be-9507-f7a1ca8bb564",
+   "name": "Size Chart",
+   "line": "Fewer size returns with a measuring guide",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f208eeeddee54fc2b8d894b22d992f3f~mv2.png"
+  },
+  {
+   "id": "385c6d7f-66f4-4df0-b22e-d496c91dff12",
+   "name": "Product Catalog",
+   "line": "Printable trade price list for your products",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bd326ab26c28442c86401e1912b19889~mv2.png"
+  },
+  {
+   "id": "39369615-1011-4d60-95c8-95e132e82550",
+   "name": "Low Stock Alert",
+   "line": "Low stock alerts and one reorder list",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c26fa671764b42f8901e5324719be8b2~mv2.png"
+  }
+ ]
+}
