@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T20:13:46Z",
+ "apps": [
+  {
+   "id": "5397ea48-0770-4b82-aeab-478197923af3",
+   "name": "Warranty Registration & Claims",
+   "line": "Product registration, warranty cards and claims",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_72c862760c4e4b39a5c1d10aec83191d~mv2.png"
+  },
+  {
+   "id": "5eb851c8-e6ab-40be-9507-f7a1ca8bb564",
+   "name": "Size Chart",
+   "line": "Fewer size returns with a measuring guide",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f208eeeddee54fc2b8d894b22d992f3f~mv2.png"
+  },
+  {
+   "id": "8d6bab18-ccd9-4cdd-9f93-5cbd9fe3b401",
+   "name": "EU Withdrawal Button & Log",
+   "line": "An EU cancel button and a request log",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b3b231fffa344e1a9726276c553d25ff~mv2.png"
+  },
+  {
+   "id": "a1204e80-d3b9-4069-acb6-45fed2a87390",
+   "name": "Order Status",
+   "line": "Ordering open or closed, and next pickup time",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cf52d75dbdc54383a12436bbbf6e6ac9~mv2.png"
+  },
+  {
+   "id": "49fd1698-9aee-4e88-9f25-637b3cb81810",
+   "name": "Thank You Page",
+   "line": "Coupon and thanks on your order thank you page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_922e21bd66ef4953b21b6d66b6802716~mv2.png"
+  }
+ ]
+}
