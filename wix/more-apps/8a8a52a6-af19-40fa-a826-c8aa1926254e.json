@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T21:05:59Z",
+ "apps": [
+  {
+   "id": "9a87bbf2-fe01-4c4d-bf13-5792d2c7d8eb",
+   "name": "Menu Limits",
+   "line": "Set a max per dish, per order or per day",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd65d75a160a4ecb899615c0348266b4~mv2.png"
+  },
+  {
+   "id": "087c462c-98e7-46b7-ae1f-70d2ed4db4b1",
+   "name": "Free Shipping Bar & Cart Goal",
+   "line": "A bar showing the amount left for free shipping",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2be4fb17e49347148a85cfdb9b9caff9~mv2.png"
+  },
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "014431e1-024c-4cbb-aaed-418be43af5bf",
+   "name": "Regiomap",
+   "line": "Interactive clickable world, US and region maps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5920a2b57be74092ad446cfc33a1b473~mv2.png"
+  },
+  {
+   "id": "39fa5286-d2dd-4706-a414-8ec9aa06705d",
+   "name": "Catering Quote Calculator",
+   "line": "A catering quote form built from your menu",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b53d4d2d82434d54a96f151ece6c3b11~mv2.png"
+  }
+ ]
+}
