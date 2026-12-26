@@ -8,13 +8,13 @@
 <h1>Read the expiry windows</h1>
 <p>The app compares each expiry date with today and puts the batch in one window. The tiles count the batches and the units in each window.</p>
 <h2>The windows</h2>
-<ul><li><b>Expired</b>: the expiry date is before today.</li><li><b>Next 30 days</b>: due within 30 days, today included.</li><li><b>31 to 60 days</b> and <b>61 to 90 days</b>: the wider bands. Premium only.</li><li><b>Later</b>: more than 90 days away. Premium only.</li></ul>
+<ul><li><b>Expired</b>: the expiry date is before today, or it cannot be read.</li><li><b>Next 30 days</b>: due within 30 days, today included.</li><li><b>31 to 60 days</b> and <b>61 to 90 days</b>: the wider bands. Premium only.</li><li><b>Later</b>: more than 90 days away. Premium only.</li><li><b>Used up</b>: batches with quantity 0. They count in no other window.</li></ul>
 <h2>Narrow the table</h2>
 <p>The buttons above the table filter it: All, Expired and Next 30 days on every plan, plus the other windows on Premium. Each button shows how many batches sit in that window.</p>
 <h2>What a row shows</h2>
 <p>The row gives the product, the lot code, the quantity, both dates and a status line. The status says expired and how many days ago, or how many days are left. The row colour matches the window.</p>
 <h2>How the date is compared</h2>
-<p>The app compares calendar days, not times. A batch that expires today is not counted as expired until tomorrow.</p>
+<p>The app compares calendar days, not times. A batch that expires today is not counted as expired until tomorrow. The day begins at midnight in your site's own time zone. You see this when you open the page: the app sends no warnings by email.</p>
 <h2>The table order</h2>
 <p>Rows are always in FEFO order: the oldest expiry first. That is the order a shop should pick stock in, so the top of the table is the next thing to use or sell.</p>
 <p>Still stuck? Write to <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address, the page and what you saw. A screenshot helps.</p>
