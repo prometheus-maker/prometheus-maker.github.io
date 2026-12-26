@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T08:05:51Z",
+ "updated": "2026-12-26T22:23:00Z",
  "apps": [
   {
    "id": "fe7b088d-464d-4ec7-90a6-b5272893fbb9",
@@ -23,7 +23,7 @@
   {
    "id": "1e023df1-98fb-47ab-8aa3-2244a44d4779",
    "name": "ROI Calculator",
-   "line": "Visitors see payback time and yearly return",
+   "line": "Show visitors when your offer pays for itself",
    "icon": "https://static.wixstatic.com/media/a1a0a7_0a6356244ef4473fac5812184259c331~mv2.png"
   },
   {
