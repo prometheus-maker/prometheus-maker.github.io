@@ -1,28 +1,28 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>A checkout was not stopped: what to check</title>
-<meta name="description" content="The rule, the coupon, the window, the buyer and why a check that fails lets the order through.">
+<meta name="description" content="The limit, the coupon, the days, the customer and why a check that fails lets the order through.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
 <p class="mut"><a href="./">All Coupon Cap: Monthly Limits guides</a> · <a href="../support.html">Support</a></p>
 <h1>A checkout was not stopped: what to check</h1>
 <p>The app stops a checkout only when every condition is met. Work through this list in order.</p>
-<h2>1. Is the rule on and saved?</h2>
-<p>Open the dashboard. The <b>Checking</b> switch must be On, a coupon must be chosen, and the success line must show the rule as saved and on. A rule with no coupon chosen blocks nothing.</p>
+<h2>1. Is the limit on and saved?</h2>
+<p>Open the dashboard. The <b>Checking</b> switch must be On, a coupon must be chosen, and the first card must say that a limit is checked at every checkout. A limit marked “Not checked now” needs Premium.</p>
 <h2>2. Is it the same coupon?</h2>
-<p>The order must carry the exact coupon named in the rule. A different coupon code on the same order is not checked against that rule.</p>
-<h2>3. Do the earlier uses fall inside the window?</h2>
+<p>The order must carry the coupon named in the limit. Another coupon is not checked.</p>
+<h2>3. Do the earlier uses fall inside the days that count?</h2>
 <p>The app counts the buyer's earlier orders created inside the current window. The window is the calendar month in your site's time zone on the Free plan. An order placed in the previous month does not count in the new one.</p>
 <h2>4. Do the earlier orders count as uses?</h2>
-<p>A cancelled or rejected order does not count, and neither does an order whose payment was fully refunded. Other orders carrying the coupon in the window count, whether or not the buyer's e-mail looks the same in capitals or spaces (e-mail is compared in lower case).</p>
-<h2>5. Can the buyer be identified?</h2>
-<p>The check matches the buyer by contact id, or by e-mail address when there is no contact id. A guest checkout with neither is let through, because there is nothing to match a past use on.</p>
+<p>A canceled or rejected order does not count, and neither does an order that was fully refunded or whose payment was declined. A subscription that renews by itself does not count again. Capital letters in the email address make no difference.</p>
+<h2>5. Is it the same customer?</h2>
+<p>Customers are recognized by their account or their email address. A guest who types another email address starts from zero. Before an email address is typed, there is nobody to check, so the cart may show no message yet.</p>
 <h2>6. Was the check skipped to protect the sale?</h2>
-<p>The app fails open on purpose. If your plan cannot be read, if the check errors, or if it takes too long, the order goes through. A broken rule never stops you taking orders. Try again in a moment and check the app loads cleanly.</p>
+<p>If Wix does not answer within a few seconds, or the limits cannot be read, the order goes through on purpose: a wrong stop would cost you a sale. The app's page says how many orders went through without a check in the last 14 days.</p>
 <h2>7. Is it a second coupon on the Free plan?</h2>
-<p>Free checks one coupon. If you saved only one rule, or are testing a second coupon, Premium is needed for more rules. On the Free plan the <b>Window</b> list stays on Calendar month.</p>
+<p>Free checks one coupon, for each customer in a calendar month. Premium is needed for more coupons, for 7 or 30 days, and for a total for all customers. Limits that are not checked are marked on the page.</p>
 <h2>See what was blocked</h2>
-<p>On Premium, the <b>Blocked uses</b> card lists every checkout the app stopped, with the coupon, the buyer, the counts used and allowed, and the order numbers.</p>
+<p>On Premium, the <b>Blocked uses</b> card lists the customers the app stopped, one line a day for each customer and limit, with the coupon, the uses and the order numbers.</p>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>

@@ -5,21 +5,35 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Coupon Cap: Monthly Limits</h1>
-<p>Effective date: 2026-12-10 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
-<p>This policy describes what the Coupon Cap: Monthly Limits app (&quot;the app&quot;) does with data. It is short because the app handles very little data of its own.</p>
+<p>Effective date: 2026-12-26 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
+<p>This policy describes what the Coupon Cap: Monthly Limits app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app puts a per-customer limit on the use of a coupon. It counts a buyer&#x27;s past orders in the current window at checkout and stops a checkout that would go over the limit.</p>
+<p>The app limits how often a coupon can be used, by each customer or by all customers together. At the cart and the checkout it counts the past orders that used the coupon. When the limit is reached, it stops the order or shows a warning, as the owner of the site has chosen.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Coupon rules: the coupon you pick, the number of uses, the window and the block message are stored in the app&#x27;s data collection on your site.</li>
-<li>Order history: at checkout the app reads the orders that used the coupon in the current window, to count the buyer&#x27;s uses. It keeps only a blocked-checkout record of its own.</li>
-<li>Blocked checkouts: when a checkout is stopped, the app records the coupon, the buyer, the time and the order numbers behind the block, so the owner can see it in the blocked log on the paid plan. The log stays in the app&#x27;s data collection on your site.</li>
-<li>Plan status: the app asks its backend whether your site is on the free or the paid plan, and the backend answers with that one fact. A failed read counts as the free plan.</li>
-<li>Account: the dashboard runs inside your account, and the platform identifies the signed-in user to it in the usual way.</li>
+<li>Coupon limits: the coupon you pick, the number of uses, the days it counts, your message and, if you fill them in, the customers and email domains a limit is for. They are stored in the app&#x27;s own data collection on your site.</li>
+<li>The customer at the checkout: Wix gives the app the coupon in the cart and the email address, contact number or member number of the customer. The app uses them to find that customer&#x27;s earlier orders.</li>
+<li>Past orders: the app reads the orders of the current month, or of the last 7 or 30 days, to count the uses of the coupon. It does not keep a copy of them.</li>
+<li>Log of stopped checkouts (Premium): when a checkout is stopped, the app writes one line a day for each customer and limit. The line holds the time, the coupon, the customer&#x27;s email address (or, without one, their contact or member number at Wix), the number of uses, the limit, the order numbers behind it and the message the customer read. A warning is not logged.</li>
+<li>Orders that could not be checked: the app notes when an order went through without a check, for the last 50 of them. It notes no customer and no order number.</li>
+<li>Plan, time zone and language: the app notes which plan your site had when it last asked Wix, with your site&#x27;s time zone and language. If Wix does not answer, the app uses that note for up to 45 days.</li>
+<li>Reviews: the app notes on your site that it asked you for a review, so that it does not ask again. If you wrote one, our server adds a note about that.</li>
+<li>Wix&#x27;s assistant: if a person who works on your site asks Wix&#x27;s assistant about the app, the app answers with the limits and the number of uses. The answer holds no customer and no order number. Visitors, members of your site and other apps get no answer.</li>
 </ul>
-<p>The app keeps no separate copy of this data on servers that we operate, sets no cookies of its own, sends no e-mail and shares no data with third parties. The records live in the app&#x27;s data collections on your site, under the same access rules as the rest of your site data.</p>
+<p>The app sets no cookies and sends no email to your customers.</p>
+<h2>How long the log is kept, and how to delete it</h2>
+<p>The lines in the log of stopped checkouts, with the customers&#x27; email addresses, stay on your site with no end date. The app does not delete them by itself. This is also true after Premium ends or a limit is removed.</p>
+<p>You can delete them at any time. In your Wix dashboard open the CMS (Content Manager), find the collection &quot;Coupon Cap blocked uses&quot; among the collections of your apps, select the lines and delete them. If you do not see the collection there, or if a customer asks you to delete their data and you want help, write to prometheus.maker@proton.me.</p>
+<p>After you remove the app, Wix decides how long the app&#x27;s collections are kept. If you want to be sure that the email addresses are gone, delete the lines before you remove the app.</p>
+<h2>Where the data goes</h2>
+<p>The limits, the log and the notes above stay in the app&#x27;s data collections on your site at Wix. The developer keeps no copy of them and shares nothing with anyone else. When you press Export CSV, the file is saved on your own computer.</p>
+<p>The dashboard loads a public list of our other apps from our website, which is hosted by GitHub, and their pictures from Wix. That request carries nothing about you or your site beyond what any page request does, such as your IP address.</p>
+<h2>What the developer keeps</h2>
+<p>Install details: Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. They are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date. Write to the address above if you want them deleted.</p>
 <h2>Your choices</h2>
-<p>You can turn a rule off or delete it in the dashboard at any time. Removing the app removes its data collections.</p>
+<p>You can switch a limit off or remove it on the app&#x27;s page at any time.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <h2>Contact</h2>
 <p>Questions about this policy: prometheus.maker@proton.me.</p>
 <p class="mut">Coupon Cap: Monthly Limits: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
