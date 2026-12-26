@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T22:42:18Z",
+ "apps": [
+  {
+   "id": "25bb8d59-00ad-4763-83b0-0dadc25be8ff",
+   "name": "Most Read",
+   "line": "Your blog posts ranked by real views",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9ad608c343fc4aa2929222cd8dbfe9eb~mv2.png"
+  },
+  {
+   "id": "aca6fd17-6113-4c82-9377-ed042496b7ba",
+   "name": "Visitor Counter",
+   "line": "Show your visitor count on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9b1a11bbcfa846fabbfadc920ffd854f~mv2.png"
+  },
+  {
+   "id": "9ae694ae-6097-42ff-a749-7e7db56f1b8e",
+   "name": "Newsletter Archive",
+   "line": "Your past email newsletters, listed on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_acf49b49e8684f098ccc95bca1e96d3a~mv2.png"
+  },
+  {
+   "id": "34b31f9d-2a61-4a29-bd21-15afdfa42bb0",
+   "name": "Save Contact",
+   "line": "A save-contact card with tap-to-call and QR",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3fcde77fb801458c829cf8de85c69814~mv2.png"
+  },
+  {
+   "id": "8e1eb869-3e48-49b3-aed6-362c80fe7acf",
+   "name": "Testimonial Slider",
+   "line": "Your best quotes in a slider with star ratings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2d77d884aa5a4936af983c4dec37bb4a~mv2.png"
+  },
+  {
+   "id": "cb52e0ae-2f28-4818-9113-d9971964946b",
+   "name": "Booking Policy",
+   "line": "Cancellation and fee rules, synced from bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a5ea5fd20ac943edb59dd9e94d295abd~mv2.png"
+  }
+ ]
+}

@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-26T19:26:35Z",
+ "updated": "2026-12-26T22:42:18Z",
  "apps": [
   {
    "id": "ba56116b-a5ce-47e2-a246-1d4a98a9bd83",
    "name": "Calorie Calculator",
-   "line": "Daily calorie and macro calculator for visitors",
+   "line": "Daily calories and macros on any page",
    "icon": "https://static.wixstatic.com/media/a1a0a7_8778288e3e0c45beb522421f46faffdf~mv2.png"
   },
   {
