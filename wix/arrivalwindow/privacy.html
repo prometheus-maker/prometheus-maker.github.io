@@ -5,22 +5,31 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Arrival Window: Appointments</h1>
-<p>Effective date: 2026-11-25</p>
-<p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
-<p>Contact: prometheus.maker@proton.me</p>
+<p>Effective date: 2026-12-26 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the Arrival Window: Appointments app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app adds a page to your site&#x27;s dashboard where you set an arrival window for each service you offer and see the coming bookings with the range each customer will be given.</p>
+<p>The app adds a page to your site&#x27;s dashboard. You choose how long the arrival window of each service is, and the page lists your coming bookings as time ranges for your own planning. The app has no public page. Your customers do not see the ranges, and the app sends them nothing.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Window rules: the service name, the window width in minutes and the note you type are stored in the app&#x27;s data collections on your site. The app&#x27;s backend keeps no separate copy.</li>
-<li>Bookings and services: the app reads your services and the bookings booked for the coming days through the platform&#x27;s booking API, so it can show the window beside them. The app never changes a booking.</li>
-<li>Plan status: the app asks its backend whether your site is on the free or the paid plan, and the backend answers with that one fact.</li>
-<li>Account: the dashboard runs inside your account, and the platform identifies the signed-in user to it in the usual way.</li>
+<li>Arrival windows: for each service with a window, the service&#x27;s name and id, the length of the window, the note you type and the time of the last change. If you type a person&#x27;s name into a note, it is stored like any other text.</li>
+<li>Review note: whether the app has asked you for a review, and whether your site has left one.</li>
+<li>Services and bookings: the app reads your Wix Bookings services and the bookings of the coming seven days, or of up to 60 days when you ask your site&#x27;s AI assistant. From each booking it takes the service, the start time and whether you have confirmed it. Wix&#x27;s answer also holds your customers&#x27; names and contact details. The app does not show, store or pass on those. It never changes a booking.</li>
+<li>Site details: the app asks Wix for your site&#x27;s time zone, language and country, its plan (free or paid) and the current price of Premium.</li>
 </ul>
-<p>The app keeps no logs of visitors, sends no e-mail and shares no data with third parties. The app has no public page.</p>
+<p>Arrival windows and the review note are stored in the app&#x27;s data collection on your own Wix site. Visitors cannot open it.</p>
+<h2>The app&#x27;s backend</h2>
+<p>Bookings and windows are read through the app&#x27;s backend, which runs on Wix. It answers only you and the people who work on your site with you. It writes no bookings to a database. It keeps a paid plan it has read in memory for up to 24 hours, so that Premium goes on working when Wix is slow. When a request to Wix fails, it logs the address of the request and the error code.</p>
+<p>If your site leaves a review in the Wix App Market, a daily job on the developer&#x27;s server puts a small mark into the app&#x27;s collection on your site, so that the app stops asking.</p>
+<h2>Your site&#x27;s AI assistant</h2>
+<p>If you use the Wix AI assistant in your dashboard, it can ask the app for your windows and coming bookings. The answer holds service names, times, ranges, your notes, whether a booking is confirmed, your time zone and your plan. It holds no names or contact details of customers, unless you typed them into a note. The app answers only when Wix says that somebody who works on the site is asking. It refuses visitors, site members, other apps and questions for which Wix names nobody. The answer is then processed by Wix&#x27;s assistant under Wix&#x27;s own terms.</p>
+<h2>Where the data goes</h2>
+<p>The list of our other apps at the bottom of the page is loaded from our public website, which is hosted by GitHub, and its icons from Wix. Those requests carry nothing about you or your site beyond what any web request does, such as your IP address. The developer does not receive your bookings, windows or notes, and the app shares no data with third parties. It adds nothing to your public site and sends no email.</p>
+<h2>What the developer keeps</h2>
+<p>Install details: Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. They are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date. Write to the address above if you want them deleted.</p>
 <h2>Keeping and removing data</h2>
-<p>Window rules stay on your site until you delete them in the dashboard or remove the app. Removing the app removes its collections and everything in them.</p>
+<p>A window stays until you delete it on the page. We do not promise that your windows are kept after you remove the app, nor that Wix deletes them at once. The developer holds no copy of them; for the install details, see above.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <h2>Questions</h2>
 <p>Write to prometheus.maker@proton.me.</p>
 <p class="mut">Arrival Window: Appointments: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
