@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T21:18:45Z",
+ "apps": [
+  {
+   "id": "7052672c-b3d6-4e3f-9610-ff385be3c57e",
+   "name": "Guest List for Events",
+   "line": "Guest list and RSVP list per event, CSV export",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_17aca25939a44c388285cc5d636a1f91~mv2.png"
+  },
+  {
+   "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
+   "name": "Events Backup",
+   "line": "Every event and guest in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
+  },
+  {
+   "id": "acc7d90e-80ac-4cbc-8cc5-1bb4b5d69585",
+   "name": "Floor Plan",
+   "line": "Your venue as a clickable floor plan",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_e0838ab44db940af986d049d677c7210~mv2.png"
+  },
+  {
+   "id": "529a184b-c101-4f27-8a7a-da47bff6eeda",
+   "name": "Subscribe",
+   "line": "One click adds your events to their calendar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9292ffcf5b8648c39bbbf428351cbb69~mv2.png"
+  }
+ ]
+}
