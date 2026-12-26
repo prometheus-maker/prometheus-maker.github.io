@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T08:40:32Z",
+ "apps": [
+  {
+   "id": "63812a1b-10a4-458e-8060-4e1910b346ca",
+   "name": "Blog Backup",
+   "line": "Back up every blog post as a ZIP file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_373683fde5ac4c60b5cfa37b1f78a53f~mv2.png"
+  },
+  {
+   "id": "25bb8d59-00ad-4763-83b0-0dadc25be8ff",
+   "name": "Most Read",
+   "line": "Your blog posts ranked by real views",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9ad608c343fc4aa2929222cd8dbfe9eb~mv2.png"
+  },
+  {
+   "id": "15410030-afca-49e1-9b51-742fc414040b",
+   "name": "Blog Comment Alerts",
+   "line": "Every new blog comment, sent to your inbox",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2fb80e2e67d84cd7a65c2b040da14db6~mv2.png"
+  },
+  {
+   "id": "66393fcf-9028-4529-84d0-51e06c04748d",
+   "name": "Byline",
+   "line": "About the author box under each blog post",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a2d9a1232591463495548925ec91bf1e~mv2.png"
+  },
+  {
+   "id": "cc81397c-ddf8-4b65-b008-bbd655b2840e",
+   "name": "Guest Posts",
+   "line": "Readers submit blog posts, you approve drafts",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f0918c25b8a44770b39e5a3c721b1a87~mv2.png"
+  },
+  {
+   "id": "16c70096-3603-4bcb-919a-910219c63a52",
+   "name": "Comments Backup",
+   "line": "Save blog comments and replies as a CSV",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9ef1fa9a176a41fdb72ba8e4d91a47e8~mv2.png"
+  }
+ ]
+}

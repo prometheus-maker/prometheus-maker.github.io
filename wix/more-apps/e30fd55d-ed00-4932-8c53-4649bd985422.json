@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T08:40:32Z",
+ "apps": [
+  {
+   "id": "550d1b63-88be-4e11-bff0-42eec38a86e7",
+   "name": "Stepwell",
+   "line": "Show how it works in clear numbered steps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4a6dbf43c4b846ba9a7ea7d4977e393b~mv2.png"
+  },
+  {
+   "id": "58869f46-1a5f-414f-a654-d0108fe8dfea",
+   "name": "Hintly",
+   "line": "Hover tooltips that explain terms in your text",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4cb6c49a8dee431da53ffbaa4010ac3e~mv2.png"
+  },
+  {
+   "id": "8dfc111e-1f67-449a-be49-78b067bb1336",
+   "name": "Milestones",
+   "line": "Show your milestones and history on a timeline",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_723117a04b984b0ebb654aeb08aa0abf~mv2.png"
+  },
+  {
+   "id": "5a818dc7-eaf6-406b-9ce9-d9dd44dfc5df",
+   "name": "Typewriter Text Animation",
+   "line": "Typewriter text animation with rotating words",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c44755598af84a9ebd4f93cd5b69f334~mv2.png"
+  },
+  {
+   "id": "8f0e8af0-0284-459c-acbd-411761ecbdf0",
+   "name": "Graphlet",
+   "line": "Add bar, line, pie and donut charts, no code",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b34f19e6b68a49609cd9eedf81ea0cc3~mv2.png"
+  },
+  {
+   "id": "28e9567c-224f-40c0-a8f4-89f1e22ee362",
+   "name": "Panora",
+   "line": "Show 360 panorama photos and virtual tours",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7129cbc8fe3e4ea9976aa4a7282d5681~mv2.png"
+  }
+ ]
+}

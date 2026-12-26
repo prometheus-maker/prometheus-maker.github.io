@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-26T08:40:32Z",
+ "apps": [
+  {
+   "id": "10ba7263-2d1a-4c1f-a961-c6bd353bd227",
+   "name": "Raisemeter",
+   "line": "Fundraising thermometer and donation goal bar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_66f17b38e0e2400494fdaddcc45101a8~mv2.png"
+  },
+  {
+   "id": "8dfc111e-1f67-449a-be49-78b067bb1336",
+   "name": "Milestones",
+   "line": "Show your milestones and history on a timeline",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_723117a04b984b0ebb654aeb08aa0abf~mv2.png"
+  },
+  {
+   "id": "014431e1-024c-4cbb-aaed-418be43af5bf",
+   "name": "Regiomap",
+   "line": "Interactive clickable world, US and region maps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5920a2b57be74092ad446cfc33a1b473~mv2.png"
+  },
+  {
+   "id": "aca6fd17-6113-4c82-9377-ed042496b7ba",
+   "name": "Visitor Counter",
+   "line": "Show your visitor count on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9b1a11bbcfa846fabbfadc920ffd854f~mv2.png"
+  },
+  {
+   "id": "26f1921d-2776-4e24-8e97-2632c573f438",
+   "name": "TV Dashboard",
+   "line": "Today's sales on your shop TV, live",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3b8201f5730141d98b7cd0577c7d98e6~mv2.png"
+  }
+ ]
+}
