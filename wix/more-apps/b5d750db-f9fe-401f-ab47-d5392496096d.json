@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T19:02:21Z",
+ "updated": "2026-12-27T19:42:31Z",
  "apps": [
   {
    "id": "d3fa5ec3-e24d-4338-8744-6f59974ace44",
@@ -29,7 +29,7 @@
   {
    "id": "bb35c49c-5eb9-418b-afa5-fd4e558652fb",
    "name": "Volunteer Hours",
-   "line": "Add up volunteer hours before Giving Tuesday",
+   "line": "Add up your volunteers' hours from a form",
    "icon": "https://static.wixstatic.com/media/a1a0a7_c50f1b2c36b445beb34be0bf367afaea~mv2.png"
   },
   {
