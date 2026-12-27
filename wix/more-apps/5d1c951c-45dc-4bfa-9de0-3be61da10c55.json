@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T21:04:06Z",
+ "updated": "2026-12-27T20:05:52Z",
  "apps": [
   {
    "id": "4409b3e8-6970-4edc-b62f-e1b3035f3de5",
@@ -11,7 +11,7 @@
   {
    "id": "8e9e9836-224f-4cc3-9a5d-c7b668617d98",
    "name": "E-Invoice",
-   "line": "XRechnung & ZUGFeRD XML plus PDF from orders",
+   "line": "XRechnung XML and PDF invoices from your orders",
    "icon": "https://static.wixstatic.com/media/a1a0a7_c29cd34e505941cfa3c706b486980279~mv2.png"
   },
   {
