@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T08:24:16Z",
+ "apps": [
+  {
+   "id": "bb35c49c-5eb9-418b-afa5-fd4e558652fb",
+   "name": "Volunteer Hours",
+   "line": "Add up volunteer hours before Giving Tuesday",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c50f1b2c36b445beb34be0bf367afaea~mv2.png"
+  },
+  {
+   "id": "10ba7263-2d1a-4c1f-a961-c6bd353bd227",
+   "name": "Raisemeter",
+   "line": "Fundraising thermometer and donation goal bar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_66f17b38e0e2400494fdaddcc45101a8~mv2.png"
+  },
+  {
+   "id": "b6087a04-ad8b-4617-bccc-6dbbede80d89",
+   "name": "Donor Receipts",
+   "line": "Tax receipts and year-end statements for donors",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_24327f21ebd146a3ad296a7fc12f0711~mv2.png"
+  },
+  {
+   "id": "a169994e-1e3f-4f8e-9e3c-303448f1b735",
+   "name": "Donor Wall",
+   "line": "Thank every recent donor by name on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9060e5612d6141669cd5f45c3ffb2978~mv2.png"
+  },
+  {
+   "id": "b5d750db-f9fe-401f-ab47-d5392496096d",
+   "name": "Shift Roster",
+   "line": "Plan your team's shifts on one weekly board",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ba7f7dae5864319b45ab27ddbc73d43~mv2.png"
+  },
+  {
+   "id": "2c084656-0031-4441-a730-3692e078b66d",
+   "name": "Member Directory for Clubs",
+   "line": "Searchable club member directory with profiles",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4af713f35d9d42369d0549410cfd524b~mv2.png"
+  }
+ ]
+}
