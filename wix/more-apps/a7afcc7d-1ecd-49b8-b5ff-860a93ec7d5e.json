@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T09:11:51Z",
+ "apps": [
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  },
+  {
+   "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
+   "name": "Bulk Coupon Generator",
+   "line": "Bulk coupon codes for every sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "087c462c-98e7-46b7-ae1f-70d2ed4db4b1",
+   "name": "Free Shipping Bar & Cart Goal",
+   "line": "A bar showing the amount left for free shipping",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2be4fb17e49347148a85cfdb9b9caff9~mv2.png"
+  },
+  {
+   "id": "fe5fc097-1326-4312-a9d4-14e959177b46",
+   "name": "Shelf Labels",
+   "line": "Print shelf labels with prices and barcodes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_71a1e54e671b42ddbed789e105e97fbc~mv2.png"
+  }
+ ]
+}
