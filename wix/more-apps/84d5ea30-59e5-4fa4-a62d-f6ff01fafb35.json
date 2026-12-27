@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T08:55:03Z",
+ "updated": "2026-12-27T09:33:17Z",
  "apps": [
   {
    "id": "044bad33-7339-4deb-9e40-165c5b38864c",
@@ -11,7 +11,7 @@
   {
    "id": "b7c403b7-1960-4d06-b588-a66a91b5d62a",
    "name": "Sponsor Wall",
-   "line": "Sponsor logos by tier, ready for Giving Tuesday",
+   "line": "Show sponsor logos by tier on every page",
    "icon": "https://static.wixstatic.com/media/a1a0a7_d00be167f3d84a4cbd868f0dee05ccc6~mv2.png"
   },
   {
