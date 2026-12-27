@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T19:10:52Z",
+ "apps": [
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "34b31f9d-2a61-4a29-bd21-15afdfa42bb0",
+   "name": "Save Contact",
+   "line": "A save-contact card with tap-to-call and QR",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3fcde77fb801458c829cf8de85c69814~mv2.png"
+  },
+  {
+   "id": "f177118f-fcc6-4212-9947-35d69ce364a0",
+   "name": "Punch Card",
+   "line": "A digital stamp card: a reward every 10 orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_580f880ed2dd48a3815b9fdea6694c29~mv2.png"
+  },
+  {
+   "id": "5d6edf97-7976-4fb9-bb6f-eeb7dd360a35",
+   "name": "Happy Hour",
+   "line": "Shows today's deal: on now, or when it starts",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0f813a2f46f04562896ac1eed4220a6b~mv2.png"
+  },
+  {
+   "id": "2d500e3d-2fe0-4ad8-af5e-b40868e54e04",
+   "name": "Gym Kiosk",
+   "line": "Members check in on a tablet; plans checked live",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cf0185529b284a81a0c9263aa5466c02~mv2.png"
+  },
+  {
+   "id": "aca6fd17-6113-4c82-9377-ed042496b7ba",
+   "name": "Visitor Counter",
+   "line": "Show your visitor count on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9b1a11bbcfa846fabbfadc920ffd854f~mv2.png"
+  }
+ ]
+}
