@@ -8,15 +8,15 @@
 <h1>Buyer details and the Leitweg-ID</h1>
 <p>Most rejected invoices come down to one field that does not match what the buyer expects. Here is where each field comes from.</p>
 <h2>From the order</h2>
-<p>The buyer's name, address, VAT ID and the line items come from the Wix order. The tax rate on each line also comes from the order and your tax settings. The app does not change them.</p>
+<p>The buyer's name, company, address and e-mail and the line items come from the Wix order, and so does the VAT rate of each line. If the order holds no rate, the app asks you for it. You can change everything before you download.</p>
 <h2>From your settings</h2>
-<p>Your name, address, VAT ID and contact are saved once on the app's page and used on every invoice.</p>
+<p>Your name, address, VAT ID or tax number, contact person, e-mail, phone and IBAN are saved once on the app's page and used on every invoice.</p>
 <h2>From you, at issue time</h2>
-<p>The Leitweg-ID or buyer reference is typed in when you make the invoice. It is not part of a normal store order, so the app cannot read it from the order.</p>
+<p>You type the day of delivery, the buyer's VAT ID if one is needed, and the Leitweg-ID of a public office. A normal store order does not hold them. If your checkout has its own field for a VAT ID or a Leitweg-ID, the app fills it in. It also checks the Leitweg-ID for typing mistakes.</p>
 <h2>What the file carries</h2>
-<p>The app writes XRechnung 3.0 with CustomizationID xrechnung_3.0, ProfileID Peppol BIS Billing 3.0 and InvoiceTypeCode 380. VAT is split into one subtotal per rate.</p>
+<p>The app writes XRechnung 3.0 with CustomizationID xrechnung_3.0, ProfileID Peppol BIS Billing 3.0 and InvoiceTypeCode 380. VAT is split into one subtotal per rate. Without a Leitweg-ID the order number stands in the field for the buyer's reference.</p>
 <h2>Before you send</h2>
-<p>Compare four things with what the buyer sent you: their VAT ID, your VAT ID, the tax rate on each line, and the Leitweg-ID. If all four match, the file is usually accepted.</p>
+<p>Compare these with what the buyer sent you: their VAT ID, your VAT ID, the VAT rate of each line, and the Leitweg-ID. Whether a buyer or an authority accepts the file is their decision.</p>
 <p class="mut"><a href="./">All E-Invoice: XRechnung &amp;amp; PDF guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>

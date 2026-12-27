@@ -1,34 +1,42 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Support: E-Invoice: XRechnung & PDF for Wix</title>
-<meta name="description" content="Support for the E-Invoice: XRechnung & PDF app on Wix.">
+<title>Support: E-Invoice: XRechnung &amp; PDF for Wix</title>
+<meta name="description" content="Support for the E-Invoice: XRechnung &amp; PDF app on Wix.">
 <link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css">
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Support: E-Invoice: XRechnung &amp; PDF</h1>
-<p>The E-Invoice app turns a store order into a XRechnung 3.0 XML invoice inside your dashboard, so a business buyer gets the file they asked for.</p>
-<h2>Getting started</h2>
-<p>Install the app, then open &quot;E-Invoice: XRechnung &amp; PDF&quot; in your site&#x27;s dashboard. Fill in your business details once at the top: name, address, VAT ID and contact. The page lists your store orders; press &quot;Make invoice&quot; on one, check the buyer details, type the Leitweg-ID or buyer reference if the buyer gave one, and download the XML. On the paid plan the same page offers the PDF and the monthly batch.</p>
-<h2>Questions people ask</h2>
-<ul>
-<li>Do I have to upload the XML anywhere? No. The app makes the file; you send it to the buyer or their portal by e-mail or however they accept invoices.</li>
-<li>Is it XRechnung 3.0? Yes: CustomizationID xrechnung_3.0, ProfileID Peppol BIS Billing 3.0, InvoiceTypeCode 380, with per-rate VAT subtotals.</li>
-<li>My buyer&#x27;s portal rejected the file. What do I check? The buyer&#x27;s VAT ID, your VAT ID and the tax rate on each line come from the order and your settings; the Leitweg-ID comes from the buyer. Compare those four with what the buyer sent you.</li>
-<li>Does the app write anything into my orders? No. Orders are only read.</li>
-<li>What does Free cover? 10 invoices a month, counted by issue date. A new month starts at zero.</li>
-<li>What does Premium add? Unlimited invoices, the PDF with the XML attached, saved buyer profiles and a monthly ZIP of every invoice issued that month.</li>
-<li>Where are invoices stored? In the app&#x27;s own data collections on your site.</li>
-</ul>
-<h2>Contact</h2>
-<p>Write to prometheus.maker@proton.me and we will reply within two working days.</p>
+<p>Support is open to everyone, on the free and the paid plan.</p>
+<h2>How to get help</h2>
+<p>Email: prometheus.maker@proton.me. Include your site address, what you expected and what you saw. Please do not send invoices or your buyers&#x27; data.</p>
+<p>Replies usually go out within two business days.</p>
+<h2>Quick answers</h2>
+<p><strong>What do I do first?</strong> Open the app in your dashboard and fill in &quot;Your business&quot;: name, address, VAT ID or tax number, contact person, e-mail, phone and IBAN. Press &quot;Save business details&quot;. Then press &quot;Make invoice&quot; next to an order.</p>
+<p><strong>My older invoices say &quot;not valid as XRechnung&quot;</strong> Files made with an earlier version of the app do not pass the official XRechnung check, and their VAT or total may be wrong. Press &quot;Make invoice&quot; next to the same order: the new file keeps the old number. If you already sent the old one, ask your tax adviser how to correct it.</p>
+<p><strong>Why does the app ask for a VAT rate?</strong> The order had no VAT, or the app could not read one clear rate from it. It does not guess. Enter the rate, or choose why there is no VAT, for example as a small business under § 19 UStG.</p>
+<p><strong>The invoice total differs from the order</strong> Your shop prices probably include VAT. Tick &quot;These prices already include VAT&quot; under the lines. Otherwise compare the lines with the order.</p>
+<p><strong>What is a Leitweg-ID?</strong> The address of a public office in Germany for invoices. The office gives it to you. Other buyers do not need one, so leave the field empty.</p>
+<p><strong>Why do I have to enter the day of delivery?</strong> An invoice in Germany has to name it, and Wix orders do not say it.</p>
+<p><strong>Is it ZUGFeRD or Factur-X?</strong> No. It is XRechnung 3.0 in UBL form. The PDF on Premium has the same XML file attached and is meant for reading.</p>
+<p><strong>Does the app send the invoice?</strong> No. You download the file and send it to your buyer or upload it to their portal.</p>
+<p><strong>A portal refused my file</strong> Compare the Leitweg-ID, both VAT IDs, the VAT rate of each line and the total with what the buyer gave you. If they are right, send us the portal&#x27;s error text without the buyer&#x27;s data. More: <a href="help/rejected-by-the-portal.html" target="_blank" rel="noopener">My buyer&#x27;s portal rejected the file</a>.</p>
+<p><strong>Will a buyer or an authority accept every file?</strong> We cannot promise that. The app checks that the details XRechnung needs are there. Whether they are right is for you or your tax adviser to check.</p>
+<p><strong>Can I invoice a cancelled order, or make a credit note?</strong> No. A refund or a correction needs a document of its own.</p>
+<p><strong>What counts toward the 10 free invoices?</strong> Each new invoice, in the month you make it (UTC). Downloading it again counts nothing.</p>
+<p><strong>I need a file again</strong> Every invoice is in the list &quot;Issued invoices&quot; at the bottom of the page. Press &quot;XML&quot;, or &quot;PDF&quot; on Premium.</p>
+<p><strong>What happens if I cancel Premium?</strong> The free limit applies again. Your invoices and saved buyers are kept, and the XML files can still be downloaded. The PDF, saved buyers and the monthly ZIP come back with Premium.</p>
+<p><strong>I paid, and the app still shows the free plan</strong> Go back to the app&#x27;s browser tab or open the page again. If it still shows the free plan after a few minutes, write to us with your site address.</p>
+<p><strong>Which languages?</strong> The app&#x27;s page speaks the language you use Wix in: 21 languages, and English for all others. The PDF is in German; for a buyer outside the German-speaking countries its labels are also in English.</p>
+<h2>Privacy</h2>
+<p>Business details, saved buyers and invoices are stored on your own site. The <a href="privacy.html" target="_blank" rel="noopener">privacy policy</a> says what is stored and what the developer keeps.</p>
 <h2>How-to guides</h2>
 <ul>
-<li><a href="help/setup.html">Put E-Invoice on your site</a></li>
-<li><a href="help/make-an-invoice.html">Make an invoice from an order</a></li>
-<li><a href="help/leitweg-id-and-buyer-details.html">Buyer details and the Leitweg-ID</a></li>
-<li><a href="help/rejected-by-the-portal.html">My buyer&#x27;s portal rejected the file</a></li>
-<li><a href="help/premium.html">What Premium adds to E-Invoice</a></li>
-<li><a href="help/">All E-Invoice guides</a></li>
+<li><a href="help/setup.html" target="_blank" rel="noopener">Put E-Invoice on your site</a></li>
+<li><a href="help/make-an-invoice.html" target="_blank" rel="noopener">Make an invoice from an order</a></li>
+<li><a href="help/leitweg-id-and-buyer-details.html" target="_blank" rel="noopener">Buyer details and the Leitweg-ID</a></li>
+<li><a href="help/rejected-by-the-portal.html" target="_blank" rel="noopener">My buyer&#x27;s portal rejected the file</a></li>
+<li><a href="help/premium.html" target="_blank" rel="noopener">What Premium adds</a></li>
+<li><a href="help/" target="_blank" rel="noopener">All guides</a></li>
 </ul>
-<p class="mut">E-Invoice: XRechnung & PDF: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<p class="mut">E-Invoice: XRechnung &amp; PDF: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
