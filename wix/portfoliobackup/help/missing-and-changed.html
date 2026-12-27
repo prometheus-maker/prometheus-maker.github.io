@@ -7,20 +7,20 @@
 <p class="mut"><a href="./">All Export Portfolio guides</a> · <a href="../support.html">Support</a></p>
 <h1>See what changed or went missing</h1>
 
-<p>Every backup after the first is compared with the one before it. The history row carries the result, so a quiet change on the site shows up as a number you can act on.</p>
+<p>Every backup after the first is compared with the one before it. The history shows the result, for example <i>2 new · 1 missing · 3 changed</i>.</p>
 <h2>The three counts</h2>
-<ul><li><b>New</b>: a project in this backup that was not in the previous one.</li>
-<li><b>Missing</b>: a project in the previous backup that is gone from this one.</li>
-<li><b>Changed</b>: a project still there whose saved fields differ.</li></ul>
-<p>If nothing moved, the row says “No changes since the previous backup.” The first backup is marked as your starting point.</p>
+<ul><li><b>New</b>: a project that came to the site since the backup before.</li>
+<li><b>Missing</b>: a project in the backup before that is no longer on your site.</li>
+<li><b>Changed</b>: a project whose text, details, collections, pictures or videos you changed.</li></ul>
+<p>If nothing moved, the history says “No changes since the backup before”.</p>
 <h2>The missing project is named</h2>
-<p>When a project is missing, the row also prints the names, such as “Missing since the previous backup: Seasonal Lookbook”. You do not have to open a file to see what left the site.</p>
+<p>When a project is missing, the history also names it, such as “Missing: Seasonal Lookbook”, up to three names. You do not have to open a file to see what left the site.</p>
 <h2>A project was deleted by mistake</h2>
-<p>Open the backup from before the deletion and download its CSV or JSON. The deleted project's title, description, detail fields and item text are all there. Rebuild it in the Portfolio editor from that copy. The app cannot restore it for you: Wix's Portfolio API has no restore endpoint. This is why the first backup matters: a project deleted before it was ever backed up cannot be recovered.</p>
+<p>Open the backup from before the deletion and download its CSV or JSON. The deleted project's title, description, details and the titles and links of its pictures are there. Rebuild it from that copy: the app does not put it back for you. This is why the first backup matters: a project deleted before it was ever backed up is in no file.</p>
 <h2>On the free plan</h2>
-<p>Only the 5 newest projects are in each backup, so an older project leaving the site cannot show as missing. Premium covers every project, which is what makes the missing list complete. Free also keeps only the 2 most recent backups.</p>
+<p>Only the 5 newest projects are in each backup, so an older project leaving the site cannot show as missing. A project that is only pushed out of the 5 newest is not called missing. Premium covers every project. Free also keeps only your 2 newest backups.</p>
 <h2>A changed count I did not expect</h2>
-<p>Anything that alters a saved field counts: a new description, a changed image reference, a new item, a revised slug. Open the CSV and compare the two backups' rows for the project. If the change was not yours, check who else edits the site and whether another app or a bulk edit touched the Portfolio.</p>
+<p>What you see on the project counts: a new description, another cover, a picture added, removed or moved, a changed page address. Dates that Wix changes on its own do not count. Open the CSV and compare the two backups' rows for the project. If the change was not yours, check who else edits the site and whether another app or a bulk edit touched the Portfolio.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
