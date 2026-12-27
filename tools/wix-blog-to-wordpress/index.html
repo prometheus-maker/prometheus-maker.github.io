@@ -1,0 +1,807 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wix blog to WordPress WXR converter: export Wix blog posts to a WordPress import file — free</title>
+<meta name="description" content="Convert your Wix blog RSS feed to a WordPress WXR 1.2 file in your browser: one WordPress user per Wix author, publish or draft, tags or categories, excerpt notes. Free, no sign-up.">
+<meta name="theme-color" content="#0B0B0F">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://prometheus-maker.github.io/tools/wix-blog-to-wordpress/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prometheus-maker.github.io/tools/wix-blog-to-wordpress/">
+<meta property="og:title" content="Wix blog to WordPress WXR converter: export Wix blog posts to a WordPress import file — free">
+<meta property="og:description" content="Convert your Wix blog RSS feed to a WordPress WXR 1.2 file in your browser: one WordPress user per Wix author, publish or draft, tags or categories, excerpt notes. Free, no sign-up.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Wix blog to WordPress WXR converter", "url": "https://prometheus-maker.github.io/tools/wix-blog-to-wordpress/", "description": "Convert your Wix blog RSS feed to a WordPress WXR 1.2 file in your browser: one WordPress user per Wix author, publish or draft, tags or categories, excerpt notes. Free, no sign-up.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in a web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "Prometheus", "url": "https://prometheus-maker.github.io/about.html"}}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I import the WXR file into WordPress?", "acceptedAnswer": {"@type": "Answer", "text": "Download wix-blog-wordpress.xml above, then in WordPress go to Tools, then Import, then WordPress. Install the WordPress Importer plugin if WordPress asks for it, upload the file and run the import. Posts arrive with their titles, dates, slugs, tags or categories and the post status you chose (publish or draft)."}}, {"@type": "Question", "name": "What are the wp:author entries in the WXR file?", "acceptedAnswer": {"@type": "Answer", "text": "WordPress Importer matches each post's dc:creator to an author login. This converter adds one wp:author block per Wix author, with a login made from the author name (for example maya-lindqvist), an email placeholder (login@example.com) and the display name. WordPress creates the users and assigns the posts to them. Change the placeholder emails after import, or untick the option to assign every post to one WordPress user."}}, {"@type": "Question", "name": "Why does the WXR file have only 20 posts and short excerpts?", "acceptedAnswer": {"@type": "Answer", "text": "Wix documents that a blog's RSS feed shows up to 20 of the most recent posts, and each item carries a plain-text description cut off at about 500 characters ending in three dots. There is no content:encoded field in the native feed, so the WXR file carries those excerpts. The WXR check above counts how many posts are cut off. Posts marked content: rss-excerpt start with a note saying they came from a Wix RSS excerpt unless you untick that option."}}, {"@type": "Question", "name": "What does the WXR file not include?", "acceptedAnswer": {"@type": "Answer", "text": "A native Wix blog feed has no full post text beyond about 500 characters, no body or inline images (only one cover image URL), no drafts or unpublished edits, no attached files such as PDFs, no comments, and no site pages, products or design. Only posts in the feed appear in the WXR. This tool converts the blog feed to WXR; it does not migrate the rest of a Wix site."}}, {"@type": "Question", "name": "How do I get the full blog out of Wix?", "acceptedAnswer": {"@type": "Answer", "text": "Use Blog Backup: Blog Export on the Wix App Market. It runs inside your Wix dashboard and exports every post, draft, image and attached file as HTML, Markdown or JSON files in one ZIP. The free plan covers your 3 newest posts, the full export costs $29 once, and automatic daily backups cost $9 a month or $54 a year. For a free full-text feed that this converter can also read, our Blog RSS Feed: Full-Text app adds the whole post to content:encoded."}}, {"@type": "Question", "name": "Does this tool upload my blog?", "acceptedAnswer": {"@type": "Answer", "text": "No. The XML file is read in your browser with JavaScript and the WXR file is built in the same tab. Nothing is sent to a server. The only network requests are the page's own files, anonymous GoatCounter visit counts, and a feed URL you type and choose to try. If your site blocks that browser fetch, save the feed with Ctrl+S and drop the file instead."}}]}</script>
+<script data-goatcounter="https://prometheus-maker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("../fonts/Bricolage.ttf") format("truetype");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Figtree";src:url("../fonts/Figtree.ttf") format("truetype");font-weight:300 900;font-display:swap}
+:root{
+  color-scheme:dark light;
+  --bg:#0B0B0F;--raised:#14141A;--raised2:#1C1C24;--line:#2A2A35;--text:#F3F1EE;--muted:#A19DA6;
+  --cell:#0B0B0F;--dash:#3B3B49;--rowhover:rgba(255,255,255,.03);
+  --accent:#FF8A3D;--accent-text:#FF8A3D;--btn-bg:#FF8A3D;--btn-fg:#1A0D05;
+  --ember:#FF4D2E;--ember-text:#FF7A5C;--warn-bg:rgba(255,77,46,.11);--warn-line:rgba(255,77,46,.5);
+  --green:#3FBF7F;--green-bg:rgba(63,191,127,.12);--green-line:rgba(63,191,127,.5);
+  --dropover:rgba(255,138,61,.08);
+}
+@media (prefers-color-scheme:light){
+  :root{
+    --bg:#FFFFFF;--raised:#F6F7F9;--raised2:#ECEEF2;--line:#E3E5E8;--text:#17161A;--muted:#5E5A63;
+    --cell:#FFFFFF;--dash:#C9CDD4;--rowhover:rgba(0,0,0,.025);
+    --accent:#C2410C;--accent-text:#C2410C;--btn-bg:#C2410C;--btn-fg:#FFFFFF;
+    --ember:#C2410C;--ember-text:#B03A0E;--warn-bg:rgba(194,65,12,.07);--warn-line:rgba(194,65,12,.45);
+    --green:#1D9A62;--green-bg:rgba(29,154,98,.09);--green-line:rgba(29,154,98,.45);
+    --dropover:rgba(194,65,12,.06);
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btitle,.tv,.wc-t h2,.oinfo h3{font-family:"Bricolage Grotesque",Figtree,sans-serif}
+a{color:var(--accent-text)}
+button,input,textarea,select{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);border:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--btn-bg);color:var(--btn-fg);padding:10px 14px;border-radius:10px;font-weight:700;z-index:10}
+.skip:focus{left:12px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;gap:22px;height:64px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:750;font-size:16.5px}
+.brand img{width:26px;height:26px;border-radius:7px;display:block}
+.topnav{margin-left:auto;display:flex;align-items:center;gap:22px;font-size:15px}
+.topnav a{color:var(--muted);text-decoration:none}
+.topnav a:hover{color:var(--text)}
+.topnav a.quiet{border:1px solid var(--line);border-radius:10px;padding:9px 13px;min-height:44px;display:inline-flex;align-items:center;color:var(--accent-text);font-weight:600}
+.topnav a.quiet:hover{border-color:var(--accent);color:var(--accent-text)}
+
+/* first screen */
+.hero{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:40px;align-items:start;padding:24px 0 10px}
+h1{font-size:clamp(36px,4.6vw,54px);line-height:1.03;letter-spacing:-.03em;font-weight:750;margin:0 0 12px;text-wrap:balance}
+.lead{color:var(--muted);font-size:17.5px;line-height:1.5;margin:0 0 18px;max-width:48ch}
+.panel{background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:14px}
+#drop{border:1px dashed var(--dash);border-radius:10px;padding:18px 16px 16px;background:var(--cell);transition:border-color .15s,background .15s}
+#drop.over{border-color:var(--accent);background:var(--dropover)}
+.dtitle{font-weight:700;font-size:17px;margin:0 0 2px}
+.dsub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid transparent;font:700 15px Figtree,sans-serif;cursor:pointer;text-decoration:none;transition:filter .15s,border-color .15s}
+.btn.primary{background:var(--btn-bg);color:var(--btn-fg)}
+.btn.primary:hover:not(:disabled){filter:brightness(1.07)}
+.btn.ghost{background:var(--cell);color:var(--text);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--accent)}
+.btn.small{font-size:14px;padding:0 13px}
+.btn:disabled{opacity:.42;cursor:not-allowed}
+.minis{display:flex;flex-direction:column;gap:0;margin-top:10px;border-top:1px solid var(--line);padding-top:4px}
+details.mini{font-size:14px}
+details.mini summary{cursor:pointer;color:var(--muted);font-weight:600;min-height:44px;display:flex;align-items:center;gap:8px;list-style:none}
+details.mini summary::-webkit-details-marker{display:none}
+details.mini summary::before{content:"+";display:inline-block;width:12px;font-weight:700;color:var(--accent-text)}
+details.mini[open] summary::before{content:"–"}
+details.mini summary:hover{color:var(--text)}
+.mini-body{display:flex;flex-direction:column;gap:6px;padding:2px 0 12px}
+.lbl{font-size:12.5px;color:var(--muted);font-weight:600}
+.inp{width:100%;background:var(--raised);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;min-height:44px}
+textarea.inp{resize:vertical;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:1.45}
+.mini-body .btn{align-self:flex-start}
+.minihint{margin:2px 0 0;font-size:12.5px;color:var(--muted);line-height:1.5}
+.files{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:6px}
+.files:empty{display:none}
+.file{display:flex;align-items:center;gap:8px;background:var(--cell);border:1px solid var(--line);border-radius:10px;padding:4px 4px 4px 11px;font-size:13.5px;min-width:0}
+.dot{width:10px;height:10px;border-radius:3px;flex:none;display:inline-block;background:var(--accent)}
+.dot.sm{background:var(--muted)}
+.fname{font-weight:600;overflow-wrap:anywhere;min-width:0}
+.fmeta{color:var(--muted);margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:12.5px}
+.rm{flex:none;width:44px;height:44px;border:0;background:transparent;color:var(--muted);font-size:20px;line-height:1;border-radius:9px;cursor:pointer}
+.rm:hover{color:var(--text);background:var(--raised2)}
+.msgs{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.msgs:empty{display:none}
+.err{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:10px;padding:9px 12px;font-size:13.5px;color:var(--text);overflow-wrap:anywhere}
+.err b{color:var(--ember-text)}
+.trust{margin:12px 2px 0;font-size:13px;color:var(--muted)}
+
+/* feed check board */
+.board{background:var(--raised);border:1px solid var(--line);border-radius:20px;padding:16px 20px 16px;min-width:0}
+.bhead{display:flex;align-items:flex-start;gap:12px;margin-bottom:10px}
+.btitle{font-size:25px;font-weight:700;letter-spacing:-.02em;margin:0;line-height:1.12;overflow-wrap:anywhere}
+.bsub{color:var(--muted);font-size:13.5px;margin:3px 0 0;line-height:1.45}
+.pill{flex:none;font-size:12px;font-weight:700;background:var(--raised2);color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:5px 9px;white-space:nowrap;margin-top:2px}
+.pill.warn{background:var(--warn-bg);color:var(--ember-text);border-color:var(--warn-line)}
+.pill.ok{background:var(--green-bg);color:var(--green);border-color:var(--green-line)}
+.coverage{margin:2px 0 12px}
+.cbar{height:14px;border-radius:7px;background:var(--cell);border:1px solid var(--line);overflow:hidden;display:flex}
+.cbar i{display:block;height:100%}
+.cin{background:var(--accent)}
+.cout{background:repeating-linear-gradient(135deg,var(--dash) 0 4px,transparent 4px 8px)}
+.cline{font-size:13px;color:var(--muted);margin:7px 1px 0;line-height:1.45;font-variant-numeric:tabular-nums}
+.cline.hot{color:var(--text);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tile{background:var(--cell);border-radius:12px;padding:10px 12px 11px;min-width:0}
+.tl{font-size:12.5px;font-weight:600;color:var(--muted);line-height:1.25;min-height:32px}
+.tv{font-size:26px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums;margin-top:1px}
+.ts{font-size:12px;color:var(--muted);line-height:1.3;margin-top:1px;overflow-wrap:anywhere}
+.tile.warn .tv{color:var(--ember-text)}
+.checkgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px;align-items:start}
+.ck{background:var(--cell);border-radius:12px;padding:11px 13px 12px;min-width:0}
+.ck h3{font-size:13px;font-weight:700;margin:0 0 6px;letter-spacing:-.005em}
+.ck-in h3{color:var(--green)}
+.ck-out h3{color:var(--ember-text)}
+.ck ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.ck li{position:relative;padding-left:17px;font-size:13px;line-height:1.45;color:var(--text)}
+.ck li::before{content:"";position:absolute;left:1px;top:6px;width:8px;height:8px;border-radius:3px}
+.ck-in li::before{background:var(--green)}
+.ck-out li::before{background:var(--ember)}
+.sitemap{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+.sinfo{font-size:13px;color:var(--muted);margin:0 0 8px;line-height:1.5}
+.sinfo.hot{color:var(--text);font-weight:600;font-size:13.5px}
+.checkcta{margin-top:13px;background:var(--cell);border:1px solid var(--line);border-radius:14px;padding:13px 15px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.checkcta p{margin:0;flex:1 1 250px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+.checkcta .btn{flex:none}
+
+/* outputs */
+.sect{margin-top:54px}
+.sect h2{font-size:28px;font-weight:700;letter-spacing:-.02em;margin:0 0 6px;line-height:1.15}
+.sect .sub{color:var(--muted);font-size:15px;margin:0 0 16px;max-width:62ch}
+.out-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.out-head h2{margin:0}
+.count{color:var(--muted);font-size:14.5px}
+.outpanel{background:var(--raised);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.orow{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:15px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.orow:last-child{border-bottom:0}
+.oinfo{display:flex;gap:12px;align-items:flex-start;min-width:0;flex:1 1 420px}
+.fmt{flex:none;margin-top:2px;font-family:"Bricolage Grotesque",Figtree,sans-serif;font-weight:700;font-size:12.5px;padding:4px 8px;border-radius:8px;background:var(--raised2);color:var(--accent-text);border:1px solid var(--line);min-width:48px;text-align:center}
+.oinfo h3{margin:0 0 2px;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.oinfo p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55;max-width:72ch}
+.orow .btn{flex:none}
+.opts{display:flex;flex-wrap:wrap;gap:2px 22px;margin:6px 2px 0}
+.chk{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted);cursor:pointer;min-height:44px}
+.chk input{width:18px;height:18px;accent-color:var(--accent);margin:0}
+.preview{margin-top:18px;background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pv-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.pv-head h3{margin:0;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.pvsel{width:auto;flex:1 1 240px;min-width:0;min-height:44px}
+.pv-tabs{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--cell)}
+.tab{min-height:44px;padding:0 14px;border:0;background:transparent;color:var(--muted);font:600 14px Figtree,sans-serif;cursor:pointer}
+.tab.on{background:var(--raised2);color:var(--text)}
+.pv-body{margin:0;background:var(--cell);border:1px solid var(--line);border-radius:10px;padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto;color:var(--text)}
+
+/* how-to */
+.howto{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px;align-items:start}
+.plat{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.plat li{display:grid;grid-template-columns:128px minmax(0,1fr);gap:12px;padding:13px 0;border-bottom:1px solid var(--line);align-items:start}
+.plat b{font-family:"Bricolage Grotesque",Figtree,sans-serif;font-size:16.5px;font-weight:700;padding-top:3px}
+.path{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:var(--text);background:var(--raised);border:1px solid var(--line);border-radius:8px;padding:5px 9px;display:inline-block;margin-bottom:5px;line-height:1.4;overflow-wrap:anywhere}
+.plat p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+.notes .nb{margin:0 0 18px}
+.notes h3{font-size:16.5px;font-weight:700;margin:0 0 4px;font-family:"Bricolage Grotesque",Figtree,sans-serif}
+.notes p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.notes a{text-underline-offset:2px}
+
+.faq details{border-bottom:1px solid var(--line)}
+.faq .faq-list{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:13px 2px;font-weight:600;font-size:16px;min-height:50px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;color:var(--accent-text);font-weight:700;font-size:21px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 16px;color:var(--muted);font-size:15px;line-height:1.6;max-width:78ch;overflow-wrap:anywhere}
+
+.wixcard{margin-top:54px;background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:22px 24px;display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.wc-t{flex:1 1 440px;min-width:0}
+.wixcard h2{font-size:23px;font-weight:700;letter-spacing:-.02em;margin:0 0 7px;line-height:1.2}
+.wixcard p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6;max-width:68ch}
+.wixcard .btn{flex:none}
+
+footer.ft{margin-top:46px;border-top:1px solid var(--line);padding:18px 0 26px;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between;color:var(--muted);font-size:13.5px}
+footer.ft a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+footer.ft a:hover{color:var(--text)}
+footer.ft .fgrp{display:flex;flex-wrap:wrap;gap:5px 16px;align-items:baseline}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:26px}
+  .lead{max-width:60ch}
+  .howto{grid-template-columns:minmax(0,1fr);gap:30px}
+}
+@media (max-width:720px){
+  .wrap{padding:0 16px}
+  .topnav{gap:14px}
+  .topnav a.hide-sm{display:none}
+  .topbar{height:58px}
+  h1{font-size:clamp(32px,9vw,42px)}
+  .lead{font-size:16.5px}
+  .board{padding:14px 12px 14px;border-radius:18px}
+  .btitle{font-size:22px}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tv{font-size:23px}
+  .checkgrid{grid-template-columns:minmax(0,1fr)}
+  .tl{min-height:0}
+  .checkcta{padding:12px}
+  .checkcta .btn{width:100%;height:auto;min-height:44px;padding:9px 12px;white-space:normal;text-align:center;line-height:1.3}
+  .wixcard .btn{height:auto;min-height:44px;padding:10px 14px;white-space:normal;text-align:center;line-height:1.3}
+  .sect{margin-top:40px}
+  .sect h2{font-size:24px}
+  .orow{padding:14px 13px}
+  .orow .btn{width:100%}
+  .oinfo{flex-basis:100%}
+  .preview{padding:12px}
+  .pvsel{flex-basis:100%}
+  .plat li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .wixcard{padding:18px 16px}
+  .wixcard .btn{width:100%}
+  footer.ft{padding-bottom:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the converter</a>
+<header class="top">
+  <div class="wrap topbar">
+    <a class="brand" href="https://prometheus-maker.github.io/"><img src="../../mark.svg" alt="" width="26" height="26"> Prometheus</a>
+    <nav class="topnav" aria-label="Site">
+      <a class="hide-sm" href="#how">Get the feed</a>
+      <a class="hide-sm" href="#faq">Questions</a>
+      <a class="quiet" href="https://www.wix.com/app-market/prometheus-blog-backup-export?utm_source=prometheus-tools&utm_medium=wix-blog-to-wordpress&utm_campaign=tool-quiet" target="_blank" rel="noopener" data-goatcounter-click="wxrtool-cta-quiet">Wix app</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+<section class="hero" id="tool" aria-label="Wix blog to WordPress WXR converter">
+  <div class="intro">
+    <h1>Wix blog to WordPress WXR converter</h1>
+    <p class="lead">Turn your Wix blog RSS feed into a WordPress WXR import file. Each Wix author becomes a WordPress user, and you choose publish or draft, tags or categories.</p>
+    <div class="panel">
+      <div id="drop">
+        <p class="dtitle">Drop blog-feed.xml here</p>
+        <p class="dsub">RSS or Atom blog feed XML. The file is read in this browser.</p>
+        <input class="sr" type="file" id="file" accept=".xml,.rss,.atom,text/xml,application/rss+xml,application/atom+xml,application/xml" aria-label="Choose a Wix blog feed XML file">
+        <div class="btnrow">
+          <button class="btn primary" type="button" id="pick">Choose XML file</button>
+          <button class="btn ghost" type="button" id="sample">Load sample feed</button>
+        </div>
+        <div class="minis">
+          <details class="mini" id="pasteBox">
+            <summary>Paste feed XML instead</summary>
+            <div class="mini-body">
+              <label class="lbl" for="pasteName">Name for this feed</label>
+              <input class="inp" id="pasteName" type="text" placeholder="blog-feed.xml" autocomplete="off">
+              <label class="lbl" for="pasteText">Feed XML</label>
+              <textarea class="inp" id="pasteText" rows="4" placeholder="&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt; &lt;rss …&gt;" spellcheck="false"></textarea>
+              <button class="btn ghost" type="button" id="pasteAdd">Read pasted XML</button>
+            </div>
+          </details>
+          <details class="mini" id="urlBox">
+            <summary>Try a feed URL</summary>
+            <div class="mini-body">
+              <label class="lbl" for="urlUrl">Address of the blog feed</label>
+              <input class="inp" id="urlUrl" type="url" placeholder="https://yoursite.com/blog-feed.xml" autocomplete="off" spellcheck="false">
+              <button class="btn ghost" type="button" id="urlTry">Try feed URL</button>
+              <p class="minihint">Works only when the site allows a browser request. Wix blog feeds usually block it: open the address in a new tab, press Ctrl+S, then drop the saved file above.</p>
+            </div>
+          </details>
+        </div>
+      </div>
+      <ul class="files" id="files" aria-label="Loaded files"></ul>
+      <div class="msgs" id="msgs" role="alert"></div>
+      <p class="trust">Free, no sign-up. Files are read in this browser and never uploaded.</p>
+    </div>
+    <p class="sr" id="live" aria-live="polite"></p>
+  </div>
+
+  <div class="board" id="board" aria-label="WXR check">
+    <div class="bhead">
+      <div>
+        <h2 class="btitle" id="feedTitle">WXR check</h2>
+        <p class="bsub" id="feedSub">Drop your blog-feed.xml to see what goes into your WordPress import file.</p>
+      </div>
+      <span class="pill" id="fullPill" hidden>Excerpts only</span>
+    </div>
+    <div class="tiles" aria-label="Feed numbers">
+      <div class="tile"><div class="tl">Posts in WXR</div><div class="tv" id="tPosts">–</div><div class="ts" id="tPostsSub">no feed yet</div></div>
+      <div class="tile" id="tileCut"><div class="tl">Cut off at ~500 chars</div><div class="tv" id="tCut">–</div><div class="ts" id="tCutSub">excerpts cut off</div></div>
+      <div class="tile"><div class="tl">Wix authors</div><div class="tv" id="tAuthors">–</div><div class="ts" id="tAuthorsSub">in the feed</div></div>
+      <div class="tile"><div class="tl">WordPress users</div><div class="tv" id="tUsers">–</div><div class="ts" id="tUsersSub">wp:author entries</div></div>
+    </div>
+    <div class="checkgrid" id="checkGrid" hidden>
+      <div class="ck ck-in">
+        <h3>In the WXR file</h3>
+        <ul id="inList"></ul>
+      </div>
+      <div class="ck ck-out">
+        <h3>Not in the WXR file</h3>
+        <ul id="outList"></ul>
+      </div>
+    </div>
+    <div class="checkcta" id="quietNote" hidden>
+      <p>Need the whole blog out of Wix, with every post, draft and image? Blog Backup: Blog Export runs in your Wix dashboard. Free: your 3 newest posts. Full export: $29 once.</p>
+      <a class="btn ghost" href="https://www.wix.com/app-market/prometheus-blog-backup-export?utm_source=prometheus-tools&utm_medium=wix-blog-to-wordpress&utm_campaign=tool-quiet" target="_blank" rel="noopener" data-goatcounter-click="wxrtool-blogbackup">Blog Backup on the Wix App Market ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="sect" id="outputs" aria-labelledby="outH">
+  <div class="out-head">
+    <h2 id="outH">Download your WordPress import file</h2>
+    <span class="count" id="outCount">Load a feed to turn the download on</span>
+  </div>
+  <div class="outpanel">
+    <div class="orow">
+      <div class="oinfo">
+        <span class="fmt">WXR</span>
+        <div>
+          <h3>WordPress import file</h3>
+          <p>wix-blog-wordpress.xml goes into WordPress Admin › Tools › Import › WordPress. Posts arrive with titles, dates, slugs, WordPress users for the Wix authors, tags or categories, and the status you pick.</p>
+        </div>
+      </div>
+      <button class="btn primary" type="button" id="dlWxr" data-goatcounter-click="wxrtool-download" disabled>Download WXR</button>
+    </div>
+  </div>
+  <div class="opts">
+    <label class="chk"><input type="checkbox" id="authorUsers" checked> Create a WordPress user for each Wix author (wp:author)</label>
+    <label class="chk"><input type="checkbox" id="markExcerpts" checked> Mark excerpt-only posts with a note</label>
+  </div>
+  <div class="opts">
+    <label class="lbl" for="singleAuthor" id="singleAuthorLbl" hidden>WordPress user login for every post <input class="inp" id="singleAuthor" type="text" value="admin" autocomplete="off" spellcheck="false" style="width:12ch;display:inline-block;margin-left:6px" hidden></label>
+    <label class="lbl" for="statusSel">Post status
+      <select class="inp" id="statusSel" style="width:auto;display:inline-block;margin-left:6px">
+        <option value="publish" selected>Publish</option>
+        <option value="draft">Draft</option>
+      </select>
+    </label>
+    <label class="lbl" for="catAs">Feed categories become
+      <select class="inp" id="catAs" style="width:auto;display:inline-block;margin-left:6px">
+        <option value="post_tag" selected>Tags</option>
+        <option value="category">Categories</option>
+      </select>
+    </label>
+  </div>
+  <div class="preview" id="preview">
+    <div class="pv-head">
+      <h3>WXR preview</h3>
+      <select id="pvSelect" class="inp pvsel" aria-label="Choose a post" disabled></select>
+      <button class="btn ghost small" type="button" id="pvCopy" disabled>Copy</button>
+    </div>
+    <pre class="pv-body" id="pvBody" tabindex="0">Load a feed to preview the first item of the WXR file.</pre>
+  </div>
+</section>
+
+<section class="sect howto" id="how" aria-labelledby="howH">
+  <div>
+    <h2 id="howH">How to get your Wix blog feed</h2>
+    <p class="sub">Wix has no export button for blog posts. The RSS feed is the one file Wix serves, and it takes two minutes to save.</p>
+    <ul class="plat">
+      <li><b>RSS Button</b><div><span class="path">Add Elements › Blog › RSS Button</span><p>In the Wix Editor add the RSS Button element to a page, publish, then click it. It opens your blog feed and shows the exact address, usually https://your-site.com/blog-feed.xml.</p></div></li>
+      <li><b>Direct address</b><div><span class="path">https://your-site.com/blog-feed.xml</span><p>Open the address in a new tab. A 200 response with XML is the feed; a 404 means the blog uses another address, so use the RSS Button to find it.</p></div></li>
+      <li><b>Save the file</b><div><span class="path">Ctrl+S in the feed tab</span><p>Wix blog feeds send no CORS header, so this page cannot download them for you. Open the feed in a new tab, press Ctrl+S (or right-click › Save as), and drop the saved blog-feed.xml above.</p></div></li>
+      <li><b>Full text feed</b><div><span class="path">Blog RSS Feed: Full-Text</span><p>Our Wix app serves the whole post in content:encoded with inline image URLs. Save its XML the same way and drop it here; the WXR then carries the full post instead of the excerpt.</p></div></li>
+    </ul>
+  </div>
+  <div class="notes">
+    <h2>Import the WXR into WordPress</h2>
+    <p class="sub">Five steps and what changes on the way in.</p>
+    <div class="nb">
+      <h3>Five steps in WordPress</h3>
+      <p>Download wix-blog-wordpress.xml. In WordPress open Tools, then Import, then WordPress, and install the WordPress Importer plugin if asked. Upload the file and press Upload file and import. Assign posts to the users from the file (one per Wix author) or to an existing user, then import.</p>
+    </div>
+    <div class="nb">
+      <h3>Authors and emails</h3>
+      <p>Each Wix author becomes a wp:author entry with a login like maya-lindqvist and the placeholder email login@example.com. WordPress creates the user and assigns the posts. Change the placeholder email in Users after import, or use the login option above to put every post under one user.</p>
+    </div>
+    <div class="nb">
+      <h3>Excerpts, slugs and dates</h3>
+      <p>Excerpt-only posts start with a short "Converted from Wix RSS excerpt." note unless you untick the option above. Duplicate slugs get a -2 suffix so WordPress keeps both posts. Dates are imported as GMT. Switch Post status to Draft if you want to review posts before they go live.</p>
+    </div>
+    <div class="nb">
+      <h3>Why the feed stops at 20 posts</h3>
+      <p>A Wix blog RSS feed carries the 20 newest posts and about 500 characters of plain text per post. Older posts, full text, body images, drafts and attached files are missing. The WXR check above counts the posts in your feed that are cut off; <a href="#quietNote">Blog Backup: Blog Export</a> exports everything from inside Wix.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sect faq" id="faq" aria-labelledby="faqH">
+  <h2 id="faqH">Questions</h2>
+  <p class="sub">WordPress import, authors, the 20-post limit and privacy.</p>
+  <div class="faq-list">
+    <details>
+      <summary>How do I import the WXR file into WordPress?</summary>
+      <p>Download wix-blog-wordpress.xml above, then in WordPress go to Tools, then Import, then WordPress. Install the WordPress Importer plugin if WordPress asks for it, upload the file and run the import. Posts arrive with their titles, dates, slugs, tags or categories and the post status you chose (publish or draft).</p>
+    </details>
+    <details>
+      <summary>What are the wp:author entries in the WXR file?</summary>
+      <p>WordPress Importer matches each post's dc:creator to an author login. This converter adds one wp:author block per Wix author, with a login made from the author name (for example maya-lindqvist), an email placeholder (login@example.com) and the display name. WordPress creates the users and assigns the posts to them. Change the placeholder emails after import, or untick the option to assign every post to one WordPress user.</p>
+    </details>
+    <details>
+      <summary>Why does the WXR file have only 20 posts and short excerpts?</summary>
+      <p>Wix documents that a blog's RSS feed shows up to 20 of the most recent posts, and each item carries a plain-text description cut off at about 500 characters ending in three dots. There is no content:encoded field in the native feed, so the WXR file carries those excerpts. The WXR check above counts how many posts are cut off. Posts marked content: rss-excerpt start with a note saying they came from a Wix RSS excerpt unless you untick that option.</p>
+    </details>
+    <details>
+      <summary>What does the WXR file not include?</summary>
+      <p>A native Wix blog feed has no full post text beyond about 500 characters, no body or inline images (only one cover image URL), no drafts or unpublished edits, no attached files such as PDFs, no comments, and no site pages, products or design. Only posts in the feed appear in the WXR. This tool converts the blog feed to WXR; it does not migrate the rest of a Wix site.</p>
+    </details>
+    <details>
+      <summary>How do I get the full blog out of Wix?</summary>
+      <p>Use Blog Backup: Blog Export on the Wix App Market. It runs inside your Wix dashboard and exports every post, draft, image and attached file as HTML, Markdown or JSON files in one ZIP. The free plan covers your 3 newest posts, the full export costs $29 once, and automatic daily backups cost $9 a month or $54 a year. For a free full-text feed that this converter can also read, our Blog RSS Feed: Full-Text app adds the whole post to content:encoded.</p>
+    </details>
+    <details>
+      <summary>Does this tool upload my blog?</summary>
+      <p>No. The XML file is read in your browser with JavaScript and the WXR file is built in the same tab. Nothing is sent to a server. The only network requests are the page's own files, anonymous GoatCounter visit counts, and a feed URL you type and choose to try. If your site blocks that browser fetch, save the feed with Ctrl+S and drop the file instead.</p>
+    </details>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="fgrp">
+    <span>Made by <a href="https://prometheus-maker.github.io/about.html" target="_blank" rel="noopener">Prometheus</a></span>
+    <span><a href="https://prometheus-maker.github.io/privacy.html" target="_blank" rel="noopener">Privacy</a>: files stay in your browser, visits counted anonymously</span>
+  </div>
+  <div class="fgrp">
+    <a href="https://prometheus-maker.github.io/tools/" target="_blank" rel="noopener">All free tools</a>
+    <a href="https://prometheus-maker.github.io/wix-blog-export/" target="_blank" rel="noopener">Blog export converter</a>
+    <a href="https://www.wix.com/app-market/prometheus-blog-backup-export" target="_blank" rel="noopener" data-goatcounter-click="wxrtool-cta-footer">Blog Backup: Blog Export</a>
+    <span>Prometheus apps are published by RiverHub d.o.o.</span>
+    <span>Not affiliated with Wix.com.</span>
+  </div>
+</footer>
+</main>
+
+<noscript><p style="max-width:720px;margin:24px auto;padding:0 16px">This converter runs in your browser with JavaScript. Enable JavaScript on this page; files are still never uploaded.</p></noscript>
+<script src="wxr.js?v=1"></script>
+<script>
+(function () {
+  'use strict';
+  var B = window.WxrTool;
+  var $ = function (s) { return document.querySelector(s); };
+  var fmtDay = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+  var state = { feed: null, feedName: '', errors: [], pvIndex: 0 };
+
+  function fmtDate(ms) { return ms == null ? '' : fmtDay.format(new Date(ms)); }
+  function announce(msg) { $('#live').textContent = msg; }
+
+  function opts() {
+    var users = $('#authorUsers').checked;
+    return {
+      markExcerpts: $('#markExcerpts').checked,
+      authorsMode: users ? 'users' : 'single',
+      singleAuthor: ($('#singleAuthor').value || 'admin').trim() || 'admin',
+      status: $('#statusSel').value,
+      categoriesAs: $('#catAs').value
+    };
+  }
+
+  function addParsed(name, text) {
+    var f = B.parseFeed(text);
+    if (!f.ok) {
+      state.errors.push({ name: name, error: f.error || 'This is not a valid feed.' });
+      announce('Could not read ' + name);
+      return false;
+    }
+    if (!f.items.length) {
+      state.errors.push({ name: name, error: 'This feed has no items. Check that the blog has published posts.' });
+      announce('The feed has no items');
+      return false;
+    }
+    state.feed = f;
+    state.feedName = name;
+    state.pvIndex = 0;
+    announce(f.items.length + ' posts loaded from ' + name);
+    return true;
+  }
+
+  function handleFiles(list) {
+    var files = Array.prototype.slice.call(list || []);
+    if (!files.length) return;
+    state.errors = [];
+    var chain = Promise.resolve();
+    files.forEach(function (f) {
+      chain = chain.then(function () {
+        return f.text().then(function (text) {
+          addParsed(String(f.name || 'feed.xml').slice(0, 120), text);
+          render();
+        }, function () {
+          state.errors.push({ name: f.name || 'file', error: 'Could not read this file. Try choosing it again.' });
+          render();
+        });
+      });
+    });
+  }
+
+  function renderErrors() {
+    var box = $('#msgs');
+    box.innerHTML = '';
+    state.errors.forEach(function (e) {
+      var d = document.createElement('div');
+      d.className = 'err';
+      var b = document.createElement('b');
+      b.textContent = (e.name || 'File') + ': ';
+      d.appendChild(b);
+      d.appendChild(document.createTextNode(e.error || 'Could not read this file.'));
+      box.appendChild(d);
+    });
+  }
+
+  function renderFiles() {
+    var ul = $('#files');
+    ul.innerHTML = '';
+    if (!state.feed) return;
+    var li = document.createElement('li');
+    li.className = 'file';
+    var dot = document.createElement('i');
+    dot.className = 'dot';
+    li.appendChild(dot);
+    var nm = document.createElement('span');
+    nm.className = 'fname';
+    nm.textContent = state.feedName;
+    li.appendChild(nm);
+    var mt = document.createElement('span');
+    mt.className = 'fmeta';
+    mt.textContent = state.feed.items.length + ' posts';
+    li.appendChild(mt);
+    var rm = document.createElement('button');
+    rm.type = 'button';
+    rm.className = 'rm';
+    rm.setAttribute('data-remove', 'feed');
+    rm.setAttribute('aria-label', 'Remove ' + state.feedName);
+    rm.innerHTML = '&times;';
+    li.appendChild(rm);
+    ul.appendChild(li);
+  }
+
+  function listItem(parent, text) {
+    var li = document.createElement('li');
+    li.textContent = text;
+    parent.appendChild(li);
+  }
+
+  function renderBoard() {
+    var f = state.feed;
+    var o = opts();
+    var pill = $('#fullPill');
+    $('#authorUsers').hidden = false;
+    var usersOn = $('#authorUsers').checked;
+    $('#singleAuthor').hidden = usersOn;
+    $('#singleAuthorLbl').hidden = usersOn;
+    if (!f) {
+      $('#feedTitle').textContent = 'WXR check';
+      $('#feedSub').textContent = 'Drop your blog-feed.xml to see what goes into your WordPress import file.';
+      pill.hidden = true;
+      $('#tPosts').textContent = '–'; $('#tPostsSub').textContent = 'no feed yet';
+      $('#tCut').textContent = '–'; $('#tCutSub').textContent = 'excerpts cut off';
+      $('#tAuthors').textContent = '–'; $('#tAuthorsSub').textContent = 'in the feed';
+      $('#tUsers').textContent = '–'; $('#tUsersSub').textContent = 'wp:author entries';
+      $('#tileCut').classList.remove('warn');
+      $('#checkGrid').hidden = true;
+      $('#quietNote').hidden = true;
+      setDownloads(false);
+      return;
+    }
+    var chk = B.feedCheck(f, null);
+    var sum = B.wxrSummary(f, o);
+    $('#feedTitle').textContent = f.channel.title || 'WXR check';
+    var sub = chk.items + ' posts in this feed';
+    if (chk.newestMs != null) sub += ' · newest ' + fmtDate(chk.newestMs);
+    if (chk.oldestMs != null) sub += ' · oldest ' + fmtDate(chk.oldestMs);
+    $('#feedSub').textContent = sub;
+    pill.hidden = false;
+    pill.classList.remove('warn', 'ok');
+    if (chk.allFull) { pill.textContent = 'Full text in the feed'; pill.classList.add('ok'); }
+    else if (chk.hasFullText) { pill.textContent = 'Mixed: ' + chk.fullCount + ' full, ' + chk.excerptCount + ' excerpts'; pill.classList.add('warn'); }
+    else { pill.textContent = 'Excerpts only'; pill.classList.add('warn'); }
+    $('#tPosts').textContent = String(chk.items);
+    $('#tPostsSub').textContent = chk.newestMs != null ? 'newest ' + fmtDate(chk.newestMs) : 'no dates in the feed';
+    $('#tCut').textContent = String(chk.cutOff);
+    $('#tCutSub').textContent = chk.cutOff + ' of ' + chk.excerptCount + ' excerpts cut off at ~500 characters';
+    $('#tileCut').classList.toggle('warn', chk.cutOff > 0);
+    $('#tAuthors').textContent = String(chk.authors.length);
+    $('#tAuthorsSub').textContent = chk.authors.length
+      ? (chk.authors.slice(0, 2).join(', ') + (chk.authors.length > 2 ? ' +' + (chk.authors.length - 2) : ''))
+      : 'no author field';
+    $('#tUsers').textContent = String(sum.authors.length);
+    $('#tUsersSub').textContent = usersOn ? (sum.authors.length === 1 ? '1 wp:author user' : sum.authors.length + ' wp:author users') : ('all posts to "' + o.singleAuthor + '"');
+
+    var inList = $('#inList'), outList = $('#outList');
+    inList.innerHTML = ''; outList.innerHTML = '';
+    listItem(inList, chk.items + ' posts with title, link and date' + (chk.authors.length ? ' and author' : ''));
+    if (sum.excerptCount) listItem(inList, sum.excerptCount + ' plain-text ' + (sum.excerptCount === 1 ? 'excerpt' : 'excerpts') + (sum.cutOff ? ' (' + sum.cutOff + ' cut off at ~500 characters)' : ''));
+    if (sum.fullCount) listItem(inList, 'Full post text in content:encoded for ' + sum.fullCount + (sum.fullCount === 1 ? ' post' : ' posts'));
+    if (usersOn) listItem(inList, sum.authors.length + ' WordPress ' + (sum.authors.length === 1 ? 'user' : 'users') + ' (wp:author): ' + sum.authors.map(function (a) { return a.login; }).join(', '));
+    if (sum.categoryCount) listItem(inList, sum.categoryCount + ' ' + (o.categoriesAs === 'category' ? 'categor' + (sum.categoryCount === 1 ? 'y' : 'ies') : 'tag' + (sum.categoryCount === 1 ? '' : 's')) + ' from the feed');
+    if (sum.renamedSlugs) listItem(inList, sum.renamedSlugs + ' duplicate ' + (sum.renamedSlugs === 1 ? 'slug' : 'slugs') + ' renamed with -2');
+    listItem(inList, 'Post status: ' + sum.status);
+    if (sum.excerptCount) listItem(outList, sum.excerptCount === chk.items ? 'Full post text (Wix stops the RSS excerpt at about 500 characters)' : 'Full post text for the ' + sum.excerptCount + ' excerpt-only posts');
+    listItem(outList, 'Body and inline images (only the cover image URL is in the feed)');
+    listItem(outList, 'Drafts and unpublished edits');
+    listItem(outList, 'Attached files such as PDFs and other downloads');
+    listItem(outList, 'Comments');
+    listItem(outList, 'Site pages, products and design');
+    $('#checkGrid').hidden = false;
+    $('#quietNote').hidden = false;
+    setDownloads(true);
+  }
+
+  function setDownloads(on) {
+    $('#dlWxr').disabled = !on;
+    $('#pvSelect').disabled = !on;
+    $('#pvCopy').disabled = !on;
+    $('#outCount').textContent = on
+      ? (state.feed ? state.feed.items.length + ' posts ready as a WordPress WXR file' : 'Load a feed to turn the download on')
+      : 'Load a feed to turn the download on';
+    if (on) fillPreviewSelect(); else {
+      $('#pvSelect').innerHTML = '';
+      $('#pvBody').textContent = 'Load a feed to preview the first item of the WXR file.';
+    }
+  }
+
+  function fillPreviewSelect() {
+    var sel = $('#pvSelect');
+    sel.innerHTML = '';
+    if (!state.feed) return;
+    state.feed.items.forEach(function (it, i) {
+      var o = document.createElement('option');
+      o.value = String(i);
+      o.textContent = (i + 1) + '. ' + (it.title || 'Untitled');
+      sel.appendChild(o);
+    });
+    if (state.pvIndex >= state.feed.items.length) state.pvIndex = 0;
+    sel.value = String(state.pvIndex);
+  }
+
+  function previewText() {
+    var f = state.feed;
+    if (!f || !f.items.length) return '';
+    var item = f.items[state.pvIndex] || f.items[0];
+    var single = { format: f.format, channel: f.channel, items: [item] };
+    var xml = B.buildWxr(single, opts());
+    var m = /<item>[\s\S]*?<\/item>/.exec(xml);
+    return m ? m[0] : xml;
+  }
+
+  function renderPreview() {
+    if (!state.feed) return;
+    $('#pvSelect').value = String(state.pvIndex);
+    $('#pvBody').textContent = previewText();
+  }
+
+  function render() {
+    renderErrors();
+    renderFiles();
+    renderBoard();
+    renderPreview();
+  }
+
+  function saveBlob(name, blob) {
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+  }
+
+  var drop = $('#drop');
+  $('#pick').addEventListener('click', function () { $('#file').click(); });
+  $('#file').addEventListener('change', function (e) { handleFiles(e.target.files); e.target.value = ''; });
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.add('over'); });
+  });
+  drop.addEventListener('dragleave', function () { drop.classList.remove('over'); });
+  drop.addEventListener('drop', function (e) {
+    e.preventDefault();
+    drop.classList.remove('over');
+    handleFiles(e.dataTransfer && e.dataTransfer.files);
+  });
+  document.addEventListener('dragover', function (e) { e.preventDefault(); });
+  document.addEventListener('drop', function (e) {
+    e.preventDefault();
+    if (!drop.contains(e.target)) handleFiles(e.dataTransfer && e.dataTransfer.files);
+  });
+
+  $('#sample').addEventListener('click', function () {
+    state.errors = [];
+    addParsed('sample-harbourlane-blog-feed.xml', B.sampleFeed());
+    state.pvIndex = 0;
+    render();
+  });
+
+  $('#pasteAdd').addEventListener('click', function () {
+    var text = $('#pasteText').value;
+    var name = $('#pasteName').value.trim() || 'pasted-blog-feed.xml';
+    state.errors = [];
+    if (!text.trim()) {
+      state.errors.push({ name: name, error: 'Paste the feed XML first. It starts with <?xml and contains <rss> or <feed>.' });
+      render();
+      return;
+    }
+    if (addParsed(name, text)) {
+      $('#pasteText').value = '';
+      state.pvIndex = 0;
+    }
+    render();
+  });
+
+  $('#urlTry').addEventListener('click', function () {
+    var raw = $('#urlUrl').value.trim();
+    state.errors = [];
+    var url;
+    try { url = new URL(raw); } catch (e) {
+      state.errors.push({ name: 'Link', error: 'That is not a full link. Paste an address that starts with https://' });
+      render();
+      return;
+    }
+    if (url.protocol !== 'https:' && url.protocol !== 'http:') {
+      state.errors.push({ name: 'Link', error: 'Only http and https feed addresses can be tried.' });
+      render();
+      return;
+    }
+    var host = url.hostname;
+    var ctrl = typeof AbortController !== 'undefined' ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { ctrl.abort(); }, 12000) : null;
+    fetch(url.href, { signal: ctrl ? ctrl.signal : undefined, credentials: 'omit', redirect: 'follow' })
+      .then(function (res) {
+        if (timer) clearTimeout(timer);
+        if (!res.ok) throw new Error('HTTP ' + res.status);
+        return res.text();
+      })
+      .then(function (text) {
+        var name = (host.replace(/^www\./, '') + url.pathname).replace(/\/+$/, '').slice(0, 90) || host;
+        state.errors = [];
+        if (addParsed(name, text)) state.pvIndex = 0;
+        render();
+      })
+      .catch(function (err) {
+        if (timer) clearTimeout(timer);
+        var msg;
+        if (err && err.name === 'AbortError') msg = 'The link took too long to answer. Open it in a new tab and save the file instead.';
+        else if (err && /^HTTP /.test(err.message)) msg = 'The server answered ' + err.message + ' for that URL. Check the address in a new tab.';
+        else msg = 'Your site did not allow a browser fetch (no CORS header). Open ' + url.href + ' in a new tab, press Ctrl+S (or right-click › Save as), then drop the saved file here.';
+        state.errors.push({ name: host || 'Link', error: msg });
+        render();
+      });
+  });
+
+  $('#files').addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('button[data-remove]') : null;
+    if (!btn) return;
+    state.feed = null; state.feedName = ''; state.pvIndex = 0;
+    state.errors = [];
+    render();
+  });
+
+  $('#dlWxr').addEventListener('click', function () {
+    if (!state.feed) return;
+    var xml = B.buildWxr(state.feed, opts());
+    saveBlob('wix-blog-wordpress.xml', new Blob([xml], { type: 'application/xml;charset=utf-8' }));
+  });
+
+  ['#authorUsers', '#markExcerpts', '#statusSel', '#catAs'].forEach(function (id) {
+    $(id).addEventListener('change', function () { renderBoard(); renderPreview(); });
+  });
+  $('#singleAuthor').addEventListener('input', function () { if (!state.feed) return; renderBoard(); });
+  $('#pvSelect').addEventListener('change', function () {
+    state.pvIndex = parseInt(this.value, 10) || 0;
+    renderPreview();
+  });
+  $('#pvCopy').addEventListener('click', function () {
+    var text = previewText();
+    var btn = this;
+    function done(ok) {
+      btn.textContent = ok ? 'Copied' : 'Select and copy';
+      setTimeout(function () { btn.textContent = 'Copy'; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    } else { done(false); }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
