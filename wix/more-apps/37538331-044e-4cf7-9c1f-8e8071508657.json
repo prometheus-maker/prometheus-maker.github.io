@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T19:37:53Z",
+ "apps": [
+  {
+   "id": "ea221231-1585-4a76-9ba0-a44780084274",
+   "name": "Airbnb iCal",
+   "line": "Airbnb iCal sync: free and booked nights",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0a301f16d24f4b7bb8be657fc76d4a6a~mv2.png"
+  },
+  {
+   "id": "dc6d4764-3945-44e3-acaf-1e35c681b797",
+   "name": "Arrival Guide",
+   "line": "Check-in time, address and parking in one link",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8df1b4ff00d04f7ba7257b42fdcb998b~mv2.png"
+  },
+  {
+   "id": "b75c1f2b-f173-4551-87c6-b903fa1a8fa1",
+   "name": "Rental Agreement",
+   "line": "Per-booking rental contracts your guests sign",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5655d5ab5b3746679301f6b1ba0acc90~mv2.png"
+  },
+  {
+   "id": "fd54d85b-2fab-4f15-bdc0-db3c038bb5ae",
+   "name": "Guest Register",
+   "line": "Guests type their details; you export the file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9a5b19b5a9754f7185150e4ea980b045~mv2.png"
+  },
+  {
+   "id": "5a6c0eeb-fac1-45be-8a43-5ef26fe0cd7a",
+   "name": "Turnover",
+   "line": "Every checkout becomes a job for your cleaner",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9f13d4fce6534bb7a685e4f9bbba2a1e~mv2.png"
+  },
+  {
+   "id": "d02da1cd-7267-4953-8ba9-7ce6f35a7270",
+   "name": "Inspection",
+   "line": "Condition reports at check-in and check-out",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f3049a6047ea4cf0aaf42696275850b0~mv2.png"
+  }
+ ]
+}

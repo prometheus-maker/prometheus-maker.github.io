@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T19:37:53Z",
+ "apps": [
+  {
+   "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
+   "name": "Weekly Timetable",
+   "line": "Your weekly classes as a timetable on any page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_af25c83af07f41148b0cc784c822ae3e~mv2.png"
+  },
+  {
+   "id": "529a184b-c101-4f27-8a7a-da47bff6eeda",
+   "name": "Subscribe",
+   "line": "One click adds your events to their calendar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9292ffcf5b8648c39bbbf428351cbb69~mv2.png"
+  },
+  {
+   "id": "ffcd4cc9-c3e0-4ecc-8493-f0f2707a7dac",
+   "name": "Recurring Events",
+   "line": "Copy an event to many dates, then bulk edit",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63768c131c354f138b7f49ce0af4d294~mv2.png"
+  },
+  {
+   "id": "7052672c-b3d6-4e3f-9610-ff385be3c57e",
+   "name": "Guest List for Events",
+   "line": "Guest list and RSVP list per event, CSV export",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_17aca25939a44c388285cc5d636a1f91~mv2.png"
+  },
+  {
+   "id": "5ed585b4-cbb1-4c85-a5e3-96a2e0e810e2",
+   "name": "Roll Call",
+   "line": "An attendance list showing who has paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_6be650f6dbad4c7992613e783790881b~mv2.png"
+  },
+  {
+   "id": "cc5949a7-a75a-4519-ab25-109b9c480781",
+   "name": "Class Quorum",
+   "line": "Cancel a class that misses its minimum bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7f615c1ea6264804b52b335f6df2b6ed~mv2.png"
+  }
+ ]
+}
