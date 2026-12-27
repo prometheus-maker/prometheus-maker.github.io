@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T09:49:15Z",
+ "apps": [
+  {
+   "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
+   "name": "Contacts Backup",
+   "line": "Every contact and member in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
+  },
+  {
+   "id": "531723e6-cbd7-4b07-96cf-056e1eed60ae",
+   "name": "Day Sheet",
+   "line": "A printable day sheet of today's bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d3fe9bea89b44fafb2c181ca286af6fb~mv2.png"
+  },
+  {
+   "id": "7ec9bc06-1be3-4614-97bd-aaef5e25d60c",
+   "name": "Class Schedule Bulk Editor",
+   "line": "Cancel or move many class sessions in one run",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7bbc0fbcf188471b90ce3ca8c9bb4079~mv2.png"
+  },
+  {
+   "id": "0d2770c2-e356-4145-8782-80d9fd3156d1",
+   "name": "Booking Limits",
+   "line": "Caps on bookings per day, week or month",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1f2aafd207dd48f59660ce5ddf78fae6~mv2.png"
+  },
+  {
+   "id": "cc5949a7-a75a-4519-ab25-109b9c480781",
+   "name": "Class Quorum",
+   "line": "Cancel a class that misses its minimum bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7f615c1ea6264804b52b335f6df2b6ed~mv2.png"
+  },
+  {
+   "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
+   "name": "Events Backup",
+   "line": "Every event and guest in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
+  }
+ ]
+}
