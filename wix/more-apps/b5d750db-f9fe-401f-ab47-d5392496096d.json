@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T11:06:39Z",
+ "updated": "2026-12-27T08:55:02Z",
  "apps": [
   {
    "id": "d3fa5ec3-e24d-4338-8744-6f59974ace44",
@@ -17,7 +17,7 @@
   {
    "id": "044bad33-7339-4deb-9e40-165c5b38864c",
    "name": "Volunteer Shifts",
-   "line": "Fill Giving Tuesday shifts without group chat",
+   "line": "Fill weekly shifts without the group chat",
    "icon": "https://static.wixstatic.com/media/a1a0a7_3d50b6f52d934cdd834b17e831f57268~mv2.png"
   },
   {

@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T08:55:03Z",
+ "apps": [
+  {
+   "id": "9a87bbf2-fe01-4c4d-bf13-5792d2c7d8eb",
+   "name": "Menu Limits",
+   "line": "Set a max per dish, per order or per day",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd65d75a160a4ecb899615c0348266b4~mv2.png"
+  },
+  {
+   "id": "8a8a52a6-af19-40fa-a826-c8aa1926254e",
+   "name": "Zip Code Check",
+   "line": "Shoppers check their ZIP before they order",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8d27ae3c36e14c338398d418f443e9f9~mv2.png"
+  },
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "31bca042-613a-4165-91aa-67c58a33e9fb",
+   "name": "Bulk Edit Menu",
+   "line": "Bulk edit dish prices from a CSV file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0fd8590125824ff5b519716ec25776d1~mv2.png"
+  },
+  {
+   "id": "499dd3ff-0e43-4d88-a52f-c6865bcbbc77",
+   "name": "Popular Dishes",
+   "line": "Your menu ranked by real orders, updated daily",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_56d1c4feb94b4064924515df50d9f921~mv2.png"
+  },
+  {
+   "id": "01bde6b2-811a-48e4-b971-601b358a6641",
+   "name": "Menu Price Matrix",
+   "line": "Two prices for the same dish, one per menu",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_e041296991c94d6cb4b860d31f1c4267~mv2.png"
+  }
+ ]
+}
