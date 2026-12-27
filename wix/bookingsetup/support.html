@@ -1,33 +1,45 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Support: Bookings Setup: Backup for Wix</title>
-<meta name="description" content="Support for the Bookings Setup: Backup app on Wix.">
+<title>Support: Export Bookings: Services CSV for Wix</title>
+<meta name="description" content="Support for the Export Bookings: Services CSV app on Wix.">
 <link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css">
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
-<h1>Support: Bookings Setup: Backup</h1>
-<p>Developer: Prometheus</p>
-<p>Contact: prometheus.maker@proton.me</p>
-<p>Write to the address above for any problem with the Bookings Setup: Backup app. Say which site it is, and what you expected and saw.</p>
+<h1>Support: Export Bookings: Services CSV</h1>
+<p>Developer: Prometheus Contact: prometheus.maker@proton.me</p>
+<p>Write to the address above for any problem with the Export Bookings: Services CSV app. Say which site it is, and what you expected and saw. Please do not send us a backup file: it can hold your staff&#x27;s names, e-mail addresses and phone numbers.</p>
 <h2>Common questions</h2>
-<h3>The page says it could not read my setup</h3>
-<p>The app reads the booking setup with your signed-in session. Reload the dashboard page and try again. If the message stays, write to the address above with your site name and the time you tried.</p>
-<h3>How much does the free plan back up</h3>
-<p>The free plan covers your first three services and keeps the two most recent copies. The page shows how many services, staff members, booking policies and resources your site has before you take a copy.</p>
-<h3>What is in the ZIP</h3>
-<p>A services spreadsheet with one row per service (names, durations, prices, add-ons, staff), and on Premium the staff, policy and resource spreadsheets plus eight weeks of availability. Every ZIP also holds the versioned JSON snapshot, the file to keep for a move to another site.</p>
-<h3>Are service photos included</h3>
-<p>No. The app keeps the text and settings of your booking setup; photos and other media files are not included, and the page says so.</p>
-<h3>The automatic copy did not run</h3>
-<p>Apps cannot run a timer. The automatic copy is taken the first time you open the page after seven days, on Premium, and the page shows the time of the last copy.</p>
-<h2>How-to guides</h2>
-<ul>
-<li><a href="help/setup.html">Set up Export Bookings: Services CSV on your Wix site</a></li>
-<li><a href="help/back-up-and-zip.html">Take a backup and open the ZIP</a></li>
-<li><a href="help/what-is-in-a-backup.html">What each backup contains</a></li>
-<li><a href="help/history-and-changes.html">Backup history, changes and the weekly copy</a></li>
-<li><a href="help/premium.html">What Premium adds to Export Bookings: Services CSV</a></li>
-<li><a href="help/">All guides</a></li>
-</ul>
-<p class="mut">Bookings Setup: Backup: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<h3>Does it export my bookings or clients?</h3>
+<p>No. It copies the setup of Wix Bookings: services, staff, booking policies, resources and open times. Bookings and clients are not in it.</p>
+<h3>Can the app put a deleted service back?</h3>
+<p>No. A backup is a copy to read and to work from. services.csv holds the texts, price, length, staff and form questions you need to create a service again by hand.</p>
+<h3>What does the app need?</h3>
+<p>A site with Wix Bookings and at least one service. Without them there is nothing to back up, and the page says so.</p>
+<h3>When is a copy made?</h3>
+<p>When you press &quot;Back up now&quot;. On Premium, opening the app&#x27;s page makes one too, at most once a week; it is marked &quot;Automatic&quot; in the history. While the page is closed, no copy is made, so open it now and then.</p>
+<h3>Which services does the free plan back up?</h3>
+<p>Your three oldest ones. The page names them. Premium backs up all of them.</p>
+<h3>What is in the ZIP?</h3>
+<p>services.csv and, on Premium, staff.csv, policies.csv, resources.csv and availability-8-weeks.csv, for Excel, Google Sheets or any other spreadsheet. manifest.csv counts the records, changes.csv lists what was new, missing or changed since the backup before, README.txt says in your language what the backup holds and what it lacks, and bookings-setup-snapshot.json holds the same records in one file for a program to read. A file with nothing in it is left out.</p>
+<h3>My spreadsheet shows everything in one column, or changes a price</h3>
+<p>Import the file instead of double-clicking it, and choose the comma as separator. Prices use a point, as in 12.50. If your spreadsheet uses a decimal comma, choose English (United States) as the language of the file, or import the Price column as text.</p>
+<h3>Some cells begin with an apostrophe</h3>
+<p>A text that starts with =, +, - or @ could run as a formula in a spreadsheet, and a phone number would lose its first zero. The apostrophe keeps it plain text.</p>
+<h3>The price is empty</h3>
+<p>Wix has no price for that service: it is free, paid with a plan only, or has a price text of its own. The columns &quot;Payment&quot; and &quot;Price note&quot; say more. When the price depends on a choice, see &quot;Prices by choice&quot;.</p>
+<h3>The prices are empty in an old backup</h3>
+<p>Versions up to 2.2.9 did not save prices, session lengths and open times. The history marks those backups. Take a new one.</p>
+<h3>Something is called missing. What does that mean?</h3>
+<p>It was in the backup before, and Wix no longer has it. The history names up to three and counts the rest; changes.csv lists up to 100.</p>
+<h3>A backup says &quot;Not complete&quot;</h3>
+<p>Wix did not hand over a part; the line below says which. Take another backup a few minutes later.</p>
+<h3>How long are backups kept?</h3>
+<p>On the free plan the two newest. On Premium 12 months, also when the plan ends.</p>
+<h3>How do I delete the data of a staff member who left?</h3>
+<p>Press &quot;Delete&quot; next to each backup that holds it, and delete the ZIP files you downloaded. The app cannot take one person out of a backup.</p>
+<h3>I want to remove the app</h3>
+<p>Download the backups you want to keep and delete them in the backup history first. Then remove the app.</p>
+<h3>The plan looks free after I paid</h3>
+<p>Go back to the app&#x27;s browser tab or open the page again. When the plan cannot be read, a backup saves everything and removes nothing. If it still shows free after a few minutes, write to the address above.</p>
+<p class="mut">Export Bookings: Services CSV: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>

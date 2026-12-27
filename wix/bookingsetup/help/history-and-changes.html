@@ -1,24 +1,24 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Backup history, changes and the weekly copy</title>
-<meta name="description" content="Read new, missing and changed records, how many copies are kept, and how the weekly automatic copy works.">
+<title>Backup history, changes and the copy on opening the page</title>
+<meta name="description" content="Read new, missing and changed records, how long copies are kept, and when Premium makes a copy by itself.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
 <p class="mut"><a href="./">All Export Bookings: Services CSV guides</a> · <a href="../support.html">Support</a></p>
-<h1>Backup history, changes and the weekly copy</h1>
+<h1>Backup history, changes and the copy on opening the page</h1>
 <p>Every backup is listed in the Backup history card, newest first, with its counts and what changed since the copy before it.</p>
 <h2>Read a backup row</h2>
-<ul><li><b>Date and time</b>: shown in UTC, for example 2026-12-14 09:30 UTC.</li><li><b>Counts</b>: services, staff, and policies, resources and windows. On the free plan the row also names services not covered.</li><li><b>Change line</b>: green + new records, red − missing records, and changed records. The app compares each backup with the one before it by record kind and id.</li></ul>
+<ul><li><b>Date and time</b>: on the clock of your computer.</li><li><b>Counts</b>: services, staff members, booking policies and resources. On the free plan the row also says what is not in it.</li><li><b>Change line</b>: how many records are new, missing and changed; missing ones are named, up to three. The app compares each backup with the one before it by record kind and id.</li></ul>
 <h2>What the change lines mean</h2>
-<ul><li><b>First backup: your starting point.</b> The first copy has nothing before it to compare with.</li><li><b>No changes since the previous backup.</b> The same records came back with the same fields.</li><li><b>+ new, − missing, changed</b>: records added, no longer on the site, or edited since the last copy.</li></ul>
+<ul><li><b>Your first backup.</b> The first copy has nothing before it to compare with.</li><li><b>No changes since the backup before.</b> The same records came back with the same fields.</li><li><b>new, missing, changed</b>: records added, no longer on the site, or edited since the last copy. Before something is called missing, the app asks Wix for it once more. Open times are saved but not compared.</li></ul>
 <h2>How many copies are kept</h2>
-<ul><li><b>Free plan</b>: the two most recent backups. When a third is saved, the oldest is removed.</li><li><b>Premium</b>: the last 12 months of backups, with the newest copy always kept.</li></ul>
-<h2>The weekly automatic copy</h2>
-<p>Apps cannot run a timer on Wix, so the weekly copy is taken the first time you open the dashboard page after seven days, on Premium. It appears in Backup history with an <b>Automatic</b> badge. You can still press <b>Back up now</b> at any time for a copy this minute.</p>
+<ul><li><b>Free plan</b>: the two newest backups. When a third is saved, the oldest is removed.</li><li><b>Premium</b>: 12 months, also when the plan ends. The two newest complete backups always stay.</li></ul>
+<h2>The copy on opening the page</h2>
+<p>On Premium, opening the page makes a copy when the last one made that way is a week old. While the page stays closed, no copy is made. It appears in Backup history with an <b>Automatic</b> badge. You can still press <b>Back up now</b> at any time for a copy this minute.</p>
 <h2>“Could not check your plan”</h2>
-<p>If the plan cannot be read for a moment, the page says free-plan limits are paused. Nothing is lost: press Back up now and the copy runs as normal.</p>
-<h2>“Could not read your setup”</h2>
-<p>The app reads your setup with your signed-in session. Reload the dashboard page and try again. If the message stays, write to the support address with your site name and the time you tried.</p>
+<p>If the plan cannot be read for a moment, a backup saves everything and removes nothing.</p>
+<h2>“Could not read your Bookings setup”</h2>
+<p>The line below the message says why, for example that the site does not have Wix Bookings. Press <b>Try again</b>. If the message stays, write to the support address with your site name and the time you tried.</p>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>

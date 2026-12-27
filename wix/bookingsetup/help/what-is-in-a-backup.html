@@ -1,28 +1,28 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What each backup contains</title>
-<meta name="description" content="Every spreadsheet, the columns, the schema-versioned snapshot JSON and what is left out.">
+<meta name="description" content="Every file, the columns and what is left out.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
 <p class="mut"><a href="./">All Export Bookings: Services CSV guides</a> · <a href="../support.html">Support</a></p>
 <h1>What each backup contains</h1>
-<p>A backup keeps the text and settings of your booking setup. Each kind of record is written as a plain spreadsheet row, and the same records are written into a portable JSON snapshot.</p>
+<p>A backup keeps the text and settings of your booking setup. Each record is one row of a CSV file, and the same records are written into one JSON file. README.txt says in your language what the backup holds and what it lacks, and manifest.csv counts the records.</p>
 <h2>services.csv</h2>
-<p>One row per service. The columns cover the service ID, name, type, hidden setting, description, minutes per session, capacity, online booking setting, booking policy name, staff names, locations, add-ons, payment and price with currency, form field count, supported slugs, created and updated dates, and the service ID.</p>
+<p>One row per service. The columns cover the name, type, hidden setting, category, texts, minutes per session, capacity, online booking settings, payment and price with currency, prices by choice, deposit and fees, booking policy name, staff names, rooms and equipment, locations, add-ons, the questions of the booking form, page and picture addresses, created and updated dates, and the service ID. Dates are in UTC.</p>
 <h2>staff.csv</h2>
-<p>One row per staff member, with plain fields such as name, role, email, phone and description as configured on your site. Premium only.</p>
+<p>One row per staff member, with name, description, e-mail address and phone number as you entered them. Premium only.</p>
 <h2>policies.csv</h2>
-<p>One row per booking policy, with its name, description and plain settings. Premium only.</p>
+<p>One row per booking policy, with its name, text and rules: how early and how late people can book, cancel and reschedule, waiting list, people per booking and cancellation fees. Premium only.</p>
 <h2>resources.csv</h2>
 <p>One row per resource, such as a room or piece of equipment, with its name and plain settings. Premium only.</p>
 <h2>availability-8-weeks.csv</h2>
-<p>Bookable windows for each service over the next eight weeks: staff, service, start, end, time zone and slots. Premium only.</p>
+<p>The times open for booking over the next eight weeks: one row per service and day with its start times, staff and the time zone of your site. A course has no times of its own to book, so it is not listed. Premium only.</p>
 <h2>bookings-setup-snapshot.json</h2>
-<p>The portable file for moving or re-applying your setup. It holds the app name, a schema version (currently 1), the time the snapshot was taken, counts, and a records list of kind, id, name and fields. Because the schema version is stamped on every snapshot, a reader can tell how the file is shaped.</p>
+<p>The same records in one file, for a program to read. The app does not put anything back on your site, and no other app of ours imports this file.</p>
 <h2>What is not included</h2>
-<p>Service photos and other media files are not included. The snapshot holds no media binaries and no signed media links. It keeps text and fields only, and the dashboard says so.</p>
+<p>Bookings and clients are not included. Neither are working hours, picture files (only their addresses) and add-ons that no service uses. The page and README.txt say so.</p>
 <h2>Free and Premium files</h2>
-<p>The free plan writes services.csv for your first three services plus the snapshot. Premium writes every service and adds the other spreadsheets that have rows, plus the availability file.</p>
+<p>The free plan writes services.csv for your three oldest services. Premium writes every service and adds the files for staff, policies, resources and open times.</p>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
