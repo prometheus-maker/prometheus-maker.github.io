@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T09:30:51Z",
+ "apps": [
+  {
+   "id": "3e8bac65-177f-4d67-b90d-846a764e5153",
+   "name": "Form to PDF",
+   "line": "Bulk-print form submissions as one PDF or ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63f43c4d04994bf597083429e5e1ca81~mv2.png"
+  },
+  {
+   "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
+   "name": "Contacts Backup",
+   "line": "Every contact and member in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
+  },
+  {
+   "id": "16c70096-3603-4bcb-919a-910219c63a52",
+   "name": "Comments Backup",
+   "line": "Back up every blog comment and reply as a CSV",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9ef1fa9a176a41fdb72ba8e4d91a47e8~mv2.png"
+  },
+  {
+   "id": "63812a1b-10a4-458e-8060-4e1910b346ca",
+   "name": "Blog Backup",
+   "line": "Back up every blog post as a ZIP file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_373683fde5ac4c60b5cfa37b1f78a53f~mv2.png"
+  },
+  {
+   "id": "f96e0491-7390-4ac4-a6f7-e90230d945b6",
+   "name": "Media Library Backup",
+   "line": "A dated backup list of every image and file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5c5b601495db44df9f3ded7b9d09b838~mv2.png"
+  }
+ ]
+}
