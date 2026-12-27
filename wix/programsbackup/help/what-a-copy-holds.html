@@ -1,25 +1,25 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>What each copy holds | Course Backup help</title>
-<meta name="description" content="The rows in each CSV, the manifest, and which records are names only.">
+<meta name="description" content="The files in the ZIP, what each one lists, and what is not in it.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> &middot; <a href="../../">Wix apps</a> &middot; <a href="../../programsbackup/">Course Backup</a></header>
 <p class="mut"><a href="./">All Course Backup guides</a> &middot; <a href="../support.html">Support</a></p>
 <h1>What each copy holds</h1>
 <h2>One file per kind of record</h2>
-<p>Every copy has programs.csv, sections.csv, steps.csv and participants.csv. Premium adds progress.csv. The manifest that sits beside them lists each file, its rows and the time of the copy.</p>
+<p>Every copy downloads as one ZIP with programs.csv, sections.csv, steps.csv, quizzes.csv and participants.csv. Premium adds progress.csv. A file with nothing in it is left out. manifest.csv lists each file, its number of records and the time of the copy, and README.txt says what the copy lacks.</p>
 <h2>The program rows</h2>
-<p>One row per program: its id, title, status, created date and last updated date. On Premium every program in the site appears; on the free plan only the one it backs up.</p>
+<p>One row per program: its id, title, description, status, price, access, dates and page address. On Premium every program in the site appears; on the free plan only the one it backs up.</p>
 <h2>The section rows</h2>
 <p>One row per section, with the program it belongs to, its title, its order and how many steps it holds.</p>
 <h2>The step rows</h2>
-<p>One row per step, with its program, its section, its title, its type, its order and its content text. This is the course text itself, not a link back to the site.</p>
+<p>One row per step, with its program, its section, its title, its type, its order and its text. Copies made by an earlier version of the app have no text; the history says so. quizzes.csv has one row per quiz question, with its options, the right answer and the points.</p>
 <h2>The participant rows</h2>
-<p>One row per participant: name, email, status and enrolled date. The list is part of every copy, free and paid.</p>
+<p>One row per participant and program: name, email, status, enrolled date, deadline, last activity and the date of a certificate. The list is part of every copy, free and paid.</p>
 <h2>Progress rows (Premium)</h2>
-<p>One row per participant and step: the status and the completed date. These come from each student's resolved steps, so a course nobody has started shows no progress rows even on Premium.</p>
-<h2>Recorded by name only</h2>
-<p>Uploaded files and certificates are listed by name in the step or certificate data. The app does not copy them as bytes, so keep your own copies of those files.</p>
+<p>One row per participant and finished step: the status, the score and the date. So a course nobody has started shows no progress rows even on Premium.</p>
+<h2>What is not in it</h2>
+<p>Videos, pictures and files are listed with their address, not copied, so keep the originals. Certificates are listed by date. The answers participants gave in quizzes are not in it.</p>
 <p>Still stuck? Email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address, the page or item involved and what you saw. A screenshot helps.</p>
 <p class="mut"><a href="./">All guides</a> &middot; <a href="../support.html">Support</a> &middot; <a href="../privacy.html">Privacy</a> &middot; <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>

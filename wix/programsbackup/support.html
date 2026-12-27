@@ -5,31 +5,39 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Support: Course Backup: Course Export</h1>
-<p>Developer: Prometheus</p>
-<p>Contact: prometheus.maker@proton.me</p>
-<p>Write to the address above for any problem with the Course Backup: Course Export app. Say which site and which program, and what you expected and saw.</p>
+<p>Developer: Prometheus Contact: prometheus.maker@proton.me</p>
+<p>Write to the address above for any problem with the Course Backup: Course Export app. Say which site and which program it is, and what you expected and saw. Please do not send us a backup file: it holds your participants&#x27; names and e-mail addresses.</p>
 <h2>Common questions</h2>
-<h3>The page shows fewer steps than my course has</h3>
-<p>The free plan backs up one program with up to 50 steps. The card at the top of the page counts your whole site and says how many programs and steps the free plan leaves out. Premium covers every program and every step.</p>
-<h3>Where does the copy go</h3>
-<p>The copy is kept in the app&#x27;s own storage on your site, not on a server of ours and not in a link to the course. Download CSVs puts it on your computer.</p>
-<h3>A copy has no student progress</h3>
-<p>Per-student progress is a Premium feature; the free plan keeps the participant list only. Progress rows come from each student&#x27;s resolved steps, so a course nobody has started shows no progress rows even on Premium.</p>
-<h3>Uploaded files are missing from the CSV</h3>
-<p>File and certificate records are listed by name only. The app does not copy files or certificates as bytes.</p>
-<h3>The weekly copy did not run</h3>
-<p>The app cannot run a timer. The weekly copy is taken the first time you open the page after seven days have passed since the last one. You can always press Back up now.</p>
+<h3>Can the app put a deleted program back?</h3>
+<p>No. A backup is a copy to read and to build from again. steps.csv has the text of every lesson and quizzes.csv the questions, so you can paste them into a new program.</p>
+<h3>What does the app need?</h3>
+<p>A site with Wix Online Programs and at least one program. Without one there is nothing to back up, and the page says so.</p>
+<h3>An old backup says that nothing was saved</h3>
+<p>An earlier version of the app could not read the programs and stored an empty backup. Press &quot;Back up now&quot; to make a new one. The empty line goes by itself.</p>
+<h3>When is a copy made?</h3>
+<p>When you press &quot;Back up now&quot;. On Premium, opening the app&#x27;s page makes one too, at most once a week; it is marked &quot;Automatic&quot; in the history. While the page is closed, no copy is made, so open it now and then.</p>
+<h3>Which programs are in a backup?</h3>
+<p>On the free plan one: the program changed last that has steps, up to 50 of them. On Premium all of them, drafts too. The page shows how many programs and steps the free plan leaves out.</p>
+<h3>What is in the ZIP?</h3>
+<p>programs.csv, sections.csv, steps.csv (with the text of each step), quizzes.csv (questions, options and right answers), participants.csv and, on Premium, progress.csv, for Excel, Google Sheets or any other spreadsheet. A file with nothing in it is left out. manifest.csv counts the records, and README.txt says in your language what the backup holds and what it lacks. Times are in UTC. If your spreadsheet shows everything in one column, import the file and choose the comma as separator.</p>
+<h3>What is not in it?</h3>
+<p>Videos, pictures and files are listed with their address, not copied, so keep the originals. Certificates are listed by date. The answers participants gave in quizzes are not in it.</p>
+<h3>A copy has no progress</h3>
+<p>The progress of participants is part of Premium; the free plan keeps the participant list only. A program nobody has started has no progress records on Premium either.</p>
+<h3>Something is called missing. What does that mean?</h3>
+<p>It was in the backup before, and Wix no longer has it. The history names up to three and counts the rest.</p>
+<h3>How long are backups kept?</h3>
+<p>On the free plan the two newest. On Premium 12 months, also when the plan ends.</p>
+<h3>A participant asked me to erase their data</h3>
+<p>Delete each backup that holds them with &quot;Delete&quot; in the backup history, and the ZIP files you downloaded. The app cannot take one person out of a backup.</p>
+<h3>A backup says &quot;Not complete&quot;</h3>
+<p>Wix did not hand over a part, or your site has more than 50,000 participants or progress records. The line below says which. If a part was not handed over, make another backup a few minutes later.</p>
+<h3>Some cells begin with an apostrophe</h3>
+<p>A text that starts with =, +, - or @ could run as a formula in a spreadsheet. The apostrophe keeps it plain text.</p>
+<h3>I want to remove the app</h3>
+<p>Download the backups you want to keep and delete them in the backup history first. Then remove the app.</p>
 <h3>The plan looks free after I paid</h3>
-<p>Open the app again; the plan is read each time the dashboard page loads. If it still shows free, write to the address above with your site name.</p>
-<h2>How-to guides</h2>
-<ul>
-<li><a href="help/setup.html">Add Course Backup and take your first copy</a></li>
-<li><a href="help/what-a-copy-holds.html">What each copy holds</a></li>
-<li><a href="help/fewer-courses-than-expected.html">Why a copy has fewer courses or steps than your site</a></li>
-<li><a href="help/what-changed.html">See what changed since the last copy</a></li>
-<li><a href="help/premium.html">What Premium adds to Course Backup</a></li>
-<li><a href="help/">All Course Backup guides</a></li>
-</ul>
+<p>Go back to the app&#x27;s browser tab or open the page again. When the plan cannot be read, a backup saves everything and removes nothing. If it still shows free after a few minutes, write to the address above.</p>
 <p class="mut">Course Backup: Course Export: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
