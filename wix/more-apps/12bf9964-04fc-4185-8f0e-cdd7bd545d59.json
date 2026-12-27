@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T08:12:08Z",
+ "apps": [
+  {
+   "id": "5ed585b4-cbb1-4c85-a5e3-96a2e0e810e2",
+   "name": "Roll Call",
+   "line": "An attendance list showing who has paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_6be650f6dbad4c7992613e783790881b~mv2.png"
+  },
+  {
+   "id": "cc5949a7-a75a-4519-ab25-109b9c480781",
+   "name": "Class Quorum",
+   "line": "Cancel a class that misses its minimum bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7f615c1ea6264804b52b335f6df2b6ed~mv2.png"
+  },
+  {
+   "id": "f177118f-fcc6-4212-9947-35d69ce364a0",
+   "name": "Punch Card",
+   "line": "A digital stamp card: a reward every 10 orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_580f880ed2dd48a3815b9fdea6694c29~mv2.png"
+  },
+  {
+   "id": "7ec9bc06-1be3-4614-97bd-aaef5e25d60c",
+   "name": "Class Schedule Bulk Editor",
+   "line": "Cancel or move many class sessions in one run",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7bbc0fbcf188471b90ce3ca8c9bb4079~mv2.png"
+  },
+  {
+   "id": "531723e6-cbd7-4b07-96cf-056e1eed60ae",
+   "name": "Day Sheet",
+   "line": "A printable day sheet of today's bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d3fe9bea89b44fafb2c181ca286af6fb~mv2.png"
+  },
+  {
+   "id": "7768f45e-7550-4b46-9f6c-ed305b26bf18",
+   "name": "Loyalty Points Leaderboard",
+   "line": "A live leaderboard of your top points members",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_74024d627c394962ac5f11f67512c403~mv2.png"
+  }
+ ]
+}
