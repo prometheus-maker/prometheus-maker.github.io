@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T09:42:08Z",
+ "updated": "2026-12-27T09:54:40Z",
  "apps": [
   {
    "id": "f96e0491-7390-4ac4-a6f7-e90230d945b6",
@@ -23,7 +23,7 @@
   {
    "id": "2dc2eae1-6e87-42a3-9452-c66304f904c4",
    "name": "Form Backup",
-   "line": "Every form answer saved to a CSV you can keep",
+   "line": "Back up every form answer as a CSV file",
    "icon": "https://static.wixstatic.com/media/a1a0a7_9d2de0de3d864dad922013bb4bc3034d~mv2.png"
   },
   {
