@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T10:16:23Z",
+ "apps": [
+  {
+   "id": "d02da1cd-7267-4953-8ba9-7ce6f35a7270",
+   "name": "Inspection",
+   "line": "Condition reports at check-in and check-out",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f3049a6047ea4cf0aaf42696275850b0~mv2.png"
+  },
+  {
+   "id": "b5d750db-f9fe-401f-ab47-d5392496096d",
+   "name": "Shift Roster",
+   "line": "Plan your team's shifts on one weekly board",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ba7f7dae5864319b45ab27ddbc73d43~mv2.png"
+  },
+  {
+   "id": "bb35c49c-5eb9-418b-afa5-fd4e558652fb",
+   "name": "Volunteer Hours",
+   "line": "Add up volunteer hours before Giving Tuesday",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c50f1b2c36b445beb34be0bf367afaea~mv2.png"
+  },
+  {
+   "id": "2d500e3d-2fe0-4ad8-af5e-b40868e54e04",
+   "name": "Gym Kiosk",
+   "line": "Members check in on a tablet; plans checked live",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cf0185529b284a81a0c9263aa5466c02~mv2.png"
+  },
+  {
+   "id": "b75c1f2b-f173-4551-87c6-b903fa1a8fa1",
+   "name": "Rental Agreement",
+   "line": "Per-booking rental contracts your guests sign",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5655d5ab5b3746679301f6b1ba0acc90~mv2.png"
+  }
+ ]
+}
