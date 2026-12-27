@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T07:20:23Z",
+ "apps": [
+  {
+   "id": "5eb851c8-e6ab-40be-9507-f7a1ca8bb564",
+   "name": "Size Chart",
+   "line": "Fewer size returns with a measuring guide",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f208eeeddee54fc2b8d894b22d992f3f~mv2.png"
+  },
+  {
+   "id": "72fb4461-7d84-4169-b216-669f3550b378",
+   "name": "Sold Count",
+   "line": "Show real sold counts on product pages",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ddca18eb6cbe4c93bc248e488c2f77ea~mv2.png"
+  },
+  {
+   "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
+   "name": "Bulk Coupon Generator",
+   "line": "Bulk coupon codes for every sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  }
+ ]
+}
