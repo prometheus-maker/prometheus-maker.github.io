@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T08:01:12Z",
+ "apps": [
+  {
+   "id": "550d1b63-88be-4e11-bff0-42eec38a86e7",
+   "name": "Stepwell",
+   "line": "Show how it works in clear numbered steps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4a6dbf43c4b846ba9a7ea7d4977e393b~mv2.png"
+  },
+  {
+   "id": "e30fd55d-ed00-4932-8c53-4649bd985422",
+   "name": "Flipwise",
+   "line": "Flip cards, flash cards and flip boxes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_44da2fdca4e84b33ae77c3c0801f4e1e~mv2.png"
+  },
+  {
+   "id": "2d1a869f-7e1d-4101-b1f0-b04a479474a2",
+   "name": "Help Center",
+   "line": "Searchable help centre made from your blog posts",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_eabf1963544b4f84a2a977f619226523~mv2.png"
+  },
+  {
+   "id": "8dfc111e-1f67-449a-be49-78b067bb1336",
+   "name": "Milestones",
+   "line": "Show your milestones and history on a timeline",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_723117a04b984b0ebb654aeb08aa0abf~mv2.png"
+  },
+  {
+   "id": "66393fcf-9028-4529-84d0-51e06c04748d",
+   "name": "Byline",
+   "line": "About the author box under each blog post",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a2d9a1232591463495548925ec91bf1e~mv2.png"
+  },
+  {
+   "id": "5a818dc7-eaf6-406b-9ce9-d9dd44dfc5df",
+   "name": "Typewriter Text Animation",
+   "line": "Typewriter text animation with rotating words",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c44755598af84a9ebd4f93cd5b69f334~mv2.png"
+  }
+ ]
+}
