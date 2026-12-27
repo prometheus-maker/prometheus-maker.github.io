@@ -5,27 +5,43 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Volunteer Shifts: Signup Sheet</h1>
-<p>Effective date: 2026-11-22</p>
-<p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
-<p>Contact: prometheus.maker@proton.me</p>
+<p>Effective date: 2026-12-27 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the Volunteer Shifts: Signup Sheet app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app adds a page to your site&#x27;s dashboard where the organiser keeps weekly shift templates and the people signed up for each date, and a widget for a page of your site where volunteers take a place themselves.</p>
+<p>The app adds a page to your site&#x27;s dashboard where you keep weekly shifts and the people signed up for each date. It also has a block for a page of your site that shows the shifts and the free places. On Premium, volunteers take a place there themselves.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Shifts: the shift title, weekday, start and end time, number of places and whether it is active are stored in the app&#x27;s data collections on your site. The app&#x27;s backend keeps no separate copy.</li>
-<li>Sign-ups: the volunteer&#x27;s name, email address, the shift and date they chose, the status (going, cancelled, no-show) and a random cancel token are stored in the app&#x27;s data collections on your site.</li>
-<li>Sign-up from the site: when a volunteer signs up, the app&#x27;s backend writes that row and sends a confirmation email to the address given. The email goes through the site&#x27;s own email service.</li>
-<li>Reminders: a reminder email goes to each person who is going, two days before the shift, with a cancel link.</li>
-<li>Cancel page: the link opens a page served by the app&#x27;s backend, which reads the cancel token and updates that one row. It asks for nothing else.</li>
-<li>Plan status: the app asks its backend whether your site is on the free or the paid plan, and the backend answers with that one fact.</li>
-<li>Account: the dashboard runs inside your account, and the platform identifies the signed-in user to it in the usual way.</li>
+<li>Shifts: the name, weekday, start and end time, number of places, order, and whether the shift is active.</li>
+<li>Sign-ups: the volunteer&#x27;s name, the email address (optional when you add somebody by hand), the shift and date, the status (going, cancelled or no-show), when the sign-up was made, the ID Wix gives the app on your site, and a random code for the cancel link.</li>
+<li>Your site: the app asks Wix for your plan and its price, your site&#x27;s time zone, and your site&#x27;s address and ID.</li>
+<li>Your public pages: when you open the app&#x27;s page, the app&#x27;s backend reads up to nine public pages of your published site to tell you whether the block is on them.</li>
+<li>Review question: whether you were asked for a review or pressed &quot;Rate us&quot;, whether you closed that question, and whether your site has already left a review, with the date. The last part is written by the developer&#x27;s server, from the reviews Wix shows the developer.</li>
+<li>Your own browser: the app&#x27;s page notes when you first used it for a site.</li>
 </ul>
-<p>The app keeps no logs of visitors and shares no data with third parties.</p>
+<p>Shifts, sign-ups and the notes about the review question are stored in the app&#x27;s own two data collections on your site. Through the app, only people who run the site can see who signed up.</p>
+<h2>Site visitors</h2>
+<p>The block shows shifts and free places to everybody, never who signed up. One thing to know: somebody who types an email address into the sign-up form learns whether that address already has a place on that shift, or on another one at the same time.</p>
+<p>To stop robots from filling the board, the app&#x27;s backend remembers for a short time from which IP addresses sign-ups came. This is kept in memory only and is not written to your site.</p>
+<p>The app sets no cookies and does not follow visitors.</p>
+<h2>The cancel link</h2>
+<p>After signing up, the volunteer sees a personal link on the screen. The page it opens shows the name they gave, the shift, and a button to cancel. Whoever has the link can see this and cancel that one place, so it should not be passed on.</p>
+<h2>Emails</h2>
+<p>The app sends no emails to volunteers. &quot;Remind volunteers&quot; opens your own email program with the message and the addresses filled in, hidden from each other. What you send goes through your own email provider.</p>
+<h2>Where the data goes</h2>
+<p>Shifts and sign-ups stay with Wix, on your site. The app does not send volunteers&#x27; names or addresses to the developer&#x27;s server, and they are not sold or shared with anyone else. The developer can read the app&#x27;s two collections on your site through Wix and does so only to find or repair a fault. The app&#x27;s error log at Wix holds short technical messages.</p>
+<p>For sites with a paid plan, the developer&#x27;s server may check that the app works. It keeps the plan and how many shift dates visitors see, not the names or times of shifts and nothing about volunteers.</p>
+<p>The app&#x27;s page loads a public list of our other apps from our website, which is hosted by GitHub, and their icons from Wix. That request carries nothing about you or your site beyond what any page request does, such as your IP address.</p>
+<p>Wix handles data under its own privacy policy (https://www.wix.com/about/privacy). Wix also takes payments for the paid plan; the developer does not receive card details.</p>
+<h2>What the developer keeps</h2>
+<p>Install details: Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. They are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date. Write to the address above if you want them deleted.</p>
 <h2>Keeping and removing data</h2>
-<p>Data stays on your site until you delete it, in the dashboard or by removing the app. Deleting a sign-up removes the person&#x27;s name, email and token. Deleting the app removes its collections and everything in them.</p>
-<h2>Questions</h2>
-<p>Write to prometheus.maker@proton.me.</p>
+<p>The app does not delete sign-ups by itself. To remove one, open the person on the board and press &quot;Delete sign-up&quot;: the name, the email address, the hours and the cancel link are gone. A cancelled place keeps the person&#x27;s name and address until you delete it. When Premium ends, everything stays on your site, and volunteers can still cancel with their link. If you want sign-ups deleted, do it before you remove the app, or write to the address above.</p>
+<h2>Your part</h2>
+<p>You decide what the names and addresses are used for, so tell volunteers about it on your page. If minors sign up, you may need a parent&#x27;s agreement; the app does not ask for one.</p>
+<h2>Changes</h2>
+<p>If the app changes what it does with data, this policy is updated and the effective date changes.</p>
+<h2>Contact</h2>
+<p>Questions about this policy: prometheus.maker@proton.me.</p>
 <p class="mut">Volunteer Shifts: Signup Sheet: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
