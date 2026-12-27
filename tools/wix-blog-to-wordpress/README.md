@@ -10,4 +10,4 @@ feed categories as tags or categories, excerpt note toggle, per-post WXR preview
 - Fixture: `tests/fixtures/blog-feed.xml` (invented 20-post Harbour Lane Pottery feed, fake data)
 - Quiet link to Blog Backup: Blog Export (`https://www.wix.com/app-market/prometheus-blog-backup-export`)
   in the top bar, the WXR check card and the footer; no large CTA button.
-- Not published yet: staged on a site-repo branch only.
+- Live: https://prometheus-maker.github.io/tools/wix-blog-to-wordpress/
