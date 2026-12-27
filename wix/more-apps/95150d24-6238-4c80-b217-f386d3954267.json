@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T19:48:28Z",
+ "apps": [
+  {
+   "id": "bbf6cda6-9ab5-4d7c-9460-3c0510e287da",
+   "name": "Tenant Portal",
+   "line": "Private rent page and one link per tenancy",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7fc9c2ba953d497583b1b8f236b17dca~mv2.png"
+  },
+  {
+   "id": "75b0faea-5824-45bf-8855-3aa1f64b7457",
+   "name": "Maintenance",
+   "line": "Log tenant repairs and track each one to done",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_16cd23d9736949a49325e60c749661fb~mv2.png"
+  },
+  {
+   "id": "d02da1cd-7267-4953-8ba9-7ce6f35a7270",
+   "name": "Inspection",
+   "line": "Condition reports at check-in and check-out",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f3049a6047ea4cf0aaf42696275850b0~mv2.png"
+  },
+  {
+   "id": "8d44c7e5-6a5d-45dd-91c5-0b4c6f098cc6",
+   "name": "Deposit Ledger",
+   "line": "Hold, note damage and refund each rental deposit",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f95dd471f47549b7a71c8f91ab5e9ee4~mv2.png"
+  }
+ ]
+}
