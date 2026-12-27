@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T11:06:39Z",
+ "updated": "2026-12-27T07:33:24Z",
  "apps": [
   {
    "id": "63812a1b-10a4-458e-8060-4e1910b346ca",
@@ -17,7 +17,7 @@
   {
    "id": "15410030-afca-49e1-9b51-742fc414040b",
    "name": "Blog Comment Alerts",
-   "line": "Every new blog comment, sent to your inbox",
+   "line": "An email for every new comment on your blog",
    "icon": "https://static.wixstatic.com/media/a1a0a7_2fb80e2e67d84cd7a65c2b040da14db6~mv2.png"
   },
   {
