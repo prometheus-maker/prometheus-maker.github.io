@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T07:18:28Z",
+ "apps": [
+  {
+   "id": "e30fd55d-ed00-4932-8c53-4649bd985422",
+   "name": "Flipwise",
+   "line": "Flip cards, flash cards and flip boxes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_44da2fdca4e84b33ae77c3c0801f4e1e~mv2.png"
+  },
+  {
+   "id": "550d1b63-88be-4e11-bff0-42eec38a86e7",
+   "name": "Stepwell",
+   "line": "Show how it works in clear numbered steps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4a6dbf43c4b846ba9a7ea7d4977e393b~mv2.png"
+  },
+  {
+   "id": "8dfc111e-1f67-449a-be49-78b067bb1336",
+   "name": "Milestones",
+   "line": "Show your milestones and history on a timeline",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_723117a04b984b0ebb654aeb08aa0abf~mv2.png"
+  },
+  {
+   "id": "5df1a69d-666c-4fb0-a87b-452110008ad1",
+   "name": "Info Sections",
+   "line": "Edit product info sections in a spreadsheet",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0669d6aa2505460195f5c14c15854298~mv2.png"
+  },
+  {
+   "id": "8f0e8af0-0284-459c-acbd-411761ecbdf0",
+   "name": "Graphlet",
+   "line": "Add bar, line, pie and donut charts, no code",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b34f19e6b68a49609cd9eedf81ea0cc3~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  }
+ ]
+}

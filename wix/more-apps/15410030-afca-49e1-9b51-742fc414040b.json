@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T07:18:28Z",
+ "apps": [
+  {
+   "id": "16c70096-3603-4bcb-919a-910219c63a52",
+   "name": "Comments Backup",
+   "line": "Back up every blog comment and reply as a CSV",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9ef1fa9a176a41fdb72ba8e4d91a47e8~mv2.png"
+  },
+  {
+   "id": "63812a1b-10a4-458e-8060-4e1910b346ca",
+   "name": "Blog Backup",
+   "line": "Back up every blog post as a ZIP file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_373683fde5ac4c60b5cfa37b1f78a53f~mv2.png"
+  },
+  {
+   "id": "117ca4ac-e5ae-4edd-ab2f-9f755c6ddcb8",
+   "name": "Blog RSS Feed",
+   "line": "Full-text RSS feeds of your blog for newsletters",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8c08c664e6ea4d82ab8d1dbfa3a885df~mv2.png"
+  },
+  {
+   "id": "9ae694ae-6097-42ff-a749-7e7db56f1b8e",
+   "name": "Newsletter Archive",
+   "line": "Your past email newsletters, listed on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_acf49b49e8684f098ccc95bca1e96d3a~mv2.png"
+  },
+  {
+   "id": "9d7b6ddb-ff06-450b-9998-2eafbf764b30",
+   "name": "Reviews Export",
+   "line": "Back up every product review as a CSV file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_14662a33013d4f0eb78235d1facc1638~mv2.png"
+  }
+ ]
+}
