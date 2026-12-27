@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-26T22:02:05Z",
+ "updated": "2026-12-27T19:02:22Z",
  "apps": [
   {
    "id": "ea221231-1585-4a76-9ba0-a44780084274",
-   "name": "Vacation Rental Calendar",
-   "line": "Show free and booked nights, synced with Airbnb",
+   "name": "Airbnb iCal",
+   "line": "Airbnb iCal sync: free and booked nights",
    "icon": "https://static.wixstatic.com/media/a1a0a7_0a301f16d24f4b7bb8be657fc76d4a6a~mv2.png"
   },
   {

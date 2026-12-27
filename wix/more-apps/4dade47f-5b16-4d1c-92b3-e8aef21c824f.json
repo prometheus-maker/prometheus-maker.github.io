@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T21:10:23Z",
+ "updated": "2026-12-27T19:02:22Z",
  "apps": [
   {
    "id": "b5d750db-f9fe-401f-ab47-d5392496096d",
@@ -17,7 +17,7 @@
   {
    "id": "18da6bd8-d3ec-4cb5-b1ec-7b33fa1a478e",
    "name": "Expense Claim",
-   "line": "Submit, approve and reimburse expense claims",
+   "line": "Record, approve and track expense claims",
    "icon": "https://static.wixstatic.com/media/a1a0a7_15cfc1bec10a43798576c34ed0ed1726~mv2.png"
   },
   {

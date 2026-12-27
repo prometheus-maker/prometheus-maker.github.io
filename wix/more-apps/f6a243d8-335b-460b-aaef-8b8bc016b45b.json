@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T07:33:26Z",
+ "updated": "2026-12-27T19:02:22Z",
  "apps": [
   {
    "id": "a169994e-1e3f-4f8e-9e3c-303448f1b735",
@@ -11,8 +11,8 @@
   {
    "id": "bd0d2a4b-7de3-4e57-bcb2-016865f0c7ff",
    "name": "Church Bulletin",
-   "line": "This week's church bulletin, always on top",
-   "icon": "https://static.wixstatic.com/media/a1a0a7_b16d9c092b0f492d9389ad43251cd5db~mv2.png"
+   "line": "This week's church bulletin, live on your page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bdb60d2486584b6f9b18888470159470~mv2.png"
   },
   {
    "id": "10ba7263-2d1a-4c1f-a961-c6bd353bd227",
