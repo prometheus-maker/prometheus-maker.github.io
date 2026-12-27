@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T09:51:17Z",
+ "apps": [
+  {
+   "id": "bb35c49c-5eb9-418b-afa5-fd4e558652fb",
+   "name": "Volunteer Hours",
+   "line": "Add up volunteer hours before Giving Tuesday",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c50f1b2c36b445beb34be0bf367afaea~mv2.png"
+  },
+  {
+   "id": "b6087a04-ad8b-4617-bccc-6dbbede80d89",
+   "name": "Donor Receipts",
+   "line": "Tax receipts and year-end statements for donors",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_24327f21ebd146a3ad296a7fc12f0711~mv2.png"
+  },
+  {
+   "id": "b5d750db-f9fe-401f-ab47-d5392496096d",
+   "name": "Shift Roster",
+   "line": "Plan your team's shifts on one weekly board",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ba7f7dae5864319b45ab27ddbc73d43~mv2.png"
+  },
+  {
+   "id": "d3fa5ec3-e24d-4338-8744-6f59974ace44",
+   "name": "Payday",
+   "line": "A pay sheet for each staff member, from bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_dfbd13c0d933472da8e886ced8f35fdc~mv2.png"
+  }
+ ]
+}
