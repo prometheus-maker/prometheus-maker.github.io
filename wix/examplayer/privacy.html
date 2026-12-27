@@ -1,29 +1,43 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy: Exam Player: Timed Quizzes for Wix</title>
-<meta name="description" content="Privacy Policy for the Exam Player: Timed Quizzes app on Wix.">
+<title>Privacy Policy: Exam Player: Practice Test for Wix</title>
+<meta name="description" content="Privacy Policy for the Exam Player: Practice Test app on Wix.">
 <link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css">
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
-<h1>Privacy Policy: Exam Player: Timed Quizzes</h1>
-<p>Effective date: 2026-11-28 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
+<h1>Privacy Policy: Exam Player: Practice Test</h1>
+<p>Effective date: 2026-12-27 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the Exam Player: Timed Quizzes app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app turns a quiz in your Wix Online Programs into a timed exam: it draws a random set of questions from the quiz, shows them one at a time in a widget on your site with a countdown, and grades the answers on the server. The site owner opens a dashboard page in the Wix dashboard to see the attempts and their scores.</p>
+<p>The app turns a quiz in your Wix Online Programs into a timed exam. A logged-in member takes it on your site, one question at a time. The app&#x27;s server code, which runs on Wix, keeps the time and works out the score.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Quiz content: the quiz and its questions, read through Wix&#x27;s Online Programs APIs so the app can draw and grade them.</li>
-<li>Member identity: the signed-in member&#x27;s Wix member ID, used to tie an attempt to the member who started it, and the member&#x27;s name read from Wix Members for the owner&#x27;s dashboard list.</li>
-<li>Attempts: one row per attempt, stored in the site&#x27;s own Wix Data collection: member ID, quiz ID, the drawn questions and the member&#x27;s answers, the start time and server deadline, when it was submitted, whether it was late, and the score. These rows stay on your site&#x27;s Wix data and are visible to you as the site owner; the app deletes nothing on its own.</li>
-<li>Plan status: the app asks Wix whether the site is on the free or the paid plan, and counts the site&#x27;s attempts in the current month to apply the free plan&#x27;s limit.</li>
-<li>Browser settings: the member&#x27;s progress through the current exam is kept in the page while it is open.</li>
+<li>Quizzes: the quiz and its questions, read from Wix Online Programs to run and grade the exam. The right answers are not sent to the learner&#x27;s browser during an exam. After a practice exam the learner sees them.</li>
+<li>Exams: the choices you save for each exam, such as the quiz, the minutes, the number of questions and the attempts.</li>
+<li>Attempts: one record for each attempt, with the member&#x27;s ID, the questions that were asked, the learner&#x27;s answers, the start and end time, whether time ran out, the score, whether the learner passed, and the certificate number. Answers are saved while the exam runs, so a lost connection does not cost the attempt.</li>
+<li>Names: the app reads a member&#x27;s name from Wix to show it in your dashboard, in the file you download and on the learner&#x27;s certificate.</li>
+<li>The learner&#x27;s browser: while an exam runs, the browser tab keeps a copy of the answers. It goes away when the exam is handed in or the tab is closed.</li>
+<li>Your site: the app asks Wix for your plan, and for your site&#x27;s address and ID. When you open the app&#x27;s page, it looks at your site&#x27;s public pages to say whether the exam is on them.</li>
+<li>Review question: whether you were asked for a review, and whether your site has already left one, with the date. The last part is written by the developer&#x27;s server, from the reviews Wix shows the developer.</li>
 </ul>
-<p>The app does not collect payments, card details, passwords or email addresses. It stores nothing on a server of the developer&#x27;s.</p>
+<p>The app does not ask for payments, card details, passwords or email addresses.</p>
+<h2>Who sees what</h2>
+<p>A logged-in member gets only their own exam and result. The list of attempts, the names and the CSV file are given only to people who may open your site&#x27;s dashboard. A visitor who is not logged in gets none of it.</p>
+<p>If you ask Aria, the assistant in your Wix dashboard, about your exams, the app answers it with your exams&#x27; titles and settings and with counts, scores and pass rates. It gives no learner&#x27;s name or ID.</p>
 <h2>Where the data goes</h2>
-<p>Everything is read and written through Wix&#x27;s own APIs by the app&#x27;s code running on Wix&#x27;s platform. The developer has no other server and never receives your quizzes, members or attempt data. Nothing is shared with anyone else. Removing the app stops all processing.</p>
+<p>Exams, attempts and the notes about the review question are stored on your own Wix site, in the app&#x27;s two data collections, &quot;Exams&quot; and &quot;Exam attempts&quot;. The app does not send them to the developer&#x27;s server, and they are not sold or shared with anyone else. The developer can read these collections through Wix and does so only to find or repair a fault. The app&#x27;s error log at Wix holds short technical messages.</p>
+<p>When you open the app&#x27;s page, one daily counter goes up in the developer&#x27;s own counter service, under a scrambled code for the installation. No name, address, site name or learner is sent.</p>
+<p>The app&#x27;s page loads a public list of our other apps from our website, which is hosted by GitHub, and their icons from Wix. That request carries nothing about you, your site or your learners beyond what any page request does, such as your IP address.</p>
+<p>Wix handles data under its own privacy policy (https://www.wix.com/about/privacy). Wix also takes payments for the paid plan; the developer does not receive card details.</p>
+<h2>What the developer keeps</h2>
+<p>Install details: Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. They are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date. Write to the address above if you want them deleted.</p>
+<h2>Learners under age</h2>
+<p>You decide who may take an exam. If your learners are children, you are responsible for the consent of their parents where the law asks for it.</p>
+<h2>Keeping and removing data</h2>
+<p>The app does not delete attempts by itself. If you remove an exam, learners can no longer start it, and the results stay. To have one learner&#x27;s results or all of them deleted, write to the address above before you remove the app. Removing the app stops all exams.</p>
 <h2>Changes</h2>
-<p>If this policy changes, the new version is posted at this address with a new effective date.</p>
+<p>If the app changes what it does with data, this policy is updated before that change is released, and the effective date changes.</p>
 <h2>Contact</h2>
-<p>Questions: prometheus.maker@proton.me.</p>
-<p class="mut">Exam Player: Timed Quizzes: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<p>Questions about this policy, or a request to see or delete data: prometheus.maker@proton.me.</p>
+<p class="mut">Exam Player: Practice Test: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
