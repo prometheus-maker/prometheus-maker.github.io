@@ -8,16 +8,16 @@
 <h1>How the wait estimate and the numbers work</h1>
 <p>The estimate on the board is meant to be useful, not exact, and it improves as the day goes on.</p>
 <h2>The estimate</h2>
-<p>People waiting, multiplied by the minutes per person, divided by the number of people served at once. That is the whole formula.</p>
+<p>People waiting, multiplied by the minutes per person, divided by the number of people served at once, plus the time left for those being served. So a busy chair counts even when nobody is waiting.</p>
 <h2>Where the minutes come from</h2>
 <p>Until three people have been served, the estimate uses the minutes you set in the dashboard. After that it uses the average of your last 20 real service times, measured from <b>Call next</b> to <b>Done</b>. A slow morning therefore corrects the estimate by the afternoon, and a day that runs to a different rhythm corrects it again.</p>
-<p>Only real service times count: a no-show has no service time and is left out, and an obviously wrong one (under half a minute or over three hours) is ignored.</p>
+<p>Only real service times count: a no-show has no service time and is left out, and an obviously wrong one (under half a minute, over three hours, or more than three times your usual) is ignored.</p>
 <h2>Several counters</h2>
 <p>Set <b>People served at once</b> to the number of counters or chairs working in parallel. With two, the wait for a new arrival is about half what it would be with one, because two people leave the line at a time.</p>
 <h2>Why the numbers reset</h2>
-<p>Numbers start again at 1 every day at midnight, in the time zone of the device that first set up the line. The board shows an empty line on a new day until someone is added. A walk-in who comes back the next morning gets a fresh number, so a number never means "yesterday's tenth person".</p>
+<p>Numbers start again at 1 every day at midnight, in the time zone of the line. If your device runs on another time, the dashboard says so under <b>Wait estimate</b> and lets you switch. People still in the line at midnight stay in it, until four in the morning at the latest. On a new day the board says the line has not started until you open it or add someone. A walk-in who comes back the next morning gets a fresh number, so a number never means "yesterday's tenth person".</p>
 <h2>What the board shows</h2>
-<p>The number being served, the next few numbers, the count of people waiting, the estimated wait, and the line's state. Names and notes are not shown; the public part is a number and a first initial, like 15 J.</p>
+<p>The number being served, the next few numbers, the count of people waiting, the estimated wait, and the line's state. Names and notes are not shown; the public part is a number and a first initial, like 15 J. When nobody has changed a line with people in it for hours, the board stops showing a wait and gives the time of the last update.</p>
 <h2>If it still does not work</h2>
 <p>Email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw. A screenshot helps. Replies usually go out within two business days.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
