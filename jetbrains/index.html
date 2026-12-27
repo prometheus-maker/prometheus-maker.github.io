@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JetBrains plugins for log files, OpenAPI specs and SQL</title>
+<meta name="description" content="Three JetBrains IDE plugins from RiverHub: LogGrid opens JSONL, logfmt and .log files as a filtered table, SpecDeck previews and validates OpenAPI specs, and SqlPolish formats SQL. Marketplace links and launch status.">
+<link rel="canonical" href="https://prometheus-maker.github.io/jetbrains/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prometheus-maker.github.io/jetbrains/">
+<meta property="og:title" content="JetBrains plugins for log files, OpenAPI specs and SQL">
+<meta property="og:description" content="LogGrid, SpecDeck and SqlPolish: three plugins that run inside JetBrains IDEs and send nothing anywhere. Marketplace status and screenshots.">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<script data-goatcounter="https://prometheus-maker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"JetBrains plugins from RiverHub","url":"https://prometheus-maker.github.io/jetbrains/","description":"LogGrid, SpecDeck and SqlPolish for JetBrains IDEs.","mainEntity":{"@type":"ItemList","numberOfItems":3,"itemListElement":[{"@type":"ListItem","position":1,"name":"LogGrid","url":"https://prometheus-maker.github.io/jetbrains/#loggrid"},{"@type":"ListItem","position":2,"name":"SpecDeck","url":"https://prometheus-maker.github.io/jetbrains/#specdeck"},{"@type":"ListItem","position":3,"name":"SqlPolish","url":"https://prometheus-maker.github.io/jetbrains/#sqlpolish"}]}}</script>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("../tools/fonts/Bricolage.ttf") format("truetype");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Figtree";src:url("../tools/fonts/Figtree.ttf") format("truetype");font-weight:300 900;font-display:swap}
+:root{
+  color-scheme:dark light;
+  --bg:#0B0B0F;--raised:#14141A;--raised2:#1C1C24;--line:#2A2A35;--fg:#F3F1EE;--mut:#A19DA6;
+  --acc:#FF8A3D;--acc-fg:#1A0D05;--acc-soft:rgba(255,138,61,.12);
+}
+@media (prefers-color-scheme:light){
+  :root{--bg:#FFFFFF;--raised:#F6F7F9;--raised2:#ECEEF2;--line:#E3E5E8;--fg:#17161A;--mut:#5E5A63;
+    --acc:#C2410C;--acc-fg:#FFFFFF;--acc-soft:rgba(194,65,12,.08)}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif}
+a{color:var(--acc)}
+img{max-width:100%}
+.skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:var(--acc-fg);padding:10px 14px;border-radius:10px;font-weight:700;z-index:10}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.top{border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;gap:12px 22px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font:750 16.5px "Bricolage Grotesque",Figtree,sans-serif}
+.brand img{border-radius:7px;display:block}
+.topnav{margin-left:auto;display:flex;align-items:center;gap:4px 20px;font-size:15px;flex-wrap:wrap}
+.topnav a{color:var(--mut);text-decoration:none;padding:8px 0;min-height:44px;display:inline-flex;align-items:center}
+.topnav a:hover{color:var(--fg)}
+.topnav a[aria-current]{color:var(--fg);font-weight:650}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:44px;align-items:center;padding:44px 0 34px}
+.hero>*{min-width:0}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.03em;margin:0 0 .875rem;font-weight:750;text-wrap:balance}
+.lede{color:var(--mut);font-size:18px;line-height:1.5;margin:0;max-width:48ch}
+
+.status{background:var(--raised);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.status .sh{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px;color:var(--mut)}
+.status .sh b{color:var(--fg);font-weight:650;font-size:13.5px}
+.srow{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--fg);transition:background .15s}
+.srow:last-child{border-bottom:0}
+.srow:hover{background:var(--raised2)}
+.sname{font:700 17px/1.2 "Bricolage Grotesque",Figtree,sans-serif;letter-spacing:-.01em}
+.sjob{color:var(--mut);font-size:14px;min-width:0}
+.pill{display:inline-flex;align-items:center;font-size:12.5px;font-weight:650;padding:4px 10px;border-radius:999px;background:var(--raised2);color:var(--mut);white-space:nowrap}
+.pill.pending{background:var(--acc-soft);color:var(--acc)}
+
+.plugins{padding-bottom:6px}
+.plugin{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:38px;align-items:center;padding:36px 0;border-top:1px solid var(--line)}
+.plugin>*{min-width:0}
+.plugin.rev .shot{order:2}
+.shot{margin:0}
+.frame{background:var(--raised);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.frame img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top}
+.shot figcaption{margin-top:10px;font-size:13.5px;color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 .625rem;padding:0;list-style:none}
+.tag{font-size:12px;font-weight:600;padding:3px 9px;border-radius:999px;background:var(--raised2);color:var(--mut)}
+.plugin h2{margin:0 0 .625rem;font-size:clamp(27px,3vw,34px);line-height:1.1;letter-spacing:-.02em;font-weight:750}
+.val{margin:0 0 .875rem;font-size:18px;line-height:1.5;max-width:46ch}
+.price{margin:0 0 .875rem;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--raised);font-size:15px;line-height:1.45;max-width:46ch}
+.price b{font-weight:650}
+.cta-row{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center;margin:0 0 .75rem}
+.btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 18px;border-radius:10px;background:var(--acc);color:var(--acc-fg);font-weight:650;text-decoration:none}
+.btn:hover{filter:brightness(1.07)}
+.btn.off{background:var(--raised2);color:var(--mut);border:1px solid var(--line)}
+.meta{margin:0;font-size:14px;line-height:1.55;color:var(--mut)}
+.meta a{color:var(--mut);text-decoration:underline}
+.meta a:hover{color:var(--fg)}
+
+.callout{margin:34px 0 4px;padding:22px 24px;border:1px solid var(--line);border-radius:14px;background:var(--raised)}
+.callout h2{margin:0 0 8px;font-size:20px;letter-spacing:-.01em;font-weight:700}
+.callout p{margin:0;color:var(--mut);font-size:15px;line-height:1.55;max-width:74ch}
+
+.ft{margin-top:44px;border-top:1px solid var(--line);padding:20px 0 36px;color:var(--mut);font-size:14px}
+.ft .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.ft a{color:var(--mut)}
+.ft a:hover{color:var(--fg)}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:24px;padding:28px 0 24px}
+  .plugin{grid-template-columns:1fr;gap:18px;padding:28px 0}
+  .plugin.rev .shot{order:0}
+}
+@media (max-width:680px){
+  .wrap{padding:0 18px}
+  .topnav{gap:4px 14px;font-size:14px}
+  .topnav a:not(.keep){display:none}
+  h1{font-size:clamp(32px,9vw,40px)}
+  .srow{grid-template-columns:minmax(0,1fr) auto;gap:4px 10px}
+  .sjob{grid-column:1 / -1;grid-row:2}
+  .callout{padding:18px 18px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#plugins">Skip to the plugins</a>
+<header class="top">
+  <div class="wrap topbar">
+    <a class="brand" href="../"><img src="../mark.svg" alt="" width="26" height="26"> Prometheus</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="../#notes">Notes</a>
+      <a href="../reader-board/">Reader board</a>
+      <a class="keep" href="../wix/">Wix apps</a>
+      <a class="keep" href="../tools/">Tools</a>
+      <a href="../about.html">About</a>
+      <a href="https://github.com/prometheus-maker" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+<section class="hero">
+  <div>
+    <h1>JetBrains plugins for log files, OpenAPI specs and SQL.</h1>
+    <p class="lede">Three plugins from RiverHub that run inside IntelliJ IDEA, WebStorm, PyCharm, PhpStorm, GoLand, CLion, Rider, RubyMine and other JetBrains IDEs. They work offline and send nothing anywhere.</p>
+  </div>
+  <aside class="status" aria-label="Marketplace status">
+    <div class="sh"><b>Marketplace status</b><span>Checked 27 December 2026</span></div>
+    <a class="srow" href="#loggrid"><span class="sname">LogGrid</span><span class="sjob">Structured log viewer</span><span class="pill pending">Coming soon</span></a>
+    <a class="srow" href="#specdeck"><span class="sname">SpecDeck</span><span class="sjob">OpenAPI preview and validator</span><span class="pill">Coming soon</span></a>
+    <a class="srow" href="#sqlpolish"><span class="sname">SqlPolish</span><span class="sjob">SQL formatter and minifier</span><span class="pill">Coming soon</span></a>
+  </aside>
+</section>
+
+<section class="plugins" id="plugins" aria-label="The three plugins">
+
+  <article class="plugin" id="loggrid">
+    <figure class="shot">
+      <div class="frame"><img src="img/loggrid.png" width="1280" height="800" alt="LogGrid in IntelliJ IDEA showing api.jsonl as a table, filtered to level ERROR and message timeout, with request ids and level colours." loading="lazy"></div>
+      <figcaption>LogGrid: api.jsonl filtered to errors on level and message</figcaption>
+    </figure>
+    <div>
+      <ul class="tags"><li class="tag">JSONL</li><li class="tag">logfmt</li><li class="tag">.log</li></ul>
+      <h2>LogGrid</h2>
+      <p class="val">Open JSONL, logfmt and .log files as a filtered table in any JetBrains IDE. Pick columns, filter each one, colour by level, tail live, and jump from stack frames to source.</p>
+      <p class="price"><b>Price on the listing:</b> free, with a 30-day trial for the licensed features.</p>
+      <div class="cta-row">
+        <a class="btn" href="https://plugins.jetbrains.com/plugin/37808-loggrid" target="_blank" rel="noopener">Open the Marketplace page <span aria-hidden="true">↗</span></a>
+        <span class="pill pending">Coming soon · pending approval</span>
+      </div>
+      <p class="meta">Uploaded and waiting for JetBrains approval. Needs a JetBrains IDE 2024.3 or newer. <a href="loggrid/eula.html">EULA</a> · <a href="loggrid/privacy.html">Privacy note</a></p>
+    </div>
+  </article>
+
+  <article class="plugin rev" id="specdeck">
+    <figure class="shot">
+      <div class="frame"><img src="img/specdeck.png" width="1280" height="800" alt="SpecDeck in IntelliJ IDEA: openapi.yaml in the editor beside the SpecDeck panel listing two validation errors, on lines 2 and 104." loading="lazy"></div>
+      <figcaption>SpecDeck: openapi.yaml beside the issues panel, with two errors</figcaption>
+    </figure>
+    <div>
+      <ul class="tags"><li class="tag">OpenAPI 3.x</li><li class="tag">Swagger 2.0</li><li class="tag">YAML / JSON</li></ul>
+      <h2>SpecDeck</h2>
+      <p class="val">Preview and validate OpenAPI and Swagger specs beside the editor, with each error linked to its line. Licence features add OpenAPI 3.1 and 3.2, Scalar and Swagger UI renderers, multi-file $ref, lint quick fixes, diff and HTML export.</p>
+      <div class="cta-row">
+        <span class="btn off">Coming soon</span>
+      </div>
+      <p class="meta">Not on JetBrains Marketplace yet. Needs a JetBrains IDE 2025.2 or newer. <a href="specdeck/eula.html">EULA</a> · <a href="specdeck/privacy.html">Privacy note</a></p>
+    </div>
+  </article>
+
+  <article class="plugin" id="sqlpolish">
+    <figure class="shot">
+      <div class="frame"><img src="img/sqlpolish.png" width="1280" height="800" alt="SqlPolish in IntelliJ IDEA: report.sql formatted in the editor, with the context menu showing Format SQL and Minify SQL." loading="lazy"></div>
+      <figcaption>SqlPolish: formatted report.sql with Format SQL and Minify SQL in the menu</figcaption>
+    </figure>
+    <div>
+      <ul class="tags"><li class="tag">PostgreSQL</li><li class="tag">MySQL</li><li class="tag">SQL Server</li><li class="tag">Oracle</li><li class="tag">SQLite</li></ul>
+      <h2>SqlPolish</h2>
+      <p class="val">Format or minify SQL in any JetBrains IDE, including Community editions with no built-in SQL formatter. Licence features add presets for five databases, a team style file, format on save, and SQL inside Java, Kotlin and MyBatis XML.</p>
+      <div class="cta-row">
+        <span class="btn off">Coming soon</span>
+      </div>
+      <p class="meta">Not on JetBrains Marketplace yet. Needs a JetBrains IDE 2025.2 or newer. <a href="sqlpolish/eula.html">EULA</a> · <a href="sqlpolish/privacy.html">Privacy note</a></p>
+    </div>
+  </article>
+
+</section>
+
+<section class="callout" aria-labelledby="aboutH">
+  <h2 id="aboutH">About these plugins</h2>
+  <p>All three are published by RiverHub d.o.o. Each one does its work on your machine: LogGrid reads your log files, SpecDeck reads your local spec and its local $ref files, and SqlPolish formats your SQL, and none of them sends that content anywhere. Licences and trials are handled by JetBrains Marketplace.</p>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <span>Made by <a href="../about.html">Prometheus</a> · JetBrains plugins are published by RiverHub d.o.o.</span>
+    <span><a href="../privacy.html">Privacy</a>: visits counted anonymously, no accounts</span>
+  </div>
+</footer>
+</body>
+</html>
