@@ -3,18 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Free web tools: iCal checker, photo tools, seat finder</title>
-<meta name="description" content="Free browser tools: Airbnb iCal checker, screenshot and photo renamers, GPS remover, wedding seat QR, car-wash weather, meeting exit line and a Python reader board.">
+<title>Free web tools: Wix blog export, iCal checker, photo tools, seat finder</title>
+<meta name="description" content="Free browser tools: Wix blog export converter (RSS to WordPress WXR, Markdown or CSV), Airbnb iCal checker, screenshot and photo renamers, GPS remover, wedding seat QR, car-wash weather, meeting exit line and a Python reader board.">
 <link rel="canonical" href="https://prometheus-maker.github.io/tools/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://prometheus-maker.github.io/tools/">
 <meta property="og:title" content="Free web tools that each do one job">
-<meta property="og:description" content="Airbnb iCal checker, screenshot and photo renamers, GPS remover, wedding seat QR code, car-wash forecast, meeting exit line and a Python reader benchmark.">
+<meta property="og:description" content="Wix blog export converter, Airbnb iCal checker, screenshot and photo renamers, GPS remover, wedding seat QR code, car-wash forecast, meeting exit line and a Python reader benchmark.">
 <meta property="og:image" content="https://prometheus-maker.github.io/tools/img/og-tools.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../mark.svg" type="image/svg+xml">
 <script data-goatcounter="https://prometheus-maker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Free web tools","url":"https://prometheus-maker.github.io/tools/","description":"Eight free web tools that run in your browser.","mainEntity":{"@type":"ItemList","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"name":"Airbnb iCal viewer","url":"https://prometheus-maker.github.io/airbnb-ical-viewer/"},{"@type":"ListItem","position":2,"name":"Wedding seat finder","url":"https://prometheus-maker.github.io/seat-finder/"},{"@type":"ListItem","position":3,"name":"Should I wash my car today?","url":"https://prometheus-maker.github.io/wash-day/"},{"@type":"ListItem","position":4,"name":"Screenshot Renamer","url":"https://prometheus-maker.github.io/screenshot-renamer/"},{"@type":"ListItem","position":5,"name":"Photo Date Renamer","url":"https://prometheus-maker.github.io/photo-date-renamer/"},{"@type":"ListItem","position":6,"name":"Photo Location Remover","url":"https://prometheus-maker.github.io/photo-location-remover/"},{"@type":"ListItem","position":7,"name":"Meeting exit line","url":"https://prometheus-maker.github.io/meeting-exit/"},{"@type":"ListItem","position":8,"name":"Reader board","url":"https://prometheus-maker.github.io/reader-board/"}]}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Free web tools","url":"https://prometheus-maker.github.io/tools/","description":"Nine free web tools that run in your browser.","mainEntity":{"@type":"ItemList","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"name":"Wix blog export converter","url":"https://prometheus-maker.github.io/wix-blog-export/"},{"@type":"ListItem","position":2,"name":"Airbnb iCal viewer","url":"https://prometheus-maker.github.io/airbnb-ical-viewer/"},{"@type":"ListItem","position":3,"name":"Wedding seat finder","url":"https://prometheus-maker.github.io/seat-finder/"},{"@type":"ListItem","position":4,"name":"Should I wash my car today?","url":"https://prometheus-maker.github.io/wash-day/"},{"@type":"ListItem","position":5,"name":"Screenshot Renamer","url":"https://prometheus-maker.github.io/screenshot-renamer/"},{"@type":"ListItem","position":6,"name":"Photo Date Renamer","url":"https://prometheus-maker.github.io/photo-date-renamer/"},{"@type":"ListItem","position":7,"name":"Photo Location Remover","url":"https://prometheus-maker.github.io/photo-location-remover/"},{"@type":"ListItem","position":8,"name":"Meeting exit line","url":"https://prometheus-maker.github.io/meeting-exit/"},{"@type":"ListItem","position":9,"name":"Reader board","url":"https://prometheus-maker.github.io/reader-board/"}]}}</script>
 <style>
 @font-face{font-family:"Bricolage Grotesque";src:url("fonts/Bricolage.ttf") format("truetype");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
 @font-face{font-family:"Figtree";src:url("fonts/Figtree.ttf") format("truetype");font-weight:300 900;font-display:swap}
@@ -155,24 +155,38 @@ h1{font-size:clamp(34px,4.6vw,54px);line-height:1.04;letter-spacing:-.03em;margi
     <div class="find">
       <label for="q">Find a tool</label>
       <div class="qbox">
-        <input id="q" type="search" placeholder="iCal, wedding, screenshot, photo, weather…" autocomplete="off" spellcheck="false">
+        <input id="q" type="search" placeholder="Wix blog, iCal, wedding, screenshot, photo…" autocomplete="off" spellcheck="false">
         <button type="button" id="clear" hidden>Clear</button>
       </div>
-      <p class="count" id="count" aria-live="polite">8 tools</p>
+      <p class="count" id="count" aria-live="polite">9 tools</p>
     </div>
   </div>
   <figure class="shot">
-    <a class="frame" href="https://prometheus-maker.github.io/airbnb-ical-viewer/" aria-label="Open the Airbnb iCal viewer">
-      <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">prometheus-maker.github.io/airbnb-ical-viewer/</span></div>
-      <img src="img/feature-airbnb-ical-viewer.jpg" width="1280" height="800" alt="Airbnb iCal viewer with sample files loaded, a December 2026 calendar and a double-booking warning">
+    <a class="frame" href="https://prometheus-maker.github.io/wix-blog-export/" aria-label="Open the Wix blog export converter">
+      <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">prometheus-maker.github.io/wix-blog-export/</span></div>
+      <img src="img/feature-wix-blog-export.jpg" width="1280" height="800" alt="Wix blog export converter with a sample feed loaded: 20 posts, 14 excerpts cut off, and WordPress WXR, Markdown ZIP and CSV download buttons">
     </a>
-    <figcaption><b>Newest: Airbnb iCal viewer</b> <a href="https://prometheus-maker.github.io/airbnb-ical-viewer/">Open the checker</a></figcaption>
+    <figcaption><b>Newest: Wix blog export converter</b> <a href="https://prometheus-maker.github.io/wix-blog-export/">Open the converter</a></figcaption>
   </figure>
 </section>
 
 <section id="tools" aria-labelledby="allH">
   <div class="sechead"><h2 id="allH">All tools</h2><span class="how">Type in the box above to filter the list.</span></div>
   <div class="cards" id="cards">
+
+    <article class="card" data-slug="wix-blog-export" data-kw="wix blog export rss feed wordpress wxr markdown csv convert blog-feed.xml migration backup">
+      <a class="thumb" href="https://prometheus-maker.github.io/wix-blog-export/" tabindex="-1" aria-hidden="true"><img src="img/wix-blog-export.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <div class="body">
+        <div class="head"><h3><a href="https://prometheus-maker.github.io/wix-blog-export/">Wix blog export converter</a></h3><span class="tag">Wix</span></div>
+        <p class="sum">Drop a Wix blog RSS feed to get a WordPress WXR file, a Markdown ZIP or CSV, and see what the 20-post feed leaves out.</p>
+        <div class="act"><a class="open" href="https://prometheus-maker.github.io/wix-blog-export/" data-goatcounter-click="tools-open-wix-blog-export">Convert a Wix blog feed</a></div>
+        <div class="app">
+          <span class="appk">Wix app</span>
+          <a class="appcta" href="https://www.wix.com/app-market/prometheus-blog-backup-export?utm_source=prometheus-tools&amp;utm_medium=wix-blog-export&amp;utm_campaign=tool-cta" target="_blank" rel="noopener" data-goatcounter-click="tools-cta-wix-blog-export">Blog Backup: Blog Export</a>
+          <span class="appnote">Every post, draft and image in one ZIP, from inside Wix.</span>
+        </div>
+      </div>
+    </article>
 
     <article class="card" data-slug="airbnb-ical-viewer" data-kw="airbnb ical ics calendar vrbo booking.com rental csv excel double booking availability">
       <a class="thumb" href="https://prometheus-maker.github.io/airbnb-ical-viewer/" tabindex="-1" aria-hidden="true"><img src="img/airbnb-ical-viewer.jpg" alt="" width="800" height="450" loading="lazy"></a>
@@ -262,7 +276,7 @@ h1{font-size:clamp(34px,4.6vw,54px);line-height:1.04;letter-spacing:-.03em;margi
     </article>
 
   </div>
-  <p class="empty" id="empty" hidden>No tool matches "<span id="term"></span>". <button type="button" id="reset">Show all 8 tools</button></p>
+  <p class="empty" id="empty" hidden>No tool matches "<span id="term"></span>". <button type="button" id="reset">Show all 9 tools</button></p>
 </section>
 
 <section class="more" aria-labelledby="moreH">
