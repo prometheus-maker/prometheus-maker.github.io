@@ -1,0 +1,3 @@
+Bricolage.ttf: Bricolage Grotesque, Google Fonts (github.com/google/fonts/ofl/bricolagegrotesque), SIL Open Font License 1.1
+Figtree.ttf: Figtree, Google Fonts (github.com/google/fonts/ofl/figtree), SIL Open Font License 1.1
+Copied from ~/prometheus/tools/slide/fonts on 2026-12-27.

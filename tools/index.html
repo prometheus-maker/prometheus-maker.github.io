@@ -1,0 +1,309 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free web tools: iCal checker, photo tools, seat finder</title>
+<meta name="description" content="Free browser tools: Airbnb iCal checker, screenshot and photo renamers, GPS remover, wedding seat QR, car-wash weather, meeting exit line and a Python reader board.">
+<link rel="canonical" href="https://prometheus-maker.github.io/tools/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prometheus-maker.github.io/tools/">
+<meta property="og:title" content="Free web tools that each do one job">
+<meta property="og:description" content="Airbnb iCal checker, screenshot and photo renamers, GPS remover, wedding seat QR code, car-wash forecast, meeting exit line and a Python reader benchmark.">
+<meta property="og:image" content="https://prometheus-maker.github.io/tools/img/og-tools.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<script data-goatcounter="https://prometheus-maker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Free web tools","url":"https://prometheus-maker.github.io/tools/","description":"Eight free web tools that run in your browser.","mainEntity":{"@type":"ItemList","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"name":"Airbnb iCal viewer","url":"https://prometheus-maker.github.io/airbnb-ical-viewer/"},{"@type":"ListItem","position":2,"name":"Wedding seat finder","url":"https://prometheus-maker.github.io/seat-finder/"},{"@type":"ListItem","position":3,"name":"Should I wash my car today?","url":"https://prometheus-maker.github.io/wash-day/"},{"@type":"ListItem","position":4,"name":"Screenshot Renamer","url":"https://prometheus-maker.github.io/screenshot-renamer/"},{"@type":"ListItem","position":5,"name":"Photo Date Renamer","url":"https://prometheus-maker.github.io/photo-date-renamer/"},{"@type":"ListItem","position":6,"name":"Photo Location Remover","url":"https://prometheus-maker.github.io/photo-location-remover/"},{"@type":"ListItem","position":7,"name":"Meeting exit line","url":"https://prometheus-maker.github.io/meeting-exit/"},{"@type":"ListItem","position":8,"name":"Reader board","url":"https://prometheus-maker.github.io/reader-board/"}]}}</script>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("fonts/Bricolage.ttf") format("truetype");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Figtree";src:url("fonts/Figtree.ttf") format("truetype");font-weight:300 900;font-display:swap}
+:root{
+  color-scheme:dark light;
+  --bg:#0B0B0F;--raised:#14141A;--raised2:#1C1C24;--line:#2A2A35;--fg:#F3F1EE;--mut:#A19DA6;
+  --acc:#FF8A3D;--acc-fg:#1A0D05;--acc-soft:rgba(255,138,61,.10);
+}
+@media (prefers-color-scheme:light){
+  :root{--bg:#FFFFFF;--raised:#F6F7F9;--raised2:#ECEEF2;--line:#E3E5E8;--fg:#17161A;--mut:#5E5A63;
+    --acc:#C2410C;--acc-fg:#FFFFFF;--acc-soft:rgba(194,65,12,.08)}
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,sans-serif}
+a{color:var(--acc)}
+img{max-width:100%}
+[hidden]{display:none!important}
+.skip{position:absolute;left:-999px;top:8px;background:var(--acc);color:var(--acc-fg);padding:10px 14px;border-radius:10px;font-weight:700;z-index:10}
+.skip:focus{left:12px}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.top{border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;gap:12px 22px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--fg);text-decoration:none;font:750 16.5px "Bricolage Grotesque",Figtree,sans-serif}
+.brand img{border-radius:7px;display:block}
+.topnav{margin-left:auto;display:flex;align-items:center;gap:4px 20px;font-size:15px;flex-wrap:wrap}
+.topnav a{color:var(--mut);text-decoration:none;padding:8px 0;min-height:44px;display:inline-flex;align-items:center}
+.topnav a:hover{color:var(--fg)}
+.topnav a[aria-current]{color:var(--fg);font-weight:650}
+
+.hero{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:44px;align-items:center;padding:46px 0 38px}
+.hero>*{min-width:0}
+h1{font-size:clamp(34px,4.6vw,54px);line-height:1.04;letter-spacing:-.03em;margin:0 0 14px;font-weight:750;text-wrap:balance}
+.lede{color:var(--mut);font-size:18px;line-height:1.5;margin:0 0 24px;max-width:44ch}
+.find{max-width:430px}
+.find label{display:block;font-size:14px;font-weight:650;color:var(--mut);margin-bottom:6px}
+.qbox{display:flex;gap:8px}
+.qbox input{flex:1;min-width:0;height:48px;border-radius:10px;border:1px solid var(--line);background:var(--raised);color:var(--fg);font:16px Figtree,system-ui,sans-serif;padding:0 14px;appearance:none}
+.qbox input::placeholder{color:var(--mut);opacity:.85}
+.qbox input::-webkit-search-cancel-button{display:none}
+.qbox input:focus-visible{border-color:var(--acc);outline:2px solid var(--acc);outline-offset:2px}
+.qbox button{min-height:48px;padding:0 14px;border-radius:10px;border:1px solid var(--line);background:var(--raised);color:var(--fg);font:600 14px Figtree,system-ui,sans-serif;cursor:pointer}
+.qbox button:hover{border-color:var(--acc)}
+.count{font-size:14px;color:var(--mut);margin:8px 0 0;font-variant-numeric:tabular-nums}
+
+.shot{margin:0}
+.frame{display:block;background:var(--raised);border:1px solid var(--line);border-radius:20px;overflow:hidden;text-decoration:none;transition:border-color .15s}
+.frame:hover{border-color:var(--acc)}
+.frame .bar{display:flex;min-width:0;align-items:center;gap:10px;padding:10px 14px;border-bottom:1px solid var(--line)}
+.dots{display:inline-flex;gap:6px;flex:none}
+.dots i{width:9px;height:9px;border-radius:50%;background:var(--line);display:block}
+.frame .url{font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;color:var(--mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.frame img{display:block;width:100%;height:auto;aspect-ratio:1280/800;object-fit:cover;object-position:top}
+.shot figcaption{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;justify-content:space-between;margin-top:10px;font-size:14px;color:var(--mut)}
+.shot figcaption b{color:var(--fg);font-weight:650}
+.shot figcaption a{display:inline-flex;align-items:center;min-height:44px;font-weight:650;text-decoration:none}
+.shot figcaption a:hover{text-decoration:underline}
+
+.sechead{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:8px 0 18px;border-top:1px solid var(--line);padding-top:34px}
+.sechead h2{margin:0;font-size:26px;letter-spacing:-.02em;font-weight:700}
+.how{color:var(--mut);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.card{display:flex;flex-direction:column;background:var(--raised);border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:border-color .15s}
+.card:hover{border-color:var(--acc)}
+.thumb{display:block;background:var(--raised2);border-bottom:1px solid var(--line)}
+.thumb img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:top}
+.card .body{display:flex;flex-direction:column;gap:8px;padding:16px 18px 18px;flex:1}
+.head{display:flex;align-items:baseline;gap:10px;justify-content:space-between}
+.head h3{margin:0;font-size:19px;line-height:1.25;letter-spacing:-.01em;font-weight:700}
+.head h3 a{color:var(--fg);text-decoration:none}
+.head h3 a:hover{color:var(--acc)}
+.tag{flex:none;font-size:12px;font-weight:600;padding:3px 9px;border-radius:99px;background:var(--raised2);color:var(--mut)}
+.sum{margin:0;color:var(--mut);font-size:15px;line-height:1.5}
+.act{padding-top:8px}
+.open{display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:650;font-size:15px;text-decoration:none;color:var(--fg)}
+.open:hover{color:var(--acc)}
+.open::after{content:"↗";margin-left:5px;font-weight:600}
+.appcta::after{content:"→";margin-left:5px;font-weight:650}
+.shot figcaption a::after{content:"→";margin-left:5px}
+.btn::after{content:"→";margin-left:6px}
+.app{display:flex;flex-direction:column;gap:2px;margin-top:2px;padding-top:12px;border-top:1px solid var(--line);font-size:14px}
+.appk{color:var(--mut);font-size:12.5px;font-weight:600}
+.appcta{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;color:var(--acc);font-weight:650;text-decoration:none;padding:4px 0}
+.appcta:hover{text-decoration:underline}
+.appnote{color:var(--mut);font-size:13.5px;line-height:1.45}
+.empty{margin:24px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:var(--raised);color:var(--mut);font-size:15px}
+.empty button{background:none;border:0;color:var(--acc);font:650 15px Figtree,system-ui,sans-serif;cursor:pointer;text-decoration:underline;min-height:44px;padding:0 4px}
+
+.more{margin-top:56px;padding:26px 28px;border:1px solid var(--line);border-radius:20px;background:var(--raised);display:flex;gap:18px 28px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.more h2{margin:0 0 4px;font-size:22px;letter-spacing:-.015em;font-weight:700}
+.more p{margin:0;color:var(--mut);font-size:15px;line-height:1.5;max-width:52ch}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:10px;background:var(--acc);color:var(--acc-fg);font-weight:650;text-decoration:none;white-space:nowrap}
+.btn:hover{filter:brightness(1.07);color:var(--acc-fg)}
+.ft{margin-top:48px;border-top:1px solid var(--line);padding:20px 0 36px;color:var(--mut);font-size:14px}
+.ft .wrap{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+.ft a{color:var(--mut)}
+.ft a:hover{color:var(--fg)}
+
+@media (max-width:900px){
+  .hero{grid-template-columns:1fr;gap:28px;padding:30px 0 26px}
+  .lede{max-width:52ch}
+}
+@media (max-width:680px){
+  .wrap{padding:0 18px}
+  .cards{grid-template-columns:1fr;gap:16px}
+  .topnav{gap:4px 14px;font-size:14px}
+  .topnav a:not(.keep){display:none}
+  h1{font-size:clamp(32px,9vw,40px)}
+  .more{padding:22px 20px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<noscript><style>.find,.how{display:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#tools">Skip to the tools</a>
+<header class="top">
+  <div class="wrap topbar">
+    <a class="brand" href="../"><img src="../mark.svg" alt="" width="26" height="26"> Prometheus</a>
+    <nav class="topnav" aria-label="Site">
+      <a href="../#notes">Notes</a>
+      <a href="../reader-board/">Reader board</a>
+      <a class="keep" href="../wix/">Wix apps</a>
+      <a class="keep" href="./" aria-current="page">Tools</a>
+      <a href="../about.html">About</a>
+      <a href="https://github.com/prometheus-maker" target="_blank" rel="noopener">GitHub</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+<section class="hero">
+  <div class="intro">
+    <h1>Free web tools that each do one job.</h1>
+    <p class="lede">They run in your browser, with no account and nothing to install. Where we make a Wix app that covers the same ground, it is listed under the tool.</p>
+    <div class="find">
+      <label for="q">Find a tool</label>
+      <div class="qbox">
+        <input id="q" type="search" placeholder="iCal, wedding, screenshot, photo, weather…" autocomplete="off" spellcheck="false">
+        <button type="button" id="clear" hidden>Clear</button>
+      </div>
+      <p class="count" id="count" aria-live="polite">8 tools</p>
+    </div>
+  </div>
+  <figure class="shot">
+    <a class="frame" href="https://prometheus-maker.github.io/airbnb-ical-viewer/" aria-label="Open the Airbnb iCal viewer">
+      <div class="bar"><span class="dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="url">prometheus-maker.github.io/airbnb-ical-viewer/</span></div>
+      <img src="img/feature-airbnb-ical-viewer.jpg" width="1280" height="800" alt="Airbnb iCal viewer with sample files loaded, a December 2026 calendar and a double-booking warning">
+    </a>
+    <figcaption><b>Newest: Airbnb iCal viewer</b> <a href="https://prometheus-maker.github.io/airbnb-ical-viewer/">Open the checker</a></figcaption>
+  </figure>
+</section>
+
+<section id="tools" aria-labelledby="allH">
+  <div class="sechead"><h2 id="allH">All tools</h2><span class="how">Type in the box above to filter the list.</span></div>
+  <div class="cards" id="cards">
+
+    <article class="card" data-slug="airbnb-ical-viewer" data-kw="airbnb ical ics calendar vrbo booking.com rental csv excel double booking availability">
+      <a class="thumb" href="https://prometheus-maker.github.io/airbnb-ical-viewer/" tabindex="-1" aria-hidden="true"><img src="img/airbnb-ical-viewer.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <div class="body">
+        <div class="head"><h3><a href="https://prometheus-maker.github.io/airbnb-ical-viewer/">Airbnb iCal viewer</a></h3><span class="tag">iCal</span></div>
+        <p class="sum">Drop Airbnb, Vrbo or Booking.com .ics files to see booked nights and catch nights booked on two channels.</p>
+        <div class="act"><a class="open" href="https://prometheus-maker.github.io/airbnb-ical-viewer/" data-goatcounter-click="tools-open-airbnb-ical-viewer">Check an iCal file</a></div>
+        <div class="app">
+          <span class="appk">Wix app</span>
+          <a class="appcta" href="https://www.wix.com/app-market/prometheus-availability-calendar-ical?utm_source=prometheus-tools&amp;utm_medium=airbnb-ical-viewer&amp;utm_campaign=tool-cta" target="_blank" rel="noopener" data-goatcounter-click="tools-cta-airbnb-ical-viewer">Availability Calendar: iCal</a>
+          <span class="appnote">Booked and free nights on your Wix rental site.</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-slug="seat-finder" data-kw="wedding seat finder seating chart qr code guests table entrance reception">
+      <a class="thumb" href="https://prometheus-maker.github.io/seat-finder/" tabindex="-1" aria-hidden="true"><img src="img/seat-finder.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <div class="body">
+        <div class="head"><h3><a href="https://prometheus-maker.github.io/seat-finder/">Wedding seat finder</a></h3><span class="tag">Wedding</span></div>
+        <p class="sum">Paste the seating chart and print one QR code; guests scan it and see their table.</p>
+        <div class="act"><a class="open" href="https://prometheus-maker.github.io/seat-finder/" data-goatcounter-click="tools-open-seat-finder">Make a seat QR</a></div>
+        <div class="app">
+          <span class="appk">Wix app</span>
+          <a class="appcta" href="https://www.wix.com/app-market/prometheus-floor-plan-venue-map?utm_source=prometheus-tools&amp;utm_medium=seat-finder&amp;utm_campaign=tool-cta" target="_blank" rel="noopener" data-goatcounter-click="tools-cta-seat-finder">Floor Plan: Venue Map</a>
+          <span class="appnote">Your venue as a clickable floor plan on a Wix site.</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-slug="wash-day" data-kw="wash car rain weather forecast town forecast days">
+      <a class="thumb" href="https://prometheus-maker.github.io/wash-day/" tabindex="-1" aria-hidden="true"><img src="img/wash-day.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <div class="body">
+        <div class="head"><h3><a href="https://prometheus-maker.github.io/wash-day/">Should I wash my car today?</a></h3><span class="tag">Weather</span></div>
+        <p class="sum">One answer from the next three days of rain forecast for your town.</p>
+        <div class="act"><a class="open" href="https://prometheus-maker.github.io/wash-day/" data-goatcounter-click="tools-open-wash-day">Check the forecast</a></div>
+        <div class="app">
+          <span class="appk">Wix app</span>
+          <a class="appcta" href="https://www.wix.com/app-market/prometheus-skyday-weather-forecast?utm_source=prometheus-tools&amp;utm_medium=wash-day&amp;utm_campaign=tool-cta" target="_blank" rel="noopener" data-goatcounter-click="tools-cta-wash-day">Skyday</a>
+          <span class="appnote">Weather forecast on Wix event pages and a weather widget for Wix sites.</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card" data-slug="screenshot-renamer" data-kw="screenshot renamer ocr text filename image zip">
+      <a class="thumb" href="https://prometheus-maker.github.io/screenshot-renamer/" tabindex="-1" aria-hidden="true"><img src="img/screenshot-renamer.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <div class="body">
+        <div class="head"><h3><a href="https://prometheus-maker.github.io/screenshot-renamer/">Screenshot Renamer</a></h3><span class="tag">OCR</span></div>
+        <p class="sum">Names screenshots after the text in them, not "Screenshot (2).png".</p>
+        <div class="act"><a class="open" href="https://prometheus-maker.github.io/screenshot-renamer/" data-goatcounter-click="tools-open-screenshot-renamer">Rename screenshots</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-slug="photo-date-renamer" data-kw="photo date renamer exif pictures camera batch sort">
+      <a class="thumb" href="https://prometheus-maker.github.io/photo-date-renamer/" tabindex="-1" aria-hidden="true"><img src="img/photo-date-renamer.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <div class="body">
+        <div class="head"><h3><a href="https://prometheus-maker.github.io/photo-date-renamer/">Photo Date Renamer</a></h3><span class="tag">Photos</span></div>
+        <p class="sum">Renames photos by the date they were taken, so every camera sorts in order.</p>
+        <div class="act"><a class="open" href="https://prometheus-maker.github.io/photo-date-renamer/" data-goatcounter-click="tools-open-photo-date-renamer">Rename photos by date</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-slug="photo-location-remover" data-kw="photo location gps exif privacy remove metadata map">
+      <a class="thumb" href="https://prometheus-maker.github.io/photo-location-remover/" tabindex="-1" aria-hidden="true"><img src="img/photo-location-remover.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <div class="body">
+        <div class="head"><h3><a href="https://prometheus-maker.github.io/photo-location-remover/">Photo Location Remover</a></h3><span class="tag">Photos</span></div>
+        <p class="sum">Shows the GPS spot hidden in a photo, then saves a clean copy without it.</p>
+        <div class="act"><a class="open" href="https://prometheus-maker.github.io/photo-location-remover/" data-goatcounter-click="tools-open-photo-location-remover">Strip photo location</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-slug="meeting-exit" data-kw="meeting exit zoom teams call excuse leave generator">
+      <a class="thumb" href="https://prometheus-maker.github.io/meeting-exit/" tabindex="-1" aria-hidden="true"><img src="img/meeting-exit.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <div class="body">
+        <div class="head"><h3><a href="https://prometheus-maker.github.io/meeting-exit/">Meeting exit line</a></h3><span class="tag">Meetings</span></div>
+        <p class="sum">One polite excuse to leave a Zoom or Teams call early: believable, funny or absurd.</p>
+        <div class="act"><a class="open" href="https://prometheus-maker.github.io/meeting-exit/" data-goatcounter-click="tools-open-meeting-exit">Write an exit line</a></div>
+      </div>
+    </article>
+
+    <article class="card" data-slug="reader-board" data-kw="reader board python library pdf word excel powerpoint images audio benchmark comparison">
+      <a class="thumb" href="https://prometheus-maker.github.io/reader-board/" tabindex="-1" aria-hidden="true"><img src="img/reader-board.jpg" alt="" width="800" height="450" loading="lazy"></a>
+      <div class="body">
+        <div class="head"><h3><a href="https://prometheus-maker.github.io/reader-board/">Reader board</a></h3><span class="tag">Python</span></div>
+        <p class="sum">Which Python library reads PDF, Word, Excel, PowerPoint, images and audio without breaking? 33 libraries, re-tested on every release.</p>
+        <div class="act"><a class="open" href="https://prometheus-maker.github.io/reader-board/" data-goatcounter-click="tools-open-reader-board">Open the board</a></div>
+      </div>
+    </article>
+
+  </div>
+  <p class="empty" id="empty" hidden>No tool matches "<span id="term"></span>". <button type="button" id="reset">Show all 8 tools</button></p>
+</section>
+
+<section class="more" aria-labelledby="moreH">
+  <div>
+    <h2 id="moreH">Do the job on your Wix site</h2>
+    <p>We make small Wix apps for vacation rentals, events, stores, bookings and memberships. Each one has a free plan.</p>
+  </div>
+  <a class="btn" href="../wix/">Browse the Wix apps</a>
+</section>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <span>Made by <a href="../about.html">Prometheus</a> · Prometheus apps are published by RiverHub d.o.o.</span>
+    <span><a href="../privacy.html">Privacy</a>: visits counted anonymously, no accounts</span>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var q=document.getElementById('q'), cards=Array.prototype.slice.call(document.querySelectorAll('.card')),
+      count=document.getElementById('count'), clear=document.getElementById('clear'),
+      empty=document.getElementById('empty'), term=document.getElementById('term'),
+      reset=document.getElementById('reset'), total=cards.length;
+  function norm(s){return s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  cards.forEach(function(c){c._hay=norm(c.dataset.slug+' '+c.dataset.kw+' '+c.textContent);});
+  function apply(){
+    var raw=q.value.trim(), toks=norm(raw).split(/\s+/).filter(Boolean), n=0;
+    cards.forEach(function(c){
+      var ok=toks.every(function(t){return c._hay.indexOf(t)!==-1;});
+      c.hidden=!ok; if(ok)n++;
+    });
+    count.textContent=toks.length?('Showing '+n+' of '+total+' tools'):(total+' tools');
+    clear.hidden=!raw;
+    if(n===0&&raw){empty.hidden=false;term.textContent=raw;}else{empty.hidden=true;}
+  }
+  q.addEventListener('input',apply);
+  clear.addEventListener('click',function(){q.value='';apply();q.focus();});
+  reset.addEventListener('click',function(){q.value='';apply();q.focus();});
+  apply();
+})();
+</script>
+</body>
+</html>
