@@ -1,23 +1,23 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Export the register to CSV and import a spreadsheet</title>
-<meta name="description" content="Download the rows as assets.csv, and on Premium paste or upload a CSV of assets with a header row.">
+<meta name="description" content="Download the rows as a CSV file, and on Premium paste a whole spreadsheet with a header row.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
 <p class="mut"><a href="./">All Equipment Log guides</a> · <a href="../support.html">Support</a></p>
 <h1>Export the register to CSV and import a spreadsheet</h1>
-<p>The toolbar above the table has two CSV buttons: <b>Export CSV</b> downloads the register, and <b>Import CSV</b> opens the import card. Import is a Premium feature; on the free plan the import card shows the upgrade panel instead.</p>
+<p>The toolbar above the table has two CSV buttons: <b>Export CSV</b> downloads the register, and <b>Import CSV</b> opens the import card. The export is free. Import is a Premium feature; on the free plan the import card shows <b>Get Premium</b> instead.</p>
 <h2>Export CSV</h2>
-<p>Press <b>Export CSV</b> and your browser downloads <b>assets.csv</b>. It holds the rows you are looking at, so filter or search first if you want a subset. Every field is quoted, with a header row in this order:</p>
-<p><b>Name, Category, Serial, Location, Status, Purchase date, Price, Currency, Supplier, Warranty end, Notes</b></p>
-<p>Dates are written as YYYY-MM-DD. Open the file in any spreadsheet app.</p>
+<p>Press <b>Export CSV</b> and your browser downloads a file named <b>equipment-</b> and the day, for example <b>equipment-2027-01-15.csv</b>. It holds the rows you are looking at, so filter or search first if you want a subset. The first row names the columns, in the language you use Wix in and in this order:</p>
+<p><b>Name, Category, Serial number, Location, Status, Purchase date, Purchase price, Currency, Supplier, Warranty ends, Notes, Next service due</b></p>
+<p>Dates are written as year-month-day, like 2027-05-31. The file does not hold the service history. Open it in any spreadsheet app.</p>
 <h2>Import CSV (Premium)</h2>
-<p>Press <b>Import CSV</b>, paste the rows into the box (or copy them from your spreadsheet with the header row on the first line), then press <b>Import</b>. The first row must be a header with a <b>Name</b> column. The other columns are matched by name; these names work too:</p>
-<ul><li>Name, Asset, Asset name</li><li>Serial, Serial number</li><li>Purchase date, Purchased</li><li>Price, Purchase price, Cost</li><li>Supplier, Vendor, Shop</li><li>Warranty end, Warranty, Warranty until</li><li>Notes, Note</li></ul>
-<p>Only Name is required on each row. Category defaults to Equipment and Status to In use when the value is blank or not recognised. Currency defaults to USD when blank. Dates must be YYYY-MM-DD.</p>
+<p>Press <b>Import CSV</b>, copy the cells in Excel or Google Sheets, or open the CSV file as text, and paste everything into the box with the header row on the first line. Then press <b>Import</b>. The first row must be a header with a <b>Name</b> column. The other columns are matched by name; these names work too:</p>
+<ul><li>Name, Asset, Asset name, Item</li><li>Serial number, Serial, Serial no</li><li>Purchase date, Purchased</li><li>Purchase price, Price, Cost</li><li>Supplier, Vendor, Shop</li><li>Warranty ends, Warranty end, Warranty, Warranty until</li><li>Notes, Note</li></ul>
+<p>Only Name is required on each row. A blank category becomes Equipment, and one the app does not know becomes Other. A blank status becomes In use, and one the app does not know stops the import. A blank currency takes the one of your newest asset, or USD. Write dates as year-month-day, like 2027-05-31; 31.05.2027 works too. Columns the app does not know are left out and named. Due dates are not imported: log them in the service history of each asset.</p>
 <h2>When an import stops</h2>
-<p>The app checks every row before saving any. If a row has a problem, nothing is imported and the message names how many problems were found and the first few with their row numbers. Fix those rows and press Import again.</p>
-<p>If the file holds more assets than the free plan has room for, the app names the count and asks you to upgrade before importing them all. On Premium there is no cap. A successful import reports <i>Imported N assets</i> and clears the box.</p>
+<p>The app checks every row before saving any. If a row has a problem, nothing is imported and the message names the first few lines to correct, with the reason. Fix those lines and press Import again.</p>
+<p>Assets that are already in the register are left out, so you can press Import again if Wix stopped answering halfway. A successful import says how many items were imported and clears the box.</p>
 <p>More detail: <a href="premium.html">what Premium adds</a>.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
