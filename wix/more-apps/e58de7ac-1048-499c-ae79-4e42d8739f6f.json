@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T08:42:52Z",
+ "apps": [
+  {
+   "id": "961e8070-ef81-4318-a44d-cbf0a2d44717",
+   "name": "Learner Portal",
+   "line": "See each learner's progress in every program",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_012f6bd8c6cb4ff28a55f1760ad8c029~mv2.png"
+  },
+  {
+   "id": "96c68eb0-50b8-48b3-92ec-f3ff3997b14d",
+   "name": "Certificates",
+   "line": "Course completion & attendance certificates",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ee154fd260c34bff9ace87f4166d1bf7~mv2.png"
+  },
+  {
+   "id": "3cfcc225-6d07-4804-bc6e-902fd7e79a51",
+   "name": "CSV Quiz Import",
+   "line": "Turn a spreadsheet into a course with quizzes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4349709b26344f3eb0a06efc111cd9fd~mv2.png"
+  },
+  {
+   "id": "e6b35e4f-27a5-4157-a1c9-1153df8c9ff6",
+   "name": "SCORM Course Player",
+   "line": "Host small SCORM courses and save every score",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_88fe8928849d49cb9fccfe8386b762bf~mv2.png"
+  },
+  {
+   "id": "d82d2c6b-4af1-4331-b0f9-9b1e65b1ee88",
+   "name": "Program Roster",
+   "line": "Add a whole class from one CSV, no typing",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_edc6518248aa4d26a7dbc880b7fa2920~mv2.png"
+  }
+ ]
+}
