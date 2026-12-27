@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T09:44:25Z",
+ "apps": [
+  {
+   "id": "2c084656-0031-4441-a730-3692e078b66d",
+   "name": "Member Directory for Clubs",
+   "line": "Searchable club member directory with profiles",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4af713f35d9d42369d0549410cfd524b~mv2.png"
+  },
+  {
+   "id": "29e56d03-4f98-4481-88c9-07c5cc5050c7",
+   "name": "Membership Card",
+   "line": "Digital membership card with a QR code",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0258220aa9954f9eb257d59b1e5e80be~mv2.png"
+  },
+  {
+   "id": "5ed585b4-cbb1-4c85-a5e3-96a2e0e810e2",
+   "name": "Roll Call",
+   "line": "An attendance list showing who has paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_6be650f6dbad4c7992613e783790881b~mv2.png"
+  },
+  {
+   "id": "d562d0c0-d85b-4040-88e4-d00984c79574",
+   "name": "Member Reports",
+   "line": "See who's active, who lapsed, who never paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_45d7ea90dad848299080c6c1588b2005~mv2.png"
+  },
+  {
+   "id": "8d635573-2c21-44db-b236-a41c7801c21f",
+   "name": "Club Membership",
+   "line": "See who renewed and who is due this club year",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7b7e020af88e4db1b7fd41c4b9090e9d~mv2.png"
+  },
+  {
+   "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
+   "name": "Weekly Timetable",
+   "line": "Your weekly classes as a timetable on any page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_af25c83af07f41148b0cc784c822ae3e~mv2.png"
+  }
+ ]
+}
