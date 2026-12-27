@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-27T08:36:52Z",
+ "apps": [
+  {
+   "id": "044bad33-7339-4deb-9e40-165c5b38864c",
+   "name": "Volunteer Shifts",
+   "line": "Fill Giving Tuesday shifts without group chat",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3d50b6f52d934cdd834b17e831f57268~mv2.png"
+  },
+  {
+   "id": "b7c403b7-1960-4d06-b588-a66a91b5d62a",
+   "name": "Sponsor Wall",
+   "line": "Sponsor logos by tier, ready for Giving Tuesday",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d00be167f3d84a4cbd868f0dee05ccc6~mv2.png"
+  },
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "acc7d90e-80ac-4cbc-8cc5-1bb4b5d69585",
+   "name": "Floor Plan",
+   "line": "Your venue as a clickable floor plan",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_e0838ab44db940af986d049d677c7210~mv2.png"
+  },
+  {
+   "id": "bdc6a6e3-a88c-4138-8e32-48b33ab26b3e",
+   "name": "Event Add-ons",
+   "line": "Sell meals, parking and merch with tickets",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0ce7ade783174bb5b62d4d8d39aec734~mv2.png"
+  },
+  {
+   "id": "10ba7263-2d1a-4c1f-a961-c6bd353bd227",
+   "name": "Raisemeter",
+   "line": "Fundraising thermometer and donation goal bar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_66f17b38e0e2400494fdaddcc45101a8~mv2.png"
+  }
+ ]
+}
