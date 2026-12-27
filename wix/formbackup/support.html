@@ -5,29 +5,39 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Support: Form Backup: Submission Export</h1>
-<p>Developer: Prometheus</p>
-<p>Contact: prometheus.maker@proton.me</p>
-<p>Write to the address above for any problem with the Form Backup: Submission Export app. Say which site and which form, and what you expected and saw.</p>
+<p>Developer: Prometheus Contact: prometheus.maker@proton.me</p>
+<p>Write to the address above for any problem with the Form Backup: Submission Export app. Say which site it is, and what you expected and saw. Please do not send us a backup file: it holds what people wrote in your forms.</p>
 <h2>Common questions</h2>
+<h3>Can the app put a deleted submission back?</h3>
+<p>No. A backup is a copy to read and to work from. For 180 days after you delete a submission, Wix Forms can restore it from its own trash.</p>
+<h3>What does the app need?</h3>
+<p>A site with Wix Forms and at least one submission. Without them there is nothing to back up, and the page says so.</p>
+<h3>Which forms are covered?</h3>
+<p>All forms made with today&#x27;s Wix Forms. Forms made with the old Wix Forms are not: Wix does not hand their submissions to apps. Submissions that were never finished, or whose payment was cancelled, are left out too.</p>
+<h3>When is a copy made?</h3>
+<p>When you press &quot;Back up now&quot;. On Premium, opening the app&#x27;s page makes one too, at most once a week; it is marked &quot;Automatic&quot; in the history. While the page is closed, no copy is made, so open it now and then.</p>
 <h3>The page shows fewer submissions than my Forms table</h3>
-<p>The page counts the submissions the site&#x27;s service returns as confirmed. A submission that is still in draft, or one that was deleted, is not in the list. Press Back up now to read the current list again.</p>
-<h3>A backup says some submissions were not covered</h3>
-<p>That is the free plan&#x27;s limit: it backs up the 50 newest submissions. The message names how many older submissions were left out. Premium backs up every submission, from every form.</p>
-<h3>The weekly automatic copy did not run</h3>
-<p>Apps cannot run a timer. The automatic copy is taken the first time you open the page after seven days since the last automatic copy, so open the page once a week. Premium keeps 12 months of history.</p>
-<h3>The CSV has no file contents</h3>
-<p>Uploaded files are recorded by their file name only; the file&#x27;s bytes are never copied. Download the file itself from the Forms table when you need it.</p>
-<h3>My plan looks free after I paid</h3>
-<p>Open the app again; the plan is read each time the page loads. If it still shows free, write to the address above with your site name.</p>
-<h2>How-to guides</h2>
-<ul>
-<li><a href="help/setup.html">Set up Form Backup: Submission Export on your Wix site</a></li>
-<li><a href="help/take-a-backup.html">Take a backup of your form submissions</a></li>
-<li><a href="help/download-the-csv.html">Download a backup as a CSV file</a></li>
-<li><a href="help/changes-and-history.html">Backup history, the change list and the weekly copy</a></li>
-<li><a href="help/premium.html">What Premium adds to Form Backup: Submission Export</a></li>
-<li><a href="help/">All guides</a></li>
-</ul>
+<p>Forms made with the old Wix Forms and submissions that were never finished are not counted. On the free plan a backup holds your 50 newest submissions, and the page shows how many older ones are left out. On Premium it holds all of them, up to 25,000 per backup.</p>
+<h3>What is in the file?</h3>
+<p>One line per submission: the form, when it was sent on your own clock, and one column per question in the words of the form, then the order number and payment if there was one. The columns Created and Updated at the end are in UTC. If your spreadsheet shows everything in one column, import the file and choose the comma as separator.</p>
+<h3>Where are the photos and files people sent?</h3>
+<p>The backup holds their name and link, not the file. The link stops working when the file is deleted from your site, so save important files yourself.</p>
+<h3>Some cells begin with an apostrophe</h3>
+<p>Anybody can type into your forms. A text that starts with =, +, - or @ could run as a formula in a spreadsheet, and a number could lose its first zero. The apostrophe keeps them as they are.</p>
+<h3>Something is called missing. What does that mean?</h3>
+<p>The submission was in the backup before, and Wix no longer has it. The history names up to three; with more, press the line to see the others.</p>
+<h3>How long are backups kept?</h3>
+<p>On the free plan the two newest. On Premium 12 months, also when the plan ends.</p>
+<h3>Someone asked me to erase their answers</h3>
+<p>Delete their submission in Wix Forms, then each backup that holds it with &quot;Delete&quot; in the backup history, and the CSV files you downloaded. The app cannot take one person out of a backup.</p>
+<h3>A backup says &quot;Not complete&quot;</h3>
+<p>Wix did not hand over a part, or your site has more than 25,000 submissions. The line below says which. If a part was not handed over, make another backup a few minutes later.</p>
+<h3>The page says the app may not read my form submissions</h3>
+<p>Open Manage Apps in your Wix dashboard and update the app there, then open the page again.</p>
+<h3>I want to remove the app</h3>
+<p>Download the backups you want to keep and delete them in the backup history first. Then remove the app.</p>
+<h3>The plan looks free after I paid</h3>
+<p>Go back to the app&#x27;s browser tab or open the page again. When the plan cannot be read, a backup saves everything and removes nothing. If it still shows free after a few minutes, write to the address above.</p>
 <p class="mut">Form Backup: Submission Export: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>

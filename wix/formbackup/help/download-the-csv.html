@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Download a backup as a CSV file</title>
-<meta name="description" content="Press CSV on any kept backup and open the file in Excel or Google Sheets.">
+<meta name="description" content="Press Download CSV on any kept backup and open the file in Excel or Google Sheets.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
@@ -11,18 +11,18 @@
 <ol>
 <li>Open the app in your dashboard.</li>
 <li>Find the backup in <b>Backup history</b>.</li>
-<li>Press <b>CSV</b> on its row.</li>
-<li>The browser saves a file named <b>form-submissions-backup-YYYY-MM-DD-HHMM.csv</b>. The date and time in the name are UTC.</li>
+<li>Press <b>Download CSV</b> on its row.</li>
+<li>The browser saves a file named <b>form-submissions-backup-YYYY-MM-DD-HHMM.csv</b>. The date and time in the name are UTC. A backup that lacks a part has <b>not-complete</b> in the name.</li>
 </ol>
 <h2>What the file holds</h2>
-<p>The first column is <b>ID</b>, the submission id. After it comes every answer column that any submission in that backup carries, in the order they were first seen, plus the built-in fields Form, Form ID, Status, Created, Updated and Contact ID. Each row is one submission.</p>
-<p>Choices appear as their display names. Multi-choice answers are joined with <i>/</i> or a comma. A file upload answer appears as the file name. A value containing a comma, quote or line break is quoted the usual CSV way.</p>
+<p>The first column is <b>ID</b>, the submission id. After it come the form, its ID, the status and when it was sent, on the clock of your computer. Then one column per question, in the words of your form, and at the end the order number, amount and currency if there was a payment, Created and Updated in UTC, and the Contact ID. Each row is one submission.</p>
+<p>Choices appear in the words of the form, several joined with a comma. An uploaded file appears as its name and link; the link stops working when the file is deleted from your site. An apostrophe before a number or a sign such as = or + keeps a spreadsheet from changing it.</p>
 <h2>Open it</h2>
 <p>Open the file in Excel, Google Sheets or any spreadsheet program. Use the import step if your spreadsheet asks, and pick comma as the separator.</p>
 <h2>The CSV has fewer rows than my Forms table</h2>
 <p>On the Free plan a backup holds the 50 newest submissions. The backup row names how many older submissions were left out. Premium backs up every submission from every form.</p>
 <h2>If the download fails</h2>
-<p>A message says <i>That backup could not be read back</i>. Press CSV again. If it repeats, write to the support address with your site address and the date of the backup.</p>
+<p>A message on the page says what went wrong. Press <b>Download CSV</b> again. If it repeats, write to the support address with your site address and the date of the backup.</p>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
