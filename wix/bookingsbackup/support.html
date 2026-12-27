@@ -5,29 +5,37 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Support: Bookings Backup: Export All</h1>
-<p>Developer: Prometheus</p>
-<p>Contact: prometheus.maker@proton.me</p>
-<p>Write to the address above for any problem with the Bookings Backup: Export All app. Say which site it is, and what you expected and saw.</p>
+<p>Developer: Prometheus Contact: prometheus.maker@proton.me</p>
+<p>Write to the address above for any problem with the Bookings Backup: Export All app. Say which site it is, and what you expected and saw. Please do not send us a backup file: it holds your clients&#x27; names, e-mail addresses and phone numbers.</p>
 <h2>Common questions</h2>
-<h3>The page says it could not read my bookings</h3>
-<p>The app reads bookings with your signed-in session. Reload the dashboard page and try again. If the message stays, write to the address above with your site name and the time you tried.</p>
-<h3>How much does the free plan back up</h3>
-<p>The free plan covers the last 30 days of bookings and the next 10 upcoming sessions, and keeps the two most recent copies. The page shows how many bookings your site has and how many are outside that window before you take a copy.</p>
-<h3>What is in the ZIP</h3>
-<p>A bookings file with one row per booking (service, times, staff, status, payment status, client contacts) and, on Premium, a clients file with one row per client. Both are plain CSV that opens in any spreadsheet.</p>
-<h3>The automatic copy did not run</h3>
-<p>Apps cannot run a timer. The automatic copy is taken the first time you open the page after seven days, on Premium, and the page shows the time of the last copy.</p>
+<h3>Can the app put a deleted booking back?</h3>
+<p>No. A backup is a copy to keep and to look things up in. bookings.csv shows who booked what, when, with whom and where, so you can call the client or make the booking again by hand.</p>
+<h3>What does the app need?</h3>
+<p>A site with Wix Bookings and at least one booking. Without them there is nothing to back up, and the page says so.</p>
+<h3>The page says the app may not read my bookings</h3>
+<p>An older version of the app does not have that permission. Open Manage Apps in your Wix dashboard, update the app there and allow it to read bookings, then open the page again. Until then the app makes no backup.</p>
+<h3>When is a copy made?</h3>
+<p>When you press &quot;Back up now&quot;. On Premium, opening the app&#x27;s page makes one too, at most once a week; it is marked &quot;Automatic&quot; in the history. While the page is closed, no copy is made, so open it now and then.</p>
+<h3>Which bookings are in a backup?</h3>
+<p>On the free plan those of the last 30 days and the next 10, on Premium all of them, up to 25,000 per backup. Cancelled bookings are in it too. The page shows how many bookings the free plan leaves out.</p>
+<h3>What is in the ZIP?</h3>
+<p>bookings.csv and, on Premium, clients.csv, for Excel, Google Sheets or any other spreadsheet. manifest.csv counts the records, and README.txt says in your language what the backup holds and what it lacks. If your spreadsheet shows everything in one column, import the file and choose the comma as separator. &quot;Start&quot; and &quot;End&quot; are in UTC; &quot;Local start&quot; and &quot;Local end&quot; are in the time zone of the booking.</p>
+<h3>What is not in it?</h3>
+<p>Answers clients gave in your booking form, card details and amounts. The file shows whether a booking is paid, not how much.</p>
+<h3>Something is called missing. What does that mean?</h3>
+<p>The booking was in the backup before, and Wix no longer has it. The history names up to three and counts the rest. A cancelled booking is not missing: it stays in the backup with the status &quot;CANCELED&quot; and counts as changed.</p>
+<h3>How long are backups kept?</h3>
+<p>On the free plan the two newest. On Premium 12 months, also when the plan ends.</p>
+<h3>A client asked me to erase their data</h3>
+<p>Delete each backup that holds them with &quot;Delete&quot; in the backup history, and the ZIP files you downloaded. The app cannot take one person out of a backup.</p>
+<h3>A backup says &quot;Not complete&quot;</h3>
+<p>Wix did not hand over a part, or your site has more than 25,000 bookings. The line below says which. If a part was not handed over, make another backup a few minutes later.</p>
+<h3>Some cells begin with an apostrophe</h3>
+<p>A text that starts with =, +, - or @ could run as a formula in a spreadsheet, and a phone number would lose its first zero. The apostrophe keeps it plain text.</p>
+<h3>I want to remove the app</h3>
+<p>Download the backups you want to keep and delete them in the backup history first. Then remove the app.</p>
 <h3>The plan looks free after I paid</h3>
-<p>Open the app again; the plan is read each time the dashboard page loads. If it still shows free, write to the address above with your site name.</p>
-<h2>How-to guides</h2>
-<ul>
-<li><a href="help/setup.html">Set up Bookings Backup: Export All on your Wix site</a></li>
-<li><a href="help/what-is-in-a-backup.html">What is in a Bookings Backup ZIP</a></li>
-<li><a href="help/what-the-free-plan-covers.html">What the Free plan backs up, and what it leaves out</a></li>
-<li><a href="help/weekly-automatic-backup.html">The weekly automatic backup and your backup history</a></li>
-<li><a href="help/premium.html">What Premium adds to Bookings Backup: Export All</a></li>
-<li><a href="help/">All guides</a></li>
-</ul>
+<p>Go back to the app&#x27;s browser tab or open the page again. When the plan cannot be read, a backup saves everything and removes nothing. If it still shows free after a few minutes, write to the address above.</p>
 <p class="mut">Bookings Backup: Export All: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
