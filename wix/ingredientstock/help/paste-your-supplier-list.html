@@ -17,15 +17,15 @@
 <li><b>Cost per unit</b></li>
 <li><b>Stock</b></li>
 <li><b>Reorder level</b></li>
-<li><b>Par level</b> (optional; leave it out and the app orders back to twice the reorder level)</li>
+<li><b>Restock up to</b> (optional; leave it out and the app orders back to twice the reorder level)</li>
 </ol>
-<p>A header row such as <i>name, unit, cost, stock, reorder level</i> is skipped. Tabs, commas and semicolons all work as separators, so a copy from Excel, Google Sheets or a CSV file can be pasted straight in. Quoted fields with a comma inside are kept together.</p>
+<p>A header row such as <i>name, unit, cost, stock, reorder level</i> is skipped. Tabs, commas and semicolons all work as separators, so a copy from Excel, Google Sheets or a CSV file can be pasted straight in. Quoted fields with a comma inside are kept together. Name, unit and cost are needed; the other columns may be left out.</p>
 <h2>Units and numbers</h2>
-<p>Units can be written in full or short: kg or kilo, g or grams, L or litre, ml, pcs, ea or piece, pack or box. Numbers may carry a currency symbol, a space or a decimal comma, so <i>$3.20</i> and <i>3,20</i> both read as 3.20.</p>
+<p>Units can be written in full or short: kg or kilo, g or grams, L or litre, ml, pcs, ea or piece, pack or box. Numbers may carry a currency symbol, a space or a decimal comma, so <i>$3.20</i> and <i>3,20</i> both read as 3.20. A number that can be read in two ways, such as <i>1,500</i>, is left out with the reason unless the rest of the list shows which way is meant.</p>
 <h2>Check what was skipped</h2>
-<p>Press <b>Import</b>. Any line that does not parse, for example one with an unknown unit or a missing cost, is reported back as skipped rather than guessed. Fix those lines and paste them again.</p>
+<p>Press <b>Import</b>. Any line that does not parse, for example one with an unknown unit or a missing cost, is left out rather than guessed. It stays in the box with the reason, so you can fix it and press <b>Import</b> again. An ingredient that is already in your list is left out too; change it there.</p>
 <h2>On the Free plan</h2>
-<p>The list still stops at 15 ingredients. If the paste would go past the limit, keep the first 15 and upgrade to add the rest. <a href="premium.html">What Premium adds</a>.</p>
+<p>The list still stops at 15 ingredients. If the paste goes past the limit, the first ones are taken until the list holds 15 and the rest stays in the box. <a href="premium.html">What Premium adds</a>.</p>
 <p>Next: <a href="low-stock-and-reorder-sheet.html">low stock and the reorder sheet</a>.</p>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
