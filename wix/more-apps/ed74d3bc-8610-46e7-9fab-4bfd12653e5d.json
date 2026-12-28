@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-28T17:24:25Z",
+ "apps": [
+  {
+   "id": "5397ea48-0770-4b82-aeab-478197923af3",
+   "name": "Warranty Registration & Claims",
+   "line": "Product registration, warranty cards and claims",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_72c862760c4e4b39a5c1d10aec83191d~mv2.png"
+  },
+  {
+   "id": "fe7b088d-464d-4ec7-90a6-b5272893fbb9",
+   "name": "Price Calculator",
+   "line": "Visitors pick services; the total updates live",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9b4cc56142bb4f269c447e43950e6188~mv2.png"
+  },
+  {
+   "id": "01e1fd94-ca05-4023-830b-bc51ac5cb73f",
+   "name": "Walk-in Queue",
+   "line": "Now serving board and live walk-in wait times",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7dacb3c8d14f4d75b3a6674ddada8af5~mv2.png"
+  },
+  {
+   "id": "5743407e-3166-44a9-8da5-11de4995e4f1",
+   "name": "Returns Portal",
+   "line": "Self-serve RMA returns, refunds and exchanges",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d0bb161ebaeb44758149b882d7b50a45~mv2.png"
+  },
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "8d44c7e5-6a5d-45dd-91c5-0b4c6f098cc6",
+   "name": "Deposit Ledger",
+   "line": "Hold, note damage and refund each rental deposit",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f95dd471f47549b7a71c8f91ab5e9ee4~mv2.png"
+  }
+ ]
+}
