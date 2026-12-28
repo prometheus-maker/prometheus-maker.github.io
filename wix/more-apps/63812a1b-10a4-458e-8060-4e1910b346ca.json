@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T09:54:39Z",
+ "updated": "2026-12-28T17:03:33Z",
  "apps": [
   {
    "id": "16c70096-3603-4bcb-919a-910219c63a52",
@@ -16,7 +16,7 @@
   },
   {
    "id": "117ca4ac-e5ae-4edd-ab2f-9f755c6ddcb8",
-   "name": "Blog RSS Feed",
+   "name": "RSS Feed",
    "line": "Full-text RSS feeds of your blog for newsletters",
    "icon": "https://static.wixstatic.com/media/a1a0a7_8c08c664e6ea4d82ab8d1dbfa3a885df~mv2.png"
   },

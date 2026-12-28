@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T07:33:25Z",
+ "updated": "2026-12-28T17:03:33Z",
  "apps": [
   {
    "id": "63812a1b-10a4-458e-8060-4e1910b346ca",
@@ -16,13 +16,13 @@
   },
   {
    "id": "117ca4ac-e5ae-4edd-ab2f-9f755c6ddcb8",
-   "name": "Blog RSS Feed",
+   "name": "RSS Feed",
    "line": "Full-text RSS feeds of your blog for newsletters",
    "icon": "https://static.wixstatic.com/media/a1a0a7_8c08c664e6ea4d82ab8d1dbfa3a885df~mv2.png"
   },
   {
    "id": "9d7b6ddb-ff06-450b-9998-2eafbf764b30",
-   "name": "Reviews Export",
+   "name": "Reviews Export CSV",
    "line": "Back up every product review as a CSV file",
    "icon": "https://static.wixstatic.com/media/a1a0a7_14662a33013d4f0eb78235d1facc1638~mv2.png"
   },

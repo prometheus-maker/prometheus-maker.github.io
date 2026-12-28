@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T19:07:08Z",
+ "updated": "2026-12-28T17:03:36Z",
  "apps": [
   {
    "id": "bbf6cda6-9ab5-4d7c-9460-3c0510e287da",
@@ -17,7 +17,7 @@
   {
    "id": "d2058d5d-79b3-4e76-98a4-584b1d102b00",
    "name": "Rental Income",
-   "line": "Yearly rental profit and loss, ready for tax",
+   "line": "Yearly rental profit and loss for each home",
    "icon": "https://static.wixstatic.com/media/a1a0a7_cf8f7e93ebec4f409ac5a07932afe963~mv2.png"
   },
   {

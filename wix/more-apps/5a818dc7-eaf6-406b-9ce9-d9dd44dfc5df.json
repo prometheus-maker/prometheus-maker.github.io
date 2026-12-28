@@ -1,10 +1,10 @@
 {
  "v": 1,
- "updated": "2026-12-27T07:18:28Z",
+ "updated": "2026-12-28T17:03:35Z",
  "apps": [
   {
    "id": "e30fd55d-ed00-4932-8c53-4649bd985422",
-   "name": "Flipwise",
+   "name": "Flip Cards",
    "line": "Flip cards, flash cards and flip boxes",
    "icon": "https://static.wixstatic.com/media/a1a0a7_44da2fdca4e84b33ae77c3c0801f4e1e~mv2.png"
   },
