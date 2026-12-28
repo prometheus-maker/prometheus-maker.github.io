@@ -7,14 +7,14 @@
 <p class="mut"><a href="./">All Repair Desk guides</a> · <a href="../support.html">Support</a></p>
 <h1>Add and edit a repair ticket</h1>
 <h2>Open a new ticket</h2>
-<p>Press <b>New ticket</b> at the top of the dashboard. The form opens with the next ticket number in its heading, for example "New ticket #1000". Numbers start at 1000 and each new ticket takes one above the highest number used before.</p>
+<p>Press <b>New ticket</b> at the top of the dashboard. The form opens with the next ticket number in its heading, for example "New ticket #1000". Numbers start at 1000 and each new ticket takes one above the highest number used before. The number of a deleted ticket is not used again.</p>
 <h2>The ticket fields</h2>
 <ul>
 <li><b>Customer</b>, <b>Phone</b>, <b>E-mail</b>: who brought the item in. Only the customer name is required.</li>
 <li><b>Item</b> and <b>Serial / IMEI</b>: the item name is required; the serial is optional.</li>
 <li><b>Promised date</b>: the day you promise the customer. It cannot be earlier than the intake date.</li>
 <li><b>Fault as the customer describes it</b>: required, in their words.</li>
-<li><b>Parts</b> and <b>Labour</b>: amounts in your site's default format. The <b>Estimated total</b> field fills in by itself as parts plus labour.</li>
+<li><b>Parts</b> and <b>Labour</b>: write them with a comma or a point, as you are used to; if a price can be read in two ways, the app asks. Type 0 for a free or warranty repair. A ticket keeps the currency your site used when its first price was typed. The <b>Estimated total</b> field fills in by itself as parts plus labour.</li>
 <li><b>Internal notes (never shown to the customer)</b>: your diagnosis and reminders.</li>
 <li><b>What the customer sees on the status page</b>: one line for the customer. This field shows on Premium. On the free plan the form notes that the status page is Premium and free tickets print the intake receipt.</li>
 </ul>
@@ -29,11 +29,11 @@
 <li>The promised date is before the intake date.</li>
 </ul>
 <h2>Save or cancel</h2>
-<p>Press <b>Save ticket</b>. A green banner says <b>Saved</b> with "The ticket is up to date." Press <b>Cancel</b> to close the form without saving.</p>
+<p>Press <b>Save ticket</b>. The page confirms that the ticket is saved. If a colleague changed the same field while you were typing, nothing is written over: press <b>Cancel</b> and open the ticket again to see the current version. Press <b>Cancel</b> to close the form without saving.</p>
 <h2>Find a ticket again</h2>
 <p>The search box above the list matches a ticket number, customer name, phone, item, serial or fault. The menu next to it filters the list: <b>Open tickets</b>, <b>All tickets</b>, or one status such as Intake, In progress, Waiting for parts, Ready, Collected or Cancelled.</p>
 <h2>Edit or delete a ticket</h2>
-<p>Press <b>Open</b> on a ticket row to load it into the form, change the fields and press <b>Save ticket</b>. Press <b>Delete</b> on the row to remove a ticket. The list is sorted newest first.</p>
+<p>Press <b>Open</b> on a ticket row to load it into the form, change the fields and press <b>Save ticket</b>. Press <b>Delete</b> on the row to remove a ticket. The app asks first, because a deleted ticket cannot be brought back and its status page stops working. <b>Export CSV</b> saves your tickets as a file. The list is sorted newest first.</p>
 <p>Next: <a href="move-through-statuses.html">move a ticket through the status pipeline</a>, <a href="intake-receipt.html">print the intake receipt</a>.</p>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
