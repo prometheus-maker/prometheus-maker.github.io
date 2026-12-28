@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-28T05:50:54Z",
+ "updated": "2026-12-28T11:18:33Z",
  "apps": [
   {
    "id": "a8dd90c9-8cc7-4cad-99d0-dfdb1a4cb320",
    "name": "Christmas Gift Guide",
-   "line": "Holiday gift guide for every sale season",
+   "line": "A gift guide from your store, sorted by price",
    "icon": "https://static.wixstatic.com/media/a1a0a7_3ca78827750f4845881418e238c02261~mv2.png"
   },
   {

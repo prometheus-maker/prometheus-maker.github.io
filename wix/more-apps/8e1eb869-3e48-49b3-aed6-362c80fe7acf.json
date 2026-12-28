@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-28T11:18:34Z",
+ "apps": [
+  {
+   "id": "9d7b6ddb-ff06-450b-9998-2eafbf764b30",
+   "name": "Reviews Export",
+   "line": "Back up every product review as a CSV file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_14662a33013d4f0eb78235d1facc1638~mv2.png"
+  },
+  {
+   "id": "e30fd55d-ed00-4932-8c53-4649bd985422",
+   "name": "Flipwise",
+   "line": "Flip cards, flash cards and flip boxes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_44da2fdca4e84b33ae77c3c0801f4e1e~mv2.png"
+  },
+  {
+   "id": "aca6fd17-6113-4c82-9377-ed042496b7ba",
+   "name": "Visitor Counter",
+   "line": "Show your visitor count on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9b1a11bbcfa846fabbfadc920ffd854f~mv2.png"
+  },
+  {
+   "id": "f6a243d8-335b-460b-aaef-8b8bc016b45b",
+   "name": "Memorial Wall",
+   "line": "Candles and memories for the people you miss",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_866c7a82a84645f096d68e80a2e73499~mv2.png"
+  },
+  {
+   "id": "cc81397c-ddf8-4b65-b008-bbd655b2840e",
+   "name": "Guest Posts",
+   "line": "Readers submit blog posts, you approve drafts",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f0918c25b8a44770b39e5a3c721b1a87~mv2.png"
+  }
+ ]
+}
