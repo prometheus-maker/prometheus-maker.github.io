@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wix products CSV to Shopify &amp; WooCommerce converter — free</title>
+<meta name="description" content="Turn a Wix Stores product export CSV into a Shopify product CSV or a WooCommerce product CSV in your browser: variants, sale prices, stock, SKUs, images and weights. Both Wix export layouts. Free, no sign-up.">
+<meta name="theme-color" content="#0B0B0F">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml">
+<link rel="canonical" href="https://prometheus-maker.github.io/tools/wix-products-to-shopify-woocommerce/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://prometheus-maker.github.io/tools/wix-products-to-shopify-woocommerce/">
+<meta property="og:title" content="Wix products CSV to Shopify &amp; WooCommerce converter — free">
+<meta property="og:description" content="Turn a Wix Stores product export CSV into a Shopify product CSV or a WooCommerce product CSV in your browser: variants, sale prices, stock, SKUs, images and weights. Both Wix export layouts. Free, no sign-up.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Wix products to Shopify & WooCommerce CSV converter", "url": "https://prometheus-maker.github.io/tools/wix-products-to-shopify-woocommerce/", "description": "Turn a Wix Stores product export CSV into a Shopify product CSV or a WooCommerce product CSV in your browser: variants, sale prices, stock, SKUs, images and weights. Both Wix export layouts. Free, no sign-up.", "applicationCategory": "BusinessApplication", "operatingSystem": "Any (runs in a web browser)", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "author": {"@type": "Person", "name": "Prometheus", "url": "https://prometheus-maker.github.io/about.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I export my products from Wix as a CSV?", "acceptedAnswer": {"@type": "Answer", "text": "In your Wix dashboard open Store Products, click More Actions, then Export and choose Export Products. Wix writes a CSV of your catalog (up to 5,000 rows per file; Wix says digital products are not included in the export). Current exports start with a handle column and use PRODUCT, VARIANT and MEDIA rows; older stores export a 53-column file that starts with handleId and uses Product, Variant and Media rows. This converter reads both."}}, {"@type": "Question", "name": "How do I import the Shopify file into Shopify?", "acceptedAnswer": {"@type": "Answer", "text": "Download wix-products-shopify.csv above, then in Shopify admin open Products, click Import, choose the file and click Upload and preview. The file has one row per variant, image-only rows for extra images, prices, compare-at prices, SKUs, tracked stock, weights in grams, categories and ribbons as tags, and the brand as Vendor. Click Import to finish. Products with more than 3 options are left out of the Shopify file and listed on this page before you download."}}, {"@type": "Question", "name": "How do I import the WooCommerce file into WooCommerce?", "acceptedAnswer": {"@type": "Answer", "text": "Download wix-products-woocommerce.csv above, then in WordPress open Products, All Products, Import, choose the file and run the importer. Simple products are rows of Type simple; products with options become a variable parent row followed by one variation row for each combination, linked by the Parent column. Every header matches the WooCommerce product CSV import schema, so the column mapping screen recognises them."}}, {"@type": "Question", "name": "Why was a product left out of the Shopify file?", "acceptedAnswer": {"@type": "Answer", "text": "Shopify's product CSV importer accepts at most 3 options per product, 2,048 variants per product and no repeated option combinations, and every variant needs a price. A Wix product that breaks one of those rules is skipped in the Shopify file and shown under Not in the CSV files with the reason. The same product is still converted for WooCommerce when WooCommerce can take it, so you can fix it in Wix or in WooCommerce and convert again."}}, {"@type": "Question", "name": "Why were some SKUs generated for WooCommerce?", "acceptedAnswer": {"@type": "Answer", "text": "WooCommerce links each variation to its parent through the parent's SKU, and it expects variations to have their own SKUs. When a Wix variable product has no parent SKU, this converter makes one from the product name; when a variation has no SKU, it makes one from the options (for example hlp-mug-oat). Duplicate SKUs get a -2 suffix. Every generated or renamed SKU is reported in the product check above."}}, {"@type": "Question", "name": "Are my products uploaded anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The CSV is read in your browser with JavaScript and both output files are built in the same tab. Nothing is sent to a server. The only network requests are the page's own files and anonymous GoatCounter visit counts. Image links in the output point at Wix's static.wixstatic.com host; your browser is not fetching them, and Shopify or WooCommerce downloads them only when you run the import."}}, {"@type": "Question", "name": "What does a product CSV leave behind?", "acceptedAnswer": {"@type": "Answer", "text": "A Wix product export holds products, variants, prices, stock, SKUs, barcodes, weights, package dimensions, images, categories and ribbons. It does not hold customers, orders, reviews, gift cards, site pages or blog posts. Wix personalization fields (engraving and custom text), pre-order settings and videos have no column in the standard Shopify or WooCommerce product CSV; brand and cost go to Shopify's Vendor and Cost per item columns, while WooCommerce core has no brand or cost column."}}]}</script>
+<script data-goatcounter="https://prometheus-maker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url("../fonts/Bricolage.ttf") format("truetype");font-weight:200 800;font-stretch:75% 100%;font-display:swap}
+@font-face{font-family:"Figtree";src:url("../fonts/Figtree.ttf") format("truetype");font-weight:300 900;font-display:swap}
+:root{
+  color-scheme:dark light;
+  --bg:#0B0B0F;--raised:#14141A;--raised2:#1C1C24;--line:#2A2A35;--text:#F3F1EE;--muted:#A19DA6;
+  --cell:#0B0B0F;--dash:#3B3B49;--rowhover:rgba(255,255,255,.03);
+  --accent:#FF8A3D;--accent-text:#FF8A3D;--btn-bg:#FF8A3D;--btn-fg:#1A0D05;
+  --ember:#FF4D2E;--ember-text:#FF7A5C;--warn-bg:rgba(255,77,46,.11);--warn-line:rgba(255,77,46,.5);
+  --green:#3FBF7F;--green-bg:rgba(63,191,127,.12);--green-line:rgba(63,191,127,.5);
+  --dropover:rgba(255,138,61,.08);
+}
+@media (prefers-color-scheme:light){
+  :root{
+    --bg:#FFFFFF;--raised:#F6F7F9;--raised2:#ECEEF2;--line:#E3E5E8;--text:#17161A;--muted:#5E5A63;
+    --cell:#FFFFFF;--dash:#C9CDD4;--rowhover:rgba(0,0,0,.025);
+    --accent:#C2410C;--accent-text:#C2410C;--btn-bg:#C2410C;--btn-fg:#FFFFFF;
+    --ember:#C2410C;--ember-text:#B03A0E;--warn-bg:rgba(194,65,12,.07);--warn-line:rgba(194,65,12,.45);
+    --green:#1D9A62;--green-bg:rgba(29,154,98,.09);--green-line:rgba(29,154,98,.45);
+    --dropover:rgba(194,65,12,.06);
+  }
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 Figtree,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,.btitle,.tv,.wc-t h2,.oinfo h3{font-family:"Bricolage Grotesque",Figtree,sans-serif}
+a{color:var(--accent-text)}
+button,input,textarea,select{font-family:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);border:0}
+.skip{position:absolute;left:-999px;top:8px;background:var(--btn-bg);color:var(--btn-fg);padding:10px 14px;border-radius:10px;font-weight:700;z-index:10}
+.skip:focus{left:12px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 28px}
+header.top{border-bottom:1px solid var(--line)}
+.topbar{display:flex;align-items:center;gap:22px;height:64px}
+.brand{display:inline-flex;align-items:center;gap:10px;color:var(--text);text-decoration:none;font-weight:750;font-size:16.5px}
+.brand img{width:26px;height:26px;border-radius:7px;display:block}
+.topnav{margin-left:auto;display:flex;align-items:center;gap:22px;font-size:15px}
+.topnav a{color:var(--muted);text-decoration:none}
+.topnav a:hover{color:var(--text)}
+.topnav a.quiet{border:1px solid var(--line);border-radius:10px;padding:9px 13px;min-height:44px;display:inline-flex;align-items:center;color:var(--accent-text);font-weight:600}
+.topnav a.quiet:hover{border-color:var(--accent);color:var(--accent-text)}
+
+/* first screen */
+.hero{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:40px;align-items:start;padding:24px 0 10px}
+h1{font-size:clamp(36px,4.6vw,54px);line-height:1.03;letter-spacing:-.03em;font-weight:750;margin:0 0 12px;text-wrap:balance}
+.lead{color:var(--muted);font-size:17.5px;line-height:1.5;margin:0 0 18px;max-width:48ch}
+.panel{background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:14px}
+#drop{border:1px dashed var(--dash);border-radius:10px;padding:18px 16px 16px;background:var(--cell);transition:border-color .15s,background .15s}
+#drop.over{border-color:var(--accent);background:var(--dropover)}
+.dtitle{font-weight:700;font-size:17px;margin:0 0 2px}
+.dsub{color:var(--muted);font-size:14px;margin:0 0 14px}
+.btnrow{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:44px;padding:0 16px;border-radius:10px;border:1px solid transparent;font:700 15px Figtree,sans-serif;cursor:pointer;text-decoration:none;transition:filter .15s,border-color .15s}
+.btn.primary{background:var(--btn-bg);color:var(--btn-fg)}
+.btn.primary:hover:not(:disabled){filter:brightness(1.07)}
+.btn.ghost{background:var(--cell);color:var(--text);border-color:var(--line)}
+.btn.ghost:hover{border-color:var(--accent)}
+.btn.small{font-size:14px;padding:0 13px}
+.btn:disabled{opacity:.42;cursor:not-allowed}
+.minis{display:flex;flex-direction:column;gap:0;margin-top:10px;border-top:1px solid var(--line);padding-top:4px}
+details.mini{font-size:14px}
+details.mini summary{cursor:pointer;color:var(--muted);font-weight:600;min-height:44px;display:flex;align-items:center;gap:8px;list-style:none}
+details.mini summary::-webkit-details-marker{display:none}
+details.mini summary::before{content:"+";display:inline-block;width:12px;font-weight:700;color:var(--accent-text)}
+details.mini[open] summary::before{content:"–"}
+details.mini summary:hover{color:var(--text)}
+.mini-body{display:flex;flex-direction:column;gap:6px;padding:2px 0 12px}
+.lbl{font-size:12.5px;color:var(--muted);font-weight:600}
+.inp{width:100%;background:var(--raised);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px;min-height:44px}
+textarea.inp{resize:vertical;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:1.45}
+.mini-body .btn{align-self:flex-start}
+.minihint{margin:2px 0 0;font-size:12.5px;color:var(--muted);line-height:1.5}
+.files{list-style:none;padding:0;margin:10px 0 0;display:flex;flex-direction:column;gap:6px}
+.files:empty{display:none}
+.file{display:flex;align-items:center;gap:8px;background:var(--cell);border:1px solid var(--line);border-radius:10px;padding:4px 4px 4px 11px;font-size:13.5px;min-width:0}
+.dot{width:10px;height:10px;border-radius:3px;flex:none;display:inline-block;background:var(--accent)}
+.dot.sm{background:var(--muted)}
+.fname{font-weight:600;overflow-wrap:anywhere;min-width:0}
+.fmeta{color:var(--muted);margin-left:auto;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:12.5px}
+.rm{flex:none;width:44px;height:44px;border:0;background:transparent;color:var(--muted);font-size:20px;line-height:1;border-radius:9px;cursor:pointer}
+.rm:hover{color:var(--text);background:var(--raised2)}
+.msgs{margin-top:10px;display:flex;flex-direction:column;gap:6px}
+.msgs:empty{display:none}
+.err{background:var(--warn-bg);border:1px solid var(--warn-line);border-radius:10px;padding:9px 12px;font-size:13.5px;color:var(--text);overflow-wrap:anywhere}
+.err b{color:var(--ember-text)}
+.trust{margin:12px 2px 0;font-size:13px;color:var(--muted)}
+
+/* feed check board */
+.board{background:var(--raised);border:1px solid var(--line);border-radius:20px;padding:16px 20px 16px;min-width:0}
+.bhead{display:flex;align-items:flex-start;gap:12px;margin-bottom:10px}
+.btitle{font-size:25px;font-weight:700;letter-spacing:-.02em;margin:0;line-height:1.12;overflow-wrap:anywhere}
+.bsub{color:var(--muted);font-size:13.5px;margin:3px 0 0;line-height:1.45}
+.pill{flex:none;font-size:12px;font-weight:700;background:var(--raised2);color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:5px 9px;white-space:nowrap;margin-top:2px}
+.pill.warn{background:var(--warn-bg);color:var(--ember-text);border-color:var(--warn-line)}
+.pill.ok{background:var(--green-bg);color:var(--green);border-color:var(--green-line)}
+.coverage{margin:2px 0 12px}
+.cbar{height:14px;border-radius:7px;background:var(--cell);border:1px solid var(--line);overflow:hidden;display:flex}
+.cbar i{display:block;height:100%}
+.cin{background:var(--accent)}
+.cout{background:repeating-linear-gradient(135deg,var(--dash) 0 4px,transparent 4px 8px)}
+.cline{font-size:13px;color:var(--muted);margin:7px 1px 0;line-height:1.45;font-variant-numeric:tabular-nums}
+.cline.hot{color:var(--text);font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tile{background:var(--cell);border-radius:12px;padding:10px 12px 11px;min-width:0}
+.tl{font-size:12.5px;font-weight:600;color:var(--muted);line-height:1.25;min-height:32px}
+.tv{font-size:26px;font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums;margin-top:1px}
+.ts{font-size:12px;color:var(--muted);line-height:1.3;margin-top:1px;overflow-wrap:anywhere}
+.tile.warn .tv{color:var(--ember-text)}
+.checkgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:12px;align-items:start}
+.ck{background:var(--cell);border-radius:12px;padding:11px 13px 12px;min-width:0}
+.ck h3{font-size:13px;font-weight:700;margin:0 0 6px;letter-spacing:-.005em}
+.ck-in h3{color:var(--green)}
+.ck-out h3{color:var(--ember-text)}
+.ck ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:5px}
+.ck li{position:relative;padding-left:17px;font-size:13px;line-height:1.45;color:var(--text)}
+.ck li::before{content:"";position:absolute;left:1px;top:6px;width:8px;height:8px;border-radius:3px}
+.ck-in li::before{background:var(--green)}
+.ck-out li::before{background:var(--ember)}
+.sitemap{margin-top:12px;border-top:1px solid var(--line);padding-top:12px}
+.sinfo{font-size:13px;color:var(--muted);margin:0 0 8px;line-height:1.5}
+.sinfo.hot{color:var(--text);font-weight:600;font-size:13.5px}
+.checkcta{margin-top:13px;background:var(--cell);border:1px solid var(--line);border-radius:14px;padding:13px 15px;display:flex;gap:14px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.checkcta p{margin:0;flex:1 1 250px;font-size:13.5px;line-height:1.55;color:var(--muted)}
+.checkcta .btn{flex:none}
+
+/* outputs */
+.sect{margin-top:54px}
+.sect h2{font-size:28px;font-weight:700;letter-spacing:-.02em;margin:0 0 6px;line-height:1.15}
+.sect .sub{color:var(--muted);font-size:15px;margin:0 0 16px;max-width:62ch}
+.out-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.out-head h2{margin:0}
+.count{color:var(--muted);font-size:14.5px}
+.outpanel{background:var(--raised);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.orow{display:flex;gap:16px;align-items:center;justify-content:space-between;padding:15px 18px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.orow:last-child{border-bottom:0}
+.oinfo{display:flex;gap:12px;align-items:flex-start;min-width:0;flex:1 1 420px}
+.fmt{flex:none;margin-top:2px;font-family:"Bricolage Grotesque",Figtree,sans-serif;font-weight:700;font-size:12.5px;padding:4px 8px;border-radius:8px;background:var(--raised2);color:var(--accent-text);border:1px solid var(--line);min-width:48px;text-align:center}
+.oinfo h3{margin:0 0 2px;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.oinfo p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55;max-width:72ch}
+.orow .btn{flex:none}
+.opts{display:flex;flex-wrap:wrap;gap:2px 22px;margin:6px 2px 0}
+.chk{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;color:var(--muted);cursor:pointer;min-height:44px}
+.chk input{width:18px;height:18px;accent-color:var(--accent);margin:0}
+.preview{margin-top:18px;background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.pv-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.pv-head h3{margin:0;font-size:17px;font-weight:700;letter-spacing:-.01em}
+.pvsel{width:auto;flex:1 1 240px;min-width:0;min-height:44px}
+.pv-tabs{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--cell)}
+.tab{min-height:44px;padding:0 14px;border:0;background:transparent;color:var(--muted);font:600 14px Figtree,sans-serif;cursor:pointer}
+.tab.on{background:var(--raised2);color:var(--text)}
+.pv-body{margin:0;background:var(--cell);border:1px solid var(--line);border-radius:10px;padding:14px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto;color:var(--text)}
+
+/* how-to */
+.howto{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:38px;align-items:start}
+.plat{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.plat li{display:grid;grid-template-columns:128px minmax(0,1fr);gap:12px;padding:13px 0;border-bottom:1px solid var(--line);align-items:start}
+.plat b{font-family:"Bricolage Grotesque",Figtree,sans-serif;font-size:16.5px;font-weight:700;padding-top:3px}
+.path{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:var(--text);background:var(--raised);border:1px solid var(--line);border-radius:8px;padding:5px 9px;display:inline-block;margin-bottom:5px;line-height:1.4;overflow-wrap:anywhere}
+.plat p{margin:0;color:var(--muted);font-size:13.5px;line-height:1.55}
+.notes .nb{margin:0 0 18px}
+.notes h3{font-size:16.5px;font-weight:700;margin:0 0 4px;font-family:"Bricolage Grotesque",Figtree,sans-serif}
+.notes p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6}
+.notes a{text-underline-offset:2px}
+
+.faq details{border-bottom:1px solid var(--line)}
+.faq .faq-list{border-top:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px;padding:13px 2px;font-weight:600;font-size:16px;min-height:50px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";margin-left:auto;color:var(--accent-text);font-weight:700;font-size:21px;line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0 0 16px;color:var(--muted);font-size:15px;line-height:1.6;max-width:78ch;overflow-wrap:anywhere}
+
+.wixcard{margin-top:54px;background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:22px 24px;display:flex;gap:22px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.wc-t{flex:1 1 440px;min-width:0}
+.wixcard h2{font-size:23px;font-weight:700;letter-spacing:-.02em;margin:0 0 7px;line-height:1.2}
+.wixcard p{margin:0;color:var(--muted);font-size:14.5px;line-height:1.6;max-width:68ch}
+.wixcard .btn{flex:none}
+
+footer.ft{margin-top:46px;border-top:1px solid var(--line);padding:18px 0 26px;display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:space-between;color:var(--muted);font-size:13.5px}
+footer.ft a{color:var(--muted);text-decoration:underline;text-underline-offset:2px}
+footer.ft a:hover{color:var(--text)}
+footer.ft .fgrp{display:flex;flex-wrap:wrap;gap:5px 16px;align-items:baseline}
+
+@media (max-width:980px){
+  .hero{grid-template-columns:minmax(0,1fr);gap:26px;padding-top:26px}
+  .lead{max-width:60ch}
+  .howto{grid-template-columns:minmax(0,1fr);gap:30px}
+}
+@media (max-width:720px){
+  .wrap{padding:0 16px}
+  .topnav{gap:14px}
+  .topnav a.hide-sm{display:none}
+  .topbar{height:58px}
+  h1{font-size:clamp(32px,9vw,42px)}
+  .lead{font-size:16.5px}
+  .board{padding:14px 12px 14px;border-radius:18px}
+  .btitle{font-size:22px}
+  .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tv{font-size:23px}
+  .checkgrid{grid-template-columns:minmax(0,1fr)}
+  .tl{min-height:0}
+  .checkcta{padding:12px}
+  .checkcta .btn{width:100%;height:auto;min-height:44px;padding:9px 12px;white-space:normal;text-align:center;line-height:1.3}
+  .wixcard .btn{height:auto;min-height:44px;padding:10px 14px;white-space:normal;text-align:center;line-height:1.3}
+  .sect{margin-top:40px}
+  .sect h2{font-size:24px}
+  .orow{padding:14px 13px}
+  .orow .btn{width:100%}
+  .oinfo{flex-basis:100%}
+  .preview{padding:12px}
+  .pvsel{flex-basis:100%}
+  .plat li{grid-template-columns:minmax(0,1fr);gap:4px}
+  .wixcard{padding:18px 16px}
+  .wixcard .btn{width:100%}
+  footer.ft{padding-bottom:22px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+select.inp{width:auto;display:inline-block;min-height:40px}
+.pv-body{max-height:460px}
+.tile.warn .tv{color:var(--ember-text)}
+</style>
+</head>
+<body>
+<a class="skip" href="#tool">Skip to the converter</a>
+<header class="top">
+  <div class="wrap topbar">
+    <a class="brand" href="https://prometheus-maker.github.io/"><img src="../../mark.svg" alt="" width="26" height="26"> Prometheus</a>
+    <nav class="topnav" aria-label="Site">
+      <a class="hide-sm" href="#how">Export from Wix</a>
+      <a class="hide-sm" href="#faq">Questions</a>
+      <a class="quiet" href="https://www.wix.com/app-market/prometheus-blog-backup-export?utm_source=prometheus-tools&amp;utm_medium=wix-products-to-shopify-woocommerce&amp;utm_campaign=tool-quiet" target="_blank" rel="noopener" data-goatcounter-click="wixprod-cta-quiet">Wix app</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+<section class="hero" id="tool" aria-label="Wix products CSV to Shopify and WooCommerce converter">
+  <div class="intro">
+    <h1>Wix products to Shopify &amp; WooCommerce CSV converter</h1>
+    <p class="lead">Drop your Wix Stores product export and get a Shopify product CSV or a WooCommerce product CSV, built in this browser: variants, sale prices, stock, SKUs, images and weights.</p>
+    <div class="panel">
+      <div id="drop">
+        <p class="dtitle">Drop your Wix products CSV here</p>
+        <p class="dsub">Wix Stores product export, current or older layout. The file is read in this browser.</p>
+        <input class="sr" type="file" id="file" accept=".csv,text/csv" aria-label="Choose a Wix products CSV file">
+        <div class="btnrow">
+          <button class="btn primary" type="button" id="pick">Choose CSV file</button>
+          <button class="btn ghost" type="button" id="sample">Load sample CSV</button>
+        </div>
+        <div class="minis">
+          <details class="mini" id="pasteBox">
+            <summary>Paste CSV instead</summary>
+            <div class="mini-body">
+              <label class="lbl" for="pasteName">Name for this file</label>
+              <input class="inp" id="pasteName" type="text" placeholder="catalog_products.csv" autocomplete="off">
+              <label class="lbl" for="pasteText">CSV text</label>
+              <textarea class="inp" id="pasteText" rows="4" placeholder="handle,fieldType,name,visible,plainDescription,…" spellcheck="false"></textarea>
+              <button class="btn ghost" type="button" id="pasteAdd">Read pasted CSV</button>
+            </div>
+          </details>
+          <details class="mini" id="oldBox">
+            <summary>Older Wix export or another sample</summary>
+            <div class="mini-body">
+              <p class="minihint">Current Wix exports start with a handle column. Older stores export 53 columns starting with handleId. Both are read.</p>
+              <button class="btn ghost small" type="button" id="sampleOld">Load old-layout sample</button>
+            </div>
+          </details>
+        </div>
+      </div>
+      <ul class="files" id="files" aria-label="Loaded files"></ul>
+      <div class="msgs" id="msgs" role="alert"></div>
+      <p class="trust">Free, no sign-up. Files are read in this browser and never uploaded.</p>
+    </div>
+    <p class="sr" id="live" aria-live="polite"></p>
+  </div>
+
+  <div class="board" id="board" aria-label="Product check">
+    <div class="bhead">
+      <div>
+        <h2 class="btitle" id="feedTitle">Product check</h2>
+        <p class="bsub" id="feedSub">Drop your Wix products CSV to see what goes into your Shopify and WooCommerce files.</p>
+      </div>
+      <span class="pill" id="layoutPill" hidden>Current layout</span>
+    </div>
+    <div class="tiles" aria-label="Catalog numbers">
+      <div class="tile"><div class="tl">Products</div><div class="tv" id="tProducts">–</div><div class="ts" id="tProductsSub">no CSV yet</div></div>
+      <div class="tile"><div class="tl">Variants out</div><div class="tv" id="tVariants">–</div><div class="ts" id="tVariantsSub">one row per variant</div></div>
+      <div class="tile" id="tileShopify"><div class="tl">Shopify rows</div><div class="tv" id="tShopify">–</div><div class="ts" id="tShopifySub">product, variant, image</div></div>
+      <div class="tile"><div class="tl">WooCommerce rows</div><div class="tv" id="tWoo">–</div><div class="ts" id="tWooSub">products and variations</div></div>
+    </div>
+    <div class="checkgrid" id="checkGrid" hidden>
+      <div class="ck ck-in">
+        <h3>In the files</h3>
+        <ul id="inList"></ul>
+      </div>
+      <div class="ck ck-out">
+        <h3>Not in the CSV files</h3>
+        <ul id="outList"></ul>
+      </div>
+    </div>
+    <div class="checkcta" id="quietNote" hidden>
+      <p>Also moving your Wix blog? Blog Backup: Blog Export runs inside your Wix dashboard and exports every post, draft and image as HTML, Markdown or JSON files in one ZIP. Free plan: your 3 newest posts. Full export: $29 once.</p>
+      <a class="btn ghost" href="https://www.wix.com/app-market/prometheus-blog-backup-export?utm_source=prometheus-tools&amp;utm_medium=wix-products-to-shopify-woocommerce&amp;utm_campaign=tool-quiet" target="_blank" rel="noopener" data-goatcounter-click="wixprod-blogbackup">Blog Backup on the Wix App Market ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="sect" id="outputs" aria-labelledby="outH">
+  <div class="out-head">
+    <h2 id="outH">Download your store import files</h2>
+    <span class="count" id="outCount">Load a CSV to turn the downloads on</span>
+  </div>
+  <div class="outpanel">
+    <div class="orow">
+      <div class="oinfo">
+        <span class="fmt">SHOPIFY</span>
+        <div>
+          <h3>Shopify product CSV</h3>
+          <p>wix-products-shopify.csv goes into Shopify admin › Products › Import. One row per variant plus image-only rows, with prices, compare-at prices, SKUs, stock, weights in grams, tags from Wix categories and ribbons, and the brand as Vendor.</p>
+        </div>
+      </div>
+      <button class="btn primary" type="button" id="dlShopify" data-goatcounter-click="wixprod-download-shopify" disabled>Download Shopify CSV</button>
+    </div>
+    <div class="orow">
+      <div class="oinfo">
+        <span class="fmt">WOO</span>
+        <div>
+          <h3>WooCommerce product CSV</h3>
+          <p>wix-products-woocommerce.csv goes into WooCommerce › Products › Import. Simple and variable products, one variation row per combination linked to its parent SKU, attributes from Wix options, regular and sale prices, stock, barcodes as GTIN, weights in kg and dimensions in cm.</p>
+        </div>
+      </div>
+      <button class="btn primary" type="button" id="dlWoo" data-goatcounter-click="wixprod-download-woo" disabled>Download WooCommerce CSV</button>
+    </div>
+  </div>
+  <div class="opts">
+    <label class="lbl" for="wixUnit">Weight unit in your Wix store
+      <select class="inp" id="wixUnit" style="width:auto;display:inline-block;margin-left:6px">
+        <option value="kg" selected>Kilograms (kg)</option>
+        <option value="g">Grams (g)</option>
+        <option value="lb">Pounds (lb)</option>
+        <option value="oz">Ounces (oz)</option>
+      </select>
+    </label>
+    <label class="lbl" for="wooUnit">WooCommerce store units
+      <select class="inp" id="wooUnit" style="width:auto;display:inline-block;margin-left:6px">
+        <option value="kg" selected>Kilograms (kg) · dimensions in cm</option>
+        <option value="lb">Pounds (lbs) · dimensions in inches</option>
+      </select>
+    </label>
+    <label class="chk"><input type="checkbox" id="appendInfo" checked> Append Wix additional info sections to the description (older exports)</label>
+  </div>
+  <div class="preview" id="preview">
+    <div class="pv-head">
+      <h3>CSV preview</h3>
+      <select id="pvSelect" class="inp pvsel" aria-label="Choose a product" disabled></select>
+      <div class="pv-tabs" role="tablist" aria-label="Output file">
+        <button class="tab on" type="button" id="tabShopify" role="tab" aria-selected="true">Shopify</button>
+        <button class="tab" type="button" id="tabWoo" role="tab" aria-selected="false">WooCommerce</button>
+      </div>
+      <button class="btn ghost small" type="button" id="pvCopy" disabled>Copy</button>
+    </div>
+    <pre class="pv-body" id="pvBody" tabindex="0">Load a CSV to preview the rows for one product.</pre>
+  </div>
+</section>
+
+<section class="sect howto" id="how" aria-labelledby="howH">
+  <div>
+    <h2 id="howH">Export from Wix, then import into Shopify or WooCommerce</h2>
+    <p class="sub">One export from Wix feeds both files. Pick the file that matches the store you are moving to.</p>
+    <ul class="plat">
+      <li><b>Wix export</b><div><span class="path">Store Products › More Actions › Export</span><p>In your Wix dashboard open Store Products, click More Actions, then Export. Save the CSV. Wix allows up to 5,000 rows per file and leaves out digital products.</p></div></li>
+      <li><b>Weight unit</b><div><span class="path">Store Settings › Weight unit</span><p>Wix writes weights as plain numbers with no unit. Check the unit your store uses and set it above before you download. Package dimensions carry their own unit in the current export.</p></div></li>
+      <li><b>Convert</b><div><span class="path">Drop the CSV in the panel above</span><p>The product check shows products, variants, images, sale prices and anything left out. Open the preview, then download the Shopify file, the WooCommerce file or both.</p></div></li>
+      <li><b>Shopify</b><div><span class="path">Products › Import</span><p>Choose wix-products-shopify.csv, click Upload and preview, check the columns and click Import. Products with more than 3 options are left out and listed above so Shopify does not reject the file.</p></div></li>
+      <li><b>WooCommerce</b><div><span class="path">Products › All Products › Import</span><p>Choose wix-products-woocommerce.csv, map the columns (the headers match the WooCommerce schema) and run the importer. Parent rows come before their variations, and missing SKUs were generated so each variation attaches to its parent.</p></div></li>
+    </ul>
+  </div>
+  <div class="notes">
+    <h2>What moves and what changes</h2>
+    <p class="sub">Details that matter when the numbers are wrong and the file still imports.</p>
+    <div class="nb">
+      <h3>Two Wix layouts</h3>
+      <p>Current exports use handle, fieldType PRODUCT / VARIANT / MEDIA and plainDescription. Older ones use handleId, Product / Variant / Media and description. Both are read, and media IDs from the current export become https://static.wixstatic.com/media/ links.</p>
+    </div>
+    <div class="nb">
+      <h3>Prices and sales</h3>
+      <p>In the current layout price is the price now and strikethroughPrice is the crossed-out price. In older exports price is the regular price, discountMode and discountValue make the sale, and a variant's price is the product price plus its surcharge. Shopify gets Variant Price and Variant Compare At Price; WooCommerce gets Regular price and Sale price.</p>
+    </div>
+    <div class="nb">
+      <h3>Options and variants</h3>
+      <p>Wix option choices become Shopify Option1–3 or WooCommerce Attribute columns; #RRGGBB:Name swatch codes become just the name. Products with options on the product row but no variant rows are expanded into every combination. More than 3 options is beyond Shopify's CSV importer, so those products appear in the WooCommerce file only and are listed above.</p>
+    </div>
+    <div class="nb">
+      <h3>Stock, SKUs and weights</h3>
+      <p>A number in Wix inventory becomes a tracked stock level. IN_STOCK (older exports: InStock) becomes in stock with no count, and OUT_OF_STOCK becomes zero. SKUs are kept. WooCommerce parent and variation SKUs are generated when missing, and duplicates get a -2 suffix. Weights convert to grams for Shopify and to kg or lb for WooCommerce; package sizes convert to cm or inches.</p>
+    </div>
+    <div class="nb">
+      <h3>Left behind by a product CSV</h3>
+      <p>Customers, orders, reviews, gift cards, Wix personalization fields (engraving, custom text), pre-order flags and videos do not fit the standard product CSV columns. Brand is written to Shopify Vendor but WooCommerce core has no brand column; cost is written to Shopify Cost per item and has no WooCommerce core column. <a href="#quietNote">Blog Backup</a> covers the blog side separately.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sect faq" id="faq" aria-labelledby="faqH">
+  <h2 id="faqH">Questions</h2>
+  <p class="sub">Exporting, importing, limits and privacy.</p>
+  <div class="faq-list">
+    <details>
+      <summary>How do I export my products from Wix as a CSV?</summary>
+      <p>In your Wix dashboard open Store Products, click More Actions, then Export and choose Export Products. Wix writes a CSV of your catalog (up to 5,000 rows per file; Wix says digital products are not included in the export). Current exports start with a handle column and use PRODUCT, VARIANT and MEDIA rows; older stores export a 53-column file that starts with handleId and uses Product, Variant and Media rows. This converter reads both.</p>
+    </details>
+    <details>
+      <summary>How do I import the Shopify file into Shopify?</summary>
+      <p>Download wix-products-shopify.csv above, then in Shopify admin open Products, click Import, choose the file and click Upload and preview. The file has one row per variant, image-only rows for extra images, prices, compare-at prices, SKUs, tracked stock, weights in grams, categories and ribbons as tags, and the brand as Vendor. Click Import to finish. Products with more than 3 options are left out of the Shopify file and listed on this page before you download.</p>
+    </details>
+    <details>
+      <summary>How do I import the WooCommerce file into WooCommerce?</summary>
+      <p>Download wix-products-woocommerce.csv above, then in WordPress open Products, All Products, Import, choose the file and run the importer. Simple products are rows of Type simple; products with options become a variable parent row followed by one variation row for each combination, linked by the Parent column. Every header matches the WooCommerce product CSV import schema, so the column mapping screen recognises them.</p>
+    </details>
+    <details>
+      <summary>Why was a product left out of the Shopify file?</summary>
+      <p>Shopify's product CSV importer accepts at most 3 options per product, 2,048 variants per product and no repeated option combinations, and every variant needs a price. A Wix product that breaks one of those rules is skipped in the Shopify file and shown under Not in the CSV files with the reason. The same product is still converted for WooCommerce when WooCommerce can take it, so you can fix it in Wix or in WooCommerce and convert again.</p>
+    </details>
+    <details>
+      <summary>Why were some SKUs generated for WooCommerce?</summary>
+      <p>WooCommerce links each variation to its parent through the parent's SKU, and it expects variations to have their own SKUs. When a Wix variable product has no parent SKU, this converter makes one from the product name; when a variation has no SKU, it makes one from the options (for example hlp-mug-oat). Duplicate SKUs get a -2 suffix. Every generated or renamed SKU is reported in the product check above.</p>
+    </details>
+    <details>
+      <summary>Are my products uploaded anywhere?</summary>
+      <p>No. The CSV is read in your browser with JavaScript and both output files are built in the same tab. Nothing is sent to a server. The only network requests are the page's own files and anonymous GoatCounter visit counts. Image links in the output point at Wix's static.wixstatic.com host; your browser is not fetching them, and Shopify or WooCommerce downloads them only when you run the import.</p>
+    </details>
+    <details>
+      <summary>What does a product CSV leave behind?</summary>
+      <p>A Wix product export holds products, variants, prices, stock, SKUs, barcodes, weights, package dimensions, images, categories and ribbons. It does not hold customers, orders, reviews, gift cards, site pages or blog posts. Wix personalization fields (engraving and custom text), pre-order settings and videos have no column in the standard Shopify or WooCommerce product CSV; brand and cost go to Shopify's Vendor and Cost per item columns, while WooCommerce core has no brand or cost column.</p>
+    </details>
+  </div>
+</section>
+
+<footer class="ft">
+  <div class="fgrp">
+    <span>Made by <a href="https://prometheus-maker.github.io/about.html" target="_blank" rel="noopener">Prometheus</a></span>
+    <span><a href="https://prometheus-maker.github.io/privacy.html" target="_blank" rel="noopener">Privacy</a>: files stay in your browser, visits counted anonymously</span>
+  </div>
+  <div class="fgrp">
+    <a href="https://prometheus-maker.github.io/tools/" target="_blank" rel="noopener">All free tools</a>
+    <a href="https://prometheus-maker.github.io/wix-blog-export/" target="_blank" rel="noopener">Blog export converter</a>
+    <a href="https://prometheus-maker.github.io/tools/wix-blog-to-wordpress/" target="_blank" rel="noopener">Wix blog to WordPress WXR</a>
+    <a href="https://www.wix.com/app-market/prometheus-blog-backup-export" target="_blank" rel="noopener" data-goatcounter-click="wixprod-cta-footer">Blog Backup: Blog Export</a>
+    <span>Prometheus apps are published by RiverHub d.o.o.</span>
+    <span>Not affiliated with Wix.com.</span>
+  </div>
+</footer>
+</main>
+
+<noscript><p style="max-width:720px;margin:24px auto;padding:0 16px">This converter runs in your browser with JavaScript. Enable JavaScript on this page; files are still never uploaded.</p></noscript>
+<script src="wixcsv.js?v=1"></script>
+<script>
+(function () {
+  'use strict';
+  var B = window.WixProducts;
+  var $ = function (s) { return document.querySelector(s); };
+  var state = { src: null, name: '', errors: [], pvIndex: 0, tab: 'shopify', out: null };
+
+  function announce(msg) { $('#live').textContent = msg; }
+
+  function opts() {
+    return {
+      weightUnit: $('#wixUnit').value,
+      wooWeightUnit: $('#wooUnit').value,
+      appendInfoSections: $('#appendInfo').checked
+    };
+  }
+
+  function addParsed(name, text) {
+    var p = B.parseWix(text);
+    if (!p.ok) {
+      state.errors.push({ name: name, error: p.error || 'This is not a Wix products CSV.' });
+      announce('Could not read ' + name);
+      return false;
+    }
+    state.src = p;
+    state.name = name;
+    state.pvIndex = 0;
+    state.errors = [];
+    announce(p.stats.products + ' products loaded from ' + name);
+    return true;
+  }
+
+  function handleFiles(list) {
+    var files = Array.prototype.slice.call(list || []);
+    if (!files.length) return;
+    state.errors = [];
+    var chain = Promise.resolve();
+    files.forEach(function (f) {
+      chain = chain.then(function () {
+        return f.text().then(function (text) {
+          addParsed(String(f.name || 'products.csv').slice(0, 120), text);
+          render();
+        }, function () {
+          state.errors.push({ name: f.name || 'file', error: 'Could not read this file. Try choosing it again.' });
+          render();
+        });
+      });
+    });
+  }
+
+  function renderErrors() {
+    var box = $('#msgs');
+    box.innerHTML = '';
+    state.errors.forEach(function (e) {
+      var d = document.createElement('div');
+      d.className = 'err';
+      var b = document.createElement('b');
+      b.textContent = (e.name || 'File') + ': ';
+      d.appendChild(b);
+      d.appendChild(document.createTextNode(e.error || 'Could not read this file.'));
+      box.appendChild(d);
+    });
+  }
+
+  function renderFiles() {
+    var ul = $('#files');
+    ul.innerHTML = '';
+    if (!state.src) return;
+    var li = document.createElement('li');
+    li.className = 'file';
+    var dot = document.createElement('i');
+    dot.className = 'dot';
+    li.appendChild(dot);
+    var nm = document.createElement('span');
+    nm.className = 'fname';
+    nm.textContent = state.name;
+    li.appendChild(nm);
+    var mt = document.createElement('span');
+    mt.className = 'fmeta';
+    mt.textContent = state.src.stats.products + ' products';
+    li.appendChild(mt);
+    var rm = document.createElement('button');
+    rm.type = 'button';
+    rm.className = 'rm';
+    rm.setAttribute('data-remove', 'file');
+    rm.setAttribute('aria-label', 'Remove ' + state.name);
+    rm.innerHTML = '&times;';
+    li.appendChild(rm);
+    ul.appendChild(li);
+  }
+
+  function listItem(parent, text) {
+    var li = document.createElement('li');
+    li.textContent = text;
+    parent.appendChild(li);
+  }
+
+  function buildOutputs() {
+    if (!state.src) { state.out = null; return null; }
+    var o = opts();
+    var sh = B.buildShopify(state.src, o);
+    var woo = B.buildWoo(state.src, o);
+    state.out = { sh: sh, woo: woo, o: o };
+    return state.out;
+  }
+
+  function renderBoard() {
+    var p = state.src;
+    var pill = $('#layoutPill');
+    if (!p) {
+      $('#feedTitle').textContent = 'Product check';
+      $('#feedSub').textContent = 'Drop your Wix products CSV to see what goes into your Shopify and WooCommerce files.';
+      pill.hidden = true;
+      $('#tProducts').textContent = '–'; $('#tProductsSub').textContent = 'no CSV yet';
+      $('#tVariants').textContent = '–'; $('#tVariantsSub').textContent = 'one row per variant';
+      $('#tShopify').textContent = '–'; $('#tShopifySub').textContent = 'product, variant, image';
+      $('#tWoo').textContent = '–'; $('#tWooSub').textContent = 'products and variations';
+      $('#tileShopify').classList.remove('warn');
+      $('#checkGrid').hidden = true;
+      $('#quietNote').hidden = true;
+      setDownloads(false);
+      return;
+    }
+    var out = buildOutputs();
+    var s = p.stats, sh = out.sh, woo = out.woo, o = out.o;
+    $('#feedTitle').textContent = state.name || 'Product check';
+    var layoutTxt = p.layout === 'old' ? 'older Wix layout (handleId)' : 'current Wix layout (handle)';
+    $('#feedSub').textContent = layoutTxt + ' · ' + s.productRows + ' product rows · ' + s.variantRows + ' variant rows';
+    pill.hidden = false;
+    pill.textContent = p.layout === 'old' ? 'Older layout' : 'Current layout';
+    pill.classList.remove('warn', 'ok');
+    if (sh.excluded.length) pill.classList.add('warn'); else pill.classList.add('ok');
+
+    $('#tProducts').textContent = String(s.products);
+    $('#tProductsSub').textContent = s.simple + ' simple · ' + s.variable + ' with options';
+    $('#tVariants').textContent = String(s.outputVariants);
+    $('#tVariantsSub').textContent = s.variable ? s.variable + ' variable product' + (s.variable === 1 ? '' : 's') + ' expanded to variants' : 'all simple products';
+    $('#tShopify').textContent = String(sh.rows.length);
+    $('#tShopifySub').textContent = sh.stats.products + ' of ' + s.products + ' products' + (sh.excluded.length ? ' · ' + sh.excluded.length + ' left out' : '');
+    $('#tileShopify').classList.toggle('warn', sh.excluded.length > 0);
+    $('#tWoo').textContent = String(woo.rows.length);
+    $('#tWooSub').textContent = woo.stats.products + ' products · ' + woo.stats.variations + ' variations';
+
+    var inList = $('#inList'), outList = $('#outList');
+    inList.innerHTML = ''; outList.innerHTML = '';
+    listItem(inList, s.products + ' products: ' + s.simple + ' simple, ' + s.variable + ' with options');
+    listItem(inList, s.outputVariants + ' variants: ' + sh.stats.variants + ' in the Shopify file, ' + woo.stats.variations + ' WooCommerce variations');
+    if (s.images) listItem(inList, s.images + ' image links' + (s.mediaIdsConverted ? ' (' + s.mediaIdsConverted + ' Wix media IDs turned into static.wixstatic.com links)' : ''));
+    if (s.onSale) listItem(inList, s.onSale + ' sale price' + (s.onSale === 1 ? '' : 's') + ' kept as price and compare-at / regular');
+    if (s.trackedStock || s.unlimitedStock || s.outOfStock) {
+      var bits = [];
+      if (s.trackedStock) bits.push(s.trackedStock + ' tracked stock level' + (s.trackedStock === 1 ? '' : 's'));
+      if (s.unlimitedStock) bits.push(s.unlimitedStock + ' in stock without a count');
+      if (s.outOfStock) bits.push(s.outOfStock + ' out of stock');
+      listItem(inList, bits.join(', '));
+    }
+    if (s.hidden) listItem(inList, s.hidden + ' hidden product' + (s.hidden === 1 ? ' becomes' : 's become') + ' a draft');
+    var genSkus = woo.stats.generatedParentSkus + woo.stats.generatedVariationSkus;
+    if (genSkus) listItem(inList, genSkus + ' SKU' + (genSkus === 1 ? '' : 's') + ' made for WooCommerce so variations attach to parents');
+    if (woo.stats.renamedSkus) listItem(inList, woo.stats.renamedSkus + ' duplicate SKU' + (woo.stats.renamedSkus === 1 ? '' : 's') + ' renamed with -2');
+    if (s.expandedProducts) listItem(inList, s.expandedProducts + ' product' + (s.expandedProducts === 1 ? '' : 's') + ' with options but no variant rows expanded into ' + s.expandedVariants + ' combinations');
+
+    sh.excluded.slice(0, 8).forEach(function (e) {
+      listItem(outList, 'Left out of Shopify: ' + e.name + ' — ' + e.reasons.join('; '));
+    });
+    if (sh.excluded.length > 8) listItem(outList, '+ ' + (sh.excluded.length - 8) + ' more products left out of Shopify');
+    var pers = s.productsWithModifiers + s.productsWithCustomFields;
+    if (pers) listItem(outList, 'Personalization on ' + pers + ' product' + (pers === 1 ? '' : 's') + ' (engraving or custom text fields; no column in Shopify or WooCommerce product CSV)');
+    if (s.productsWithInfoSections) {
+      if (o.appendInfoSections) listItem(inList, 'Additional info sections from ' + s.productsWithInfoSections + ' product' + (s.productsWithInfoSections === 1 ? '' : 's') + ' appended to the description');
+      else listItem(outList, 'Additional info sections on ' + s.productsWithInfoSections + ' product' + (s.productsWithInfoSections === 1 ? '' : 's') + ' (tick the option above to append them)');
+    }
+    var withCost = p.products.some(function (x) { return x.cost != null; });
+    var withBrand = p.products.some(function (x) { return x.brand; });
+    if (withCost) listItem(outList, 'Cost price in WooCommerce (Shopify gets Cost per item; WooCommerce core has no cost column)');
+    if (withBrand) listItem(outList, 'Brand as a WooCommerce column (Shopify gets Vendor; WooCommerce core has no brand column)');
+    listItem(outList, 'Customers, orders, reviews and gift cards (not in a product export)');
+    listItem(outList, 'Pre-order flags and Wix videos');
+    $('#checkGrid').hidden = false;
+    $('#quietNote').hidden = false;
+    setDownloads(true);
+  }
+
+  function setDownloads(on) {
+    $('#dlShopify').disabled = !on;
+    $('#dlWoo').disabled = !on;
+    $('#pvSelect').disabled = !on;
+    $('#pvCopy').disabled = !on;
+    if (!on) {
+      $('#outCount').textContent = 'Load a CSV to turn the downloads on';
+      $('#pvSelect').innerHTML = '';
+      $('#pvBody').textContent = 'Load a CSV to preview the rows for one product.';
+      return;
+    }
+    var out = state.out || buildOutputs();
+    var p = state.src;
+    $('#outCount').textContent = p.stats.products + ' products ready: ' + out.sh.rows.length + ' Shopify rows, ' + out.woo.rows.length + ' WooCommerce rows';
+    fillPreviewSelect();
+  }
+
+  function fillPreviewSelect() {
+    var sel = $('#pvSelect');
+    sel.innerHTML = '';
+    if (!state.src) return;
+    state.src.products.forEach(function (prod, i) {
+      var o = document.createElement('option');
+      o.value = String(i);
+      o.textContent = (i + 1) + '. ' + (prod.name || prod.handle || 'Product') + (prod.variants.length ? ' (' + prod.variants.length + ' variants)' : '');
+      sel.appendChild(o);
+    });
+    if (state.pvIndex >= state.src.products.length) state.pvIndex = 0;
+    sel.value = String(state.pvIndex);
+  }
+
+  function previewText() {
+    if (!state.src) return '';
+    var out = state.out || buildOutputs();
+    var res = state.tab === 'woo' ? out.woo : out.sh;
+    var rows = res.rows.filter(function (r) { return r.__p === state.pvIndex; });
+    if (!rows.length) return 'This product is not in the ' + (state.tab === 'woo' ? 'WooCommerce' : 'Shopify') + ' file. Check Not in the CSV files for the reason.';
+    return B.formatCsv(res.columns, rows);
+  }
+
+  function renderPreview() {
+    if (!state.src) return;
+    $('#pvSelect').value = String(state.pvIndex);
+    $('#tabShopify').classList.toggle('on', state.tab === 'shopify');
+    $('#tabWoo').classList.toggle('on', state.tab === 'woo');
+    $('#tabShopify').setAttribute('aria-selected', state.tab === 'shopify' ? 'true' : 'false');
+    $('#tabWoo').setAttribute('aria-selected', state.tab === 'woo' ? 'true' : 'false');
+    $('#pvBody').textContent = previewText();
+  }
+
+  function render() {
+    renderErrors();
+    renderFiles();
+    renderBoard();
+    renderPreview();
+  }
+
+  function saveBlob(name, blob) {
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a');
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    setTimeout(function () { URL.revokeObjectURL(url); }, 1500);
+  }
+
+  var drop = $('#drop');
+  $('#pick').addEventListener('click', function () { $('#file').click(); });
+  $('#file').addEventListener('change', function (e) { handleFiles(e.target.files); e.target.value = ''; });
+  ['dragenter', 'dragover'].forEach(function (ev) {
+    drop.addEventListener(ev, function (e) { e.preventDefault(); drop.classList.add('over'); });
+  });
+  drop.addEventListener('dragleave', function () { drop.classList.remove('over'); });
+  drop.addEventListener('drop', function (e) {
+    e.preventDefault();
+    drop.classList.remove('over');
+    handleFiles(e.dataTransfer && e.dataTransfer.files);
+  });
+  document.addEventListener('dragover', function (e) { e.preventDefault(); });
+  document.addEventListener('drop', function (e) {
+    e.preventDefault();
+    if (!drop.contains(e.target)) handleFiles(e.dataTransfer && e.dataTransfer.files);
+  });
+
+  $('#sample').addEventListener('click', function () {
+    state.errors = [];
+    addParsed('sample-harbourlane-wix-products.csv', B.sampleCsv());
+    state.pvIndex = 0;
+    render();
+  });
+
+  $('#sampleOld').addEventListener('click', function () {
+    state.errors = [];
+    addParsed('sample-harbourlane-wix-products-old.csv', B.sampleOldCsv());
+    state.pvIndex = 0;
+    render();
+  });
+
+  $('#pasteAdd').addEventListener('click', function () {
+    var text = $('#pasteText').value;
+    var name = $('#pasteName').value.trim() || 'pasted-products.csv';
+    state.errors = [];
+    if (!text.trim()) {
+      state.errors.push({ name: name, error: 'Paste the CSV text first. It starts with handle or handleId.' });
+      render();
+      return;
+    }
+    if (addParsed(name, text)) {
+      $('#pasteText').value = '';
+      state.pvIndex = 0;
+    }
+    render();
+  });
+
+  $('#files').addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('button[data-remove]') : null;
+    if (!btn) return;
+    state.src = null; state.name = ''; state.pvIndex = 0; state.out = null;
+    state.errors = [];
+    render();
+  });
+
+  $('#dlShopify').addEventListener('click', function () {
+    var out = state.out || buildOutputs();
+    if (!out) return;
+    saveBlob('wix-products-shopify.csv', new Blob([out.sh.csv], { type: 'text/csv;charset=utf-8' }));
+  });
+
+  $('#dlWoo').addEventListener('click', function () {
+    var out = state.out || buildOutputs();
+    if (!out) return;
+    saveBlob('wix-products-woocommerce.csv', new Blob([out.woo.csv], { type: 'text/csv;charset=utf-8' }));
+  });
+
+  ['#wixUnit', '#wooUnit', '#appendInfo'].forEach(function (id) {
+    $(id).addEventListener('change', function () { state.out = null; renderBoard(); renderPreview(); });
+  });
+  $('#pvSelect').addEventListener('change', function () {
+    state.pvIndex = parseInt(this.value, 10) || 0;
+    renderPreview();
+  });
+  $('#tabShopify').addEventListener('click', function () { state.tab = 'shopify'; renderPreview(); });
+  $('#tabWoo').addEventListener('click', function () { state.tab = 'woo'; renderPreview(); });
+  $('#pvCopy').addEventListener('click', function () {
+    var text = previewText();
+    var btn = this;
+    function done(ok) {
+      btn.textContent = ok ? 'Copied' : 'Select and copy';
+      setTimeout(function () { btn.textContent = 'Copy'; }, 1600);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+    } else { done(false); }
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
