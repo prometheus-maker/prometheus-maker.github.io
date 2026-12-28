@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T16:58:42Z",
+ "updated": "2026-12-28T08:07:24Z",
  "apps": [
   {
    "id": "d82d2c6b-4af1-4331-b0f9-9b1e65b1ee88",
@@ -17,7 +17,7 @@
   {
    "id": "945ed60a-68b2-4aef-9183-1e1bedec95ad",
    "name": "Course Backup",
-   "line": "Back up every course, step and student progress",
+   "line": "Back up your courses, lesson text and students",
    "icon": "https://static.wixstatic.com/media/a1a0a7_d6c8218443c2478497792428dcded228~mv2.png"
   },
   {
