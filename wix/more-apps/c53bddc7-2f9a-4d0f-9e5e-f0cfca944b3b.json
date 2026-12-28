@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T17:10:14Z",
+ "updated": "2026-12-28T17:20:47Z",
  "apps": [
   {
    "id": "531723e6-cbd7-4b07-96cf-056e1eed60ae",
@@ -23,7 +23,7 @@
   {
    "id": "9077f88d-889d-4ec9-831d-0467cf2c4000",
    "name": "Room Guard",
-   "line": "Stops two bookings taking the same room dates",
+   "line": "Stop double booking a shared room or studio",
    "icon": "https://static.wixstatic.com/media/a1a0a7_77ae0fb02df94ad98856edbf9ef90057~mv2.png"
   },
   {
