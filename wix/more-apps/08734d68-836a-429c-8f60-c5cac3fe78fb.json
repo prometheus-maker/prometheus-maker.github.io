@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-28T08:02:13Z",
+ "apps": [
+  {
+   "id": "04f818fd-a7b1-4688-934b-0aca4076b1f7",
+   "name": "Nutrition Label & Allergens",
+   "line": "Allergen and nutrition labels from ingredients",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4f77679c1f174c748854c5e21e43eacc~mv2.png"
+  },
+  {
+   "id": "8362ed62-79a6-404e-993e-e18497127e38",
+   "name": "Lot Expiry",
+   "line": "Lot codes and expiry dates for every product",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a6bbf389ffaa4b8a99e30d2f1d743053~mv2.png"
+  },
+  {
+   "id": "39369615-1011-4d60-95c8-95e132e82550",
+   "name": "Low Stock Alert",
+   "line": "Low stock alerts and one reorder list",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c26fa671764b42f8901e5324719be8b2~mv2.png"
+  },
+  {
+   "id": "18fbc0cc-e32f-4e7b-9128-2d3bc422978a",
+   "name": "Bakery",
+   "line": "Show what is fresh today and mark what sold out",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_e0d7496b8e2049159264c18623015e81~mv2.png"
+  },
+  {
+   "id": "00c0b70e-d058-4afe-befc-f29cd3264aa2",
+   "name": "Reorder",
+   "line": "Low stock list, supplier orders, goods received",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a33c19ee46ba41578e8bbf3f957e5980~mv2.png"
+  },
+  {
+   "id": "fe5fc097-1326-4312-a9d4-14e959177b46",
+   "name": "Shelf Labels",
+   "line": "Print shelf labels with prices and barcodes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_71a1e54e671b42ddbed789e105e97fbc~mv2.png"
+  }
+ ]
+}
