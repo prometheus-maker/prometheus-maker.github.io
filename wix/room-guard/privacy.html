@@ -1,37 +1,42 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Privacy Policy: Room Guard for Wix</title>
-<meta name="description" content="Privacy Policy for the Room Guard app on Wix.">
+<title>Privacy Policy: Room Guard: Room Booking for Wix</title>
+<meta name="description" content="Privacy Policy for the Room Guard: Room Booking app on Wix.">
 <link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css">
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
-<h1>Privacy Policy: Room Guard</h1>
-<p>Effective date: 2026-11-08</p>
-<p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
-<p>Contact: prometheus.maker@proton.me</p>
-<p>This policy describes what the Room Guard app (&quot;the app&quot;) does with data.</p>
+<h1>Privacy Policy: Room Guard: Room Booking</h1>
+<p>Effective date: 2026-12-28 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
+<p>This policy describes what the Room Guard: Room Booking app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app stops two services that share one room from being booked at overlapping times. You choose which services share a room on a page in your Wix dashboard. When someone makes or moves a booking, Wix asks the app whether the room is free; the app looks at the bookings already on your site for the other services in that room and answers yes or no. It never creates, changes or cancels bookings.</p>
+<p>You say which services share a room. When someone makes or moves a booking, Wix asks the app whether the room is free. The app looks at the other bookings in that room, and at the classes on your calendar, and answers yes or no. It never creates, changes or cancels bookings.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Services and resources: the names of your services and of the resources (rooms, equipment) they use, so you can pick them and so the app can suggest rooms.</li>
-<li>The booking being checked: its service, session ID and start and end time. The app does not read the client&#x27;s name, email or phone for this check.</li>
-<li>Existing bookings: the service, status, start and end time of bookings for the services in the same room. On the paid plan, the double-booking board also shows the client&#x27;s name on those bookings, inside your dashboard only; it is not stored.</li>
-<li>Your rooms and options: stored as one item in a collection in your site&#x27;s own database (CMS), named &quot;Room Guard settings&quot;.</li>
-<li>Refused bookings (paid plan only): when the app refuses a booking, it adds a row to a collection on your site named &quot;Room Guard blocked attempts&quot; with the room name, the service ID, the requested start and end time, and the ID of the booking and service that already held the room. No client names or contact details.</li>
+<li>Services and resources (rooms, equipment): their names, so you can pick them and the app can suggest rooms.</li>
+<li>The booking being checked: service, session, place, start and end time, the resources Wix gave it, the language of the visit, and who is booking as Wix&#x27;s own internal number: the signed-in member or the visitor&#x27;s browser. No name, email or phone number; Wix leaves those out.</li>
+<li>Existing bookings around that time: Wix sends them to the app together with their contact details. For the check the app uses only the service, session, state, place, resources, times and the internal number of who booked, and keeps none of it.</li>
+<li>Classes on your calendar: service, session and times.</li>
+<li>On the paid plan, the Double bookings tab shows the client&#x27;s name on overlapping bookings. The app does not store it.</li>
 <li>Plan status: the app asks Wix whether your site is on the free or the paid plan.</li>
+<li>If you ask Wix&#x27;s assistant (Aria) about your rooms, the app hands it your rooms. On the paid plan it also hands over the overlapping bookings of the next 60 days: service, time, number of people and the client&#x27;s name, or the email address when there is no name. It answers only people who manage the site.</li>
 </ul>
-<h2>Data the app does not collect</h2>
-<p>The app has no servers and no database of its own; its checks run on Wix&#x27;s platform. It does not send any data to the developer or to any third party. It uses no analytics, no tracking, no third-party scripts, no advertising and sets no cookies on your visitors.</p>
-<h2>Sharing</h2>
-<p>We do not sell or share data. The only parties involved are you and Wix. Wix processes data under its own privacy policy (<a href="https://www.wix.com/about/privacy" target="_blank" rel="noopener">https://www.wix.com/about/privacy</a>). Payments for the paid plan are handled by Wix; the developer does not receive card details.</p>
-<h2>Retention and deletion</h2>
-<p>Your rooms and the refused-bookings log stay in your site&#x27;s collections until you delete them in the CMS or uninstall the app. The developer holds no data, so there is nothing for the developer to delete.</p>
-<h2>Children</h2>
-<p>The app is a business tool for site owners and is not directed at children.</p>
+<h2>What is stored on your site</h2>
+<p>In the app&#x27;s own collections in your site&#x27;s database:</p>
+<ul>
+<li>your rooms and options;</li>
+<li>the last plan Wix reported, so your rooms stay guarded when Wix is slow to answer;</li>
+<li>the times when a booking could not be checked, at most the last 50;</li>
+<li>whether you were asked for a review or left one;</li>
+<li>on the paid plan, a list of refused bookings: room, service, the times asked for, whether it was a new booking or a move, and the service and booking number that already held the room. No names or contact details.</li>
+</ul>
+<p>Your browser keeps a note that you closed the &quot;How it works&quot; box.</p>
+<h2>Where the data goes</h2>
+<p>Everything is read and written through Wix&#x27;s own services. The developer receives no bookings and no client data, and nothing is sold or shared. Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. These install details are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date; write to the address above if you want them deleted. The list of our other apps on the app&#x27;s page comes from our website, which is hosted by GitHub, and its icons come from Wix. Like every request on the web these show your IP address; they carry nothing about your bookings. The app uses no analytics and no advertising, and sets no cookies on your visitors. Payments for the paid plan are handled by Wix.</p>
+<h2>Keeping and removing data</h2>
+<p>Rooms and the list of refused bookings stay in your site&#x27;s database until they are deleted there. The app has no button to clear the list: write to us and we will help.</p>
 <h2>Changes</h2>
-<p>If the app changes what it does with data, this policy will be updated before the change is released and the effective date will change.</p>
+<p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <h2>Contact</h2>
-<p>Questions or requests: prometheus.maker@proton.me.</p>
-<p class="mut">Room Guard: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<p>Questions: prometheus.maker@proton.me.</p>
+<p class="mut">Room Guard: Room Booking: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
