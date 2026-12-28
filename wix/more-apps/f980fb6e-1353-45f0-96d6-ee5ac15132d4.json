@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-28T12:58:28Z",
+ "apps": [
+  {
+   "id": "a169994e-1e3f-4f8e-9e3c-303448f1b735",
+   "name": "Donor Wall",
+   "line": "Thank every recent donor by name on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9060e5612d6141669cd5f45c3ffb2978~mv2.png"
+  },
+  {
+   "id": "29e56d03-4f98-4481-88c9-07c5cc5050c7",
+   "name": "Membership Card",
+   "line": "Digital membership card with a QR code",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0258220aa9954f9eb257d59b1e5e80be~mv2.png"
+  },
+  {
+   "id": "2c084656-0031-4441-a730-3692e078b66d",
+   "name": "Member Directory for Clubs",
+   "line": "Searchable club member directory with profiles",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4af713f35d9d42369d0549410cfd524b~mv2.png"
+  },
+  {
+   "id": "8d635573-2c21-44db-b236-a41c7801c21f",
+   "name": "Club Membership",
+   "line": "See who renewed and who is due this club year",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7b7e020af88e4db1b7fd41c4b9090e9d~mv2.png"
+  },
+  {
+   "id": "4cab9d2f-ed9b-42c6-acf5-229b74fa69ba",
+   "name": "Badge Wall",
+   "line": "Members grouped by badge on a live badge wall",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bd8fc3d1a793426086e35deac53b1b8a~mv2.png"
+  },
+  {
+   "id": "13fb0a5f-7066-4e76-ab4c-822e7d6dd751",
+   "name": "Gift Membership",
+   "line": "Gift codes that start a Pricing Plans member",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a1651c91f5434cdbaf66843434580eb4~mv2.png"
+  }
+ ]
+}
