@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-28T12:30:36Z",
+ "apps": [
+  {
+   "id": "39369615-1011-4d60-95c8-95e132e82550",
+   "name": "Low Stock Alert",
+   "line": "Low stock alerts and one reorder list",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c26fa671764b42f8901e5324719be8b2~mv2.png"
+  },
+  {
+   "id": "61da87c5-8ee3-466f-9610-280056fc77be",
+   "name": "HS Code",
+   "line": "Customs invoices from your Wix store orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cec57f661c67476fbf5fa181c80eeeaf~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "00c0b70e-d058-4afe-befc-f29cd3264aa2",
+   "name": "Reorder",
+   "line": "Low stock list, supplier orders, goods received",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a33c19ee46ba41578e8bbf3f957e5980~mv2.png"
+  },
+  {
+   "id": "8362ed62-79a6-404e-993e-e18497127e38",
+   "name": "Lot Expiry",
+   "line": "Lot codes and expiry dates for every product",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a6bbf389ffaa4b8a99e30d2f1d743053~mv2.png"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T09:11:50Z",
+ "updated": "2026-12-28T12:30:35Z",
  "apps": [
   {
    "id": "25bb8d59-00ad-4763-83b0-0dadc25be8ff",
@@ -29,7 +29,7 @@
   {
    "id": "8e1eb869-3e48-49b3-aed6-362c80fe7acf",
    "name": "Testimonial Slider",
-   "line": "Your best quotes in a slider with star ratings",
+   "line": "Show and collect testimonials with star ratings",
    "icon": "https://static.wixstatic.com/media/a1a0a7_2d77d884aa5a4936af983c4dec37bb4a~mv2.png"
   },
   {
