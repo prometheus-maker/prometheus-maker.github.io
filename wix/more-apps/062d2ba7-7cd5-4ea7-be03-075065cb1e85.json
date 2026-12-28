@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-23T09:53:42Z",
+ "updated": "2026-12-28T05:50:54Z",
  "apps": [
   {
    "id": "a8dd90c9-8cc7-4cad-99d0-dfdb1a4cb320",
@@ -11,7 +11,7 @@
   {
    "id": "ebc117c0-49ba-4dcf-afd3-95ab454444fa",
    "name": "Snow Effects",
-   "line": "Snowfall effect for Christmas and the holidays",
+   "line": "Winter snowfall on every page of any website",
    "icon": "https://static.wixstatic.com/media/a1a0a7_7976cf019f16418f9e423762af8e5125~mv2.png"
   },
   {
