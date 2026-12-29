@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T09:11:49Z",
+ "updated": "2026-12-29T19:29:51Z",
  "apps": [
   {
    "id": "4ba2c0de-fdad-46d1-99be-f22eb54b22d7",
@@ -23,7 +23,7 @@
   {
    "id": "7ed53308-28e5-4069-93a9-a70702e89985",
    "name": "Tallymark",
-   "line": "A live tally of signups on your page",
+   "line": "A live sign-up counter from your Wix form",
    "icon": "https://static.wixstatic.com/media/a1a0a7_d4ab366b00924fb5956f964cf1459b14~mv2.png"
   },
   {
