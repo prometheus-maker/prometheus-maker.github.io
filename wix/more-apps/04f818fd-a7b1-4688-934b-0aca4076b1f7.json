@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T20:56:54Z",
+ "apps": [
+  {
+   "id": "fe5fc097-1326-4312-a9d4-14e959177b46",
+   "name": "Shelf Labels",
+   "line": "Print shelf labels with prices and barcodes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_71a1e54e671b42ddbed789e105e97fbc~mv2.png"
+  },
+  {
+   "id": "31bca042-613a-4165-91aa-67c58a33e9fb",
+   "name": "Bulk Edit Menu",
+   "line": "Bulk edit dish prices from a CSV file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0fd8590125824ff5b519716ec25776d1~mv2.png"
+  },
+  {
+   "id": "9a87bbf2-fe01-4c4d-bf13-5792d2c7d8eb",
+   "name": "Menu Limits",
+   "line": "Set a max per dish, per order or per day",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd65d75a160a4ecb899615c0348266b4~mv2.png"
+  },
+  {
+   "id": "08734d68-836a-429c-8f60-c5cac3fe78fb",
+   "name": "Ingredient Inventory",
+   "line": "Cost each dish, track stock and reorder",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8c2ac5ef8b774e7b85ad24ef9a44f6cb~mv2.png"
+  },
+  {
+   "id": "18fbc0cc-e32f-4e7b-9128-2d3bc422978a",
+   "name": "Bakery",
+   "line": "Show what is fresh today and mark what sold out",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_e0d7496b8e2049159264c18623015e81~mv2.png"
+  },
+  {
+   "id": "8362ed62-79a6-404e-993e-e18497127e38",
+   "name": "Lot Expiry",
+   "line": "Lot codes and expiry dates for every product",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a6bbf389ffaa4b8a99e30d2f1d743053~mv2.png"
+  }
+ ]
+}

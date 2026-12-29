@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T20:56:54Z",
+ "apps": [
+  {
+   "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
+   "name": "Bulk Coupon Generator",
+   "line": "Bulk coupon codes for every sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  },
+  {
+   "id": "72fb4461-7d84-4169-b216-669f3550b378",
+   "name": "Sold Count",
+   "line": "Show real sold counts on product pages",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ddca18eb6cbe4c93bc248e488c2f77ea~mv2.png"
+  },
+  {
+   "id": "b237d6f0-bbca-46bf-add8-8f61f4b43574",
+   "name": "Gift Wrap & Message",
+   "line": "Gift wrap and gift message in cart and checkout",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_db2b22797bf34a6ba5ed5ea7fe408aec~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  }
+ ]
+}

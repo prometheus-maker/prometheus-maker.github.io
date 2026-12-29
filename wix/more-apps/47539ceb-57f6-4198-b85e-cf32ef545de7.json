@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T22:39:07Z",
+ "updated": "2026-12-29T20:56:53Z",
  "apps": [
   {
    "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
@@ -29,7 +29,7 @@
   {
    "id": "58e61bef-57eb-4b80-b614-847e2e2512c8",
    "name": "Exit Intent Popup",
-   "line": "Catch leaving visitors with a coupon code",
+   "line": "Show a coupon code as visitors leave your site",
    "icon": "https://static.wixstatic.com/media/a1a0a7_bebf0bd5450c424bb188a3c9c3c6bbe7~mv2.png"
   }
  ]

@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T20:56:54Z",
+ "apps": [
+  {
+   "id": "d30daa5c-af4f-4513-8da2-100e58f4daa7",
+   "name": "Event Import",
+   "line": "Create many events from one spreadsheet",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4cf61cbc2d0745f8a91cda7622b8db2b~mv2.png"
+  },
+  {
+   "id": "ffcd4cc9-c3e0-4ecc-8493-f0f2707a7dac",
+   "name": "Recurring Events",
+   "line": "Copy events to new dates, edit many at once",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63768c131c354f138b7f49ce0af4d294~mv2.png"
+  },
+  {
+   "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
+   "name": "Events Backup",
+   "line": "Every event and guest in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
+  },
+  {
+   "id": "7052672c-b3d6-4e3f-9610-ff385be3c57e",
+   "name": "Guest List for Events",
+   "line": "Guest list and RSVP list per event, CSV export",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_17aca25939a44c388285cc5d636a1f91~mv2.png"
+  },
+  {
+   "id": "0727f7c4-bb32-4f24-b11d-b444b0dcb2d3",
+   "name": "Guest List Import",
+   "line": "Import your event guests from a spreadsheet",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bc680aa8987145c2b7ed72bea660e220~mv2.png"
+  },
+  {
+   "id": "bdc6a6e3-a88c-4138-8e32-48b33ab26b3e",
+   "name": "Event Add-ons",
+   "line": "Sell meals, parking and merch with tickets",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0ce7ade783174bb5b62d4d8d39aec734~mv2.png"
+  }
+ ]
+}
