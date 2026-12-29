@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T09:15:31Z",
+ "updated": "2026-12-29T20:33:03Z",
  "apps": [
   {
    "id": "a169994e-1e3f-4f8e-9e3c-303448f1b735",
@@ -17,7 +17,7 @@
   {
    "id": "35d5265d-78d8-4d2c-b75a-87124bfc843c",
    "name": "Team Fundraising",
-   "line": "Supporters run their own pages for one campaign",
+   "line": "A page and a total for every supporter",
    "icon": "https://static.wixstatic.com/media/a1a0a7_11e80ecfdf2447ba89ed8705fd93c298~mv2.png"
   },
   {

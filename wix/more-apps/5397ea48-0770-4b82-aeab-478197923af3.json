@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T20:33:02Z",
+ "apps": [
+  {
+   "id": "ed74d3bc-8610-46e7-9fab-4bfd12653e5d",
+   "name": "Repair Tickets",
+   "line": "Numbered tickets, a receipt, a status page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3f299c9a2d124206a5e159445ce499a6~mv2.png"
+  },
+  {
+   "id": "5743407e-3166-44a9-8da5-11de4995e4f1",
+   "name": "Returns Portal",
+   "line": "Self-serve RMA returns, refunds and exchanges",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d0bb161ebaeb44758149b882d7b50a45~mv2.png"
+  },
+  {
+   "id": "e7cdb9ce-44c2-44af-849d-cf1a77e7c887",
+   "name": "Product Enquiry & Q&A",
+   "line": "A question form and inbox for every product",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_785d7e7f3d734244a2b768a1a55e2bea~mv2.png"
+  },
+  {
+   "id": "8d6bab18-ccd9-4cdd-9f93-5cbd9fe3b401",
+   "name": "EU Withdrawal Button & Log",
+   "line": "An EU cancel button and a request log",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b3b231fffa344e1a9726276c553d25ff~mv2.png"
+  },
+  {
+   "id": "31883c6a-082b-407d-8609-17bb36857636",
+   "name": "Pack & Ship",
+   "line": "Packing slips and pick lists from your orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ca84ccc9bd7480f9dea577f59323293~mv2.png"
+  },
+  {
+   "id": "00c0b70e-d058-4afe-befc-f29cd3264aa2",
+   "name": "Reorder",
+   "line": "Low stock list, supplier orders, goods received",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a33c19ee46ba41578e8bbf3f957e5980~mv2.png"
+  }
+ ]
+}
