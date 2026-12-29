@@ -6,16 +6,15 @@
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../meal-plans/">This app</a></header>
 <p class="mut"><a href="./">All Meal Plans: Restaurant Subs guides</a> · <a href="../support.html">Support</a></p>
 <h1>Why a checkout was stopped</h1>
-<p>At checkout the app checks the signed-in member's meal balance before the order goes through. When the balance cannot cover the order, Wix stops the checkout and shows the member a short message.</p>
-<h2>The three messages</h2>
-<h3>Your meal plan is not active right now. Renew it or pay for this order normally.</h3>
-<p>The member has no live plan period in Pricing Plans. The plan may have ended, may not have started yet, or the member may never have bought it.</p>
-<h3>You have used all N meals in this plan period. Your balance refills on a date.</h3>
-<p>The member has spent every meal the plan covers in the current period. The message names the day the next period starts.</p>
-<h3>Only N of your M meals are left this period.</h3>
-<p>The cart asks for more meals than the balance still holds. Ask the member to lower the number of covered meals in the order.</p>
+<p>Before an order goes through, the app checks how many meals the signed-in member has left. When the order has more dishes than that, it is stopped and the member reads a short message. Members without a connected plan are never stopped.</p>
+<h2>The two messages</h2>
+
+<h3>Your meal plan has no meals left in this period (10 of 10 used). Your meals refill on a date.</h3>
+<p>The member has spent every meal the plan covers in the current period. The message names the day the meals refill, or the day the plan ends.</p>
+<h3>This order has more meals (3) than your plan has left in this period (2). Take some out to go on.</h3>
+<p>Every dish from your Wix menu counts as one meal, drinks too. Ask the member to take some out. A plan with no meals left cannot be used to buy one more dish at full price while the member is signed in.</p>
 <h2>How the check runs</h2>
-<p>The check runs on your site's server each time a checkout is validated. It reads the member's plan order and the member's orders in the current period. If the check cannot answer in time, the order goes through rather than holding up the till.</p>
+<p>The check runs on your site's server each time a checkout is validated. It reads the member's plan order and the member's orders in the current period. If the check cannot answer in time, the order goes through rather than holding up the till, and can cost the full price.</p>
 <h2>What to do for the member</h2>
 <ol>
 <li>Open the member's plan in Pricing Plans and check the status and end date.</li>
@@ -23,7 +22,7 @@
 <li>Ask the member to reload the page and order again.</li>
 </ol>
 <h2>See the log (Premium)</h2>
-<p>On Premium the dashboard has a <b>Subscribers and blocked checkouts</b> card. Press <b>Blocked log</b> to see each stopped checkout with the time, the member, the reason and the message the member saw.</p>
+<p>On Premium the dashboard has a <b>Subscribers and stopped orders</b> card. Press <b>Stopped orders</b> to see the newest 100 with the time, the member, the reason and the message the member read.</p>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
