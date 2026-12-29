@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T08:31:34Z",
+ "updated": "2026-12-29T17:23:45Z",
  "apps": [
   {
    "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
@@ -23,7 +23,7 @@
   {
    "id": "499dd3ff-0e43-4d88-a52f-c6865bcbbc77",
    "name": "Popular Dishes",
-   "line": "Your menu ranked by real orders, updated daily",
+   "line": "Your menu ranked by real online orders",
    "icon": "https://static.wixstatic.com/media/a1a0a7_56d1c4feb94b4064924515df50d9f921~mv2.png"
   },
   {
