@@ -5,27 +5,31 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Timed Entry: Arrival Slots</h1>
-<p>Effective date: 2026-12-09</p>
-<p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
-<p>Contact: prometheus.maker@proton.me</p>
-<p>This policy describes what the Timed Entry: Arrival Slots app (&quot;the app&quot;) does with data.</p>
+<p>Effective date: 2026-12-29 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
 <h2>What the app does</h2>
-<p>The app splits an event into arrival time windows. You set the windows and their places in your site&#x27;s dashboard, the app creates them as free ticket types on the event, and a widget on your site shows visitors the windows with the spots left.</p>
+<p>The app splits an event into arrival time slots. You set them in your site&#x27;s dashboard, the app saves them as free ticket types of your event in Wix Events, and a block on your site shows visitors the slots with the places left.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Events: the app reads the list of events on your site with the app&#x27;s own token, so you can pick one in the dashboard. It reads the event&#x27;s name and dates to fill that list.</li>
-<li>Arrival slots: each window is a ticket type on the event, with its name, time, and place limit. Wix Events stores it; the app&#x27;s backend keeps no separate copy.</li>
-<li>Spots left: the app reads the unsold count of each ticket type from your site and shows it in the dashboard and in the widget.</li>
-<li>Guests (Premium door list): for an arrival slot, the app reads that slot&#x27;s tickets from Wix Events (guest name, ticket number, order number) to build the door list, and writes a guest&#x27;s check-in state back to Wix Events when you check them in or undo it. The app keeps no copy of this: the list is read again from Wix Events on each request, and the CSV is built for that request and sent to your browser.</li>
-<li>Visitors: the widget asks the app&#x27;s route for the event&#x27;s slots and receives each window&#x27;s name, time and spots left. No visitor identity, IP address or device detail is stored by the app, and it sets no cookies of its own. If a request fails, the app logs an error line (the error message and Wix&#x27;s response body) to the hosting platform&#x27;s logs.</li>
-<li>Plan status: the app asks its backend whether your site is on the free or the paid plan, and the backend answers with that one fact.</li>
-<li>Account: the dashboard runs inside your account, and the platform identifies the signed-in user to it in the usual way.</li>
+<li><strong>Events.</strong> Our server reads your events that sell tickets (name, dates, time zone, page address) so that you can pick one, and so that the block can show its slots.</li>
+<li><strong>Arrival slots.</strong> Each slot is a ticket type of your event, with its name, time and number of places. Wix Events keeps it. We keep no copy.</li>
+<li><strong>Places left.</strong> The server reads from Wix how many places of a slot are sold or held in an order that is being paid.</li>
+<li><strong>Guests (Premium).</strong> When you open the door list of a slot, the server reads that slot&#x27;s valid tickets from Wix Events: guest name, ticket number, order number and whether the guest is checked in. It passes them to your dashboard, and as a CSV file if you ask for one. When you check a guest in, or undo it, that is saved in Wix Events. We keep no copy. Only people who run your site get this list.</li>
+<li><strong>Settings of the block:</strong> the chosen event, your heading and your link. Wix stores them with your site.</li>
+<li><strong>Your plan:</strong> whether your site is on the free plan or Premium. The server keeps this in its memory for a short time, and for up to one day when Wix does not answer.</li>
 </ul>
-<p>The app sends no e-mail and shares no data with third parties.</p>
-<h2>Keeping and removing data</h2>
-<p>Arrival slots live on your events for as long as you keep them. Removing a slot in the dashboard deletes its ticket type and the place limit with it. Removing the app leaves the ticket types you created on your events; delete them in the dashboard first if you do not want them. Nothing else about you or your visitors is kept by the app.</p>
-<h2>Questions</h2>
-<p>Write to prometheus.maker@proton.me.</p>
+<h2>Site visitors</h2>
+<p>The block asks our server for the slots of an event and gets their day, time and places left. It learns nothing about guests, about hidden slots or about hidden events. It sets no cookies and tracks nobody.</p>
+<h2>In your own browser</h2>
+<p>The dashboard page keeps in your browser whether you were asked for a review or closed that question.</p>
+<h2>Error notes</h2>
+<p>If a request fails, the server writes a short error line to the log of Wix&#x27;s hosting. It is meant for finding faults and holds no guest names.</p>
+<h2>Where the data goes</h2>
+<p>Your events, slots and guest lists stay within Wix&#x27;s systems, except the CSV file you download yourself. The app sends your guests no email. Nothing is sold or used for advertising. The list of our other apps on the dashboard page is loaded from our public website, which is hosted by GitHub; that request says nothing about your site.</p>
+<p>Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. These install details are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date; write to the address above if you want them deleted.</p>
+<h2>Removing the app</h2>
+<p>The slots stay in your event as normal ticket types, and Wix goes on selling them. Remove them in the app first if you do not want them, or later in Wix Events. Sold tickets are not touched.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <p class="mut">Timed Entry: Arrival Slots: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
