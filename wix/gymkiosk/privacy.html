@@ -5,29 +5,37 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Gym Kiosk: Self Check-In</h1>
-<p>Effective date: 2026-11-13</p>
-<p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
-<p>Contact: prometheus.maker@proton.me</p>
+<p>Effective date: 2026-12-29 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the Gym Kiosk: Self Check-In app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app turns a page of your site into a self check-in screen for a tablet at your door. A member types their email or phone number (or, on the paid plan, scans a membership pass) and sees their first name and plan status. Each check-in is written to a log on your own site, which you see in your dashboard.</p>
+<p>The app turns a page of your site into a self check-in screen for a tablet at your door. A member types their email or phone number, types or scans a key tag, or (on a paid plan) scans a membership pass, and sees their first name and plan status. Each check-in is written to a log on your own site, which you see in your dashboard.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Contacts and members: to find the person who checks in, the app&#x27;s backend searches your site&#x27;s contacts for that exact email or phone number and reads the matching member. It never lists or returns other people.</li>
-<li>Plan orders: the backend reads that member&#x27;s Pricing Plans orders (plan name, status, start, end and renewal dates, payment status) to decide what the screen shows.</li>
-<li>Bookings (paid plan): the backend reads that member&#x27;s bookings for today, marks the next one attended, and reads plan balances (sessions left).</li>
-<li>Check-in log: each check-in (time, full name, plan, result, class, contact ID) is stored in a data collection on your own site. Only you and the app can read it; you can delete rows in your CMS at any time.</li>
-<li>Kiosk settings: the kiosk code you make in the dashboard, your site&#x27;s time zone and a cached copy of your plan status are stored in a second data collection on your site.</li>
-<li>On the tablet: the kiosk code is kept in that browser&#x27;s local storage so the screen stays unlocked.</li>
+<li><strong>Contacts and members.</strong> To find the person who checks in, the app&#x27;s backend searches your site&#x27;s contacts for that exact email or phone number and reads the matching member. If your contacts have a field named CheckInId, the backend also compares the typed or scanned code with it. To find that field, the app looks through the custom fields of your contacts. The check-in screen never lists other people.</li>
+<li><strong>Plan orders.</strong> The backend reads that member&#x27;s Pricing Plans orders (plan name, status, start, end and renewal dates, payment status) to decide what the screen shows.</li>
+<li><strong>Bookings (paid plans).</strong> The backend reads that member&#x27;s bookings for today by contact or email, marks one attended, and reads how many sessions are left.</li>
+<li><strong>Check-in log.</strong> The time, full name, plan, result, class and contact ID of each check-in are stored in a data collection on your site.</li>
+<li><strong>Key tags.</strong> Each tag you assign is stored in a second collection on your site: the code, the member&#x27;s name and email, their contact and member IDs, and the date.</li>
+<li><strong>Kiosk settings.</strong> A third collection on your site holds the kiosk code, your site&#x27;s time zone, a copy of your plan status, the CheckInId setting, and notes on whether you were asked for a review of the app, closed that question, or left one. If your site has left a review, our server may write the last of these notes.</li>
+<li><strong>On the tablet.</strong> The kiosk code is kept in that browser&#x27;s storage so the screen stays unlocked. If a member scans with the camera, the picture is read on the tablet itself and is not sent or stored.</li>
+<li><strong>In your own browser.</strong> The dashboard page keeps whether you have seen the introduction and whether you hid a card for the month.</li>
+<li><strong>Your published pages.</strong> When you open the dashboard page, the backend looks at public pages of your site to see whether the check-in screen is there.</li>
 </ul>
+<p>Only people who can manage your site&#x27;s data, and the app itself, can read the three collections.</p>
 <h2>Site visitors</h2>
-<p>The check-in screen shows only the first name and plan status of the person who just checked in, and clears itself after a few seconds. It sets no cookies and does not track anyone.</p>
+<p>The check-in screen shows only the first name and plan details of the person who just checked in, and clears itself after a few seconds. It sets no cookies and does not track anyone.</p>
 <h2>Where the data goes</h2>
-<p>Everything stays inside your Wix site. The developer never receives your members, contacts, orders or log, and nothing is shared with anyone else.</p>
+<p>Your contacts, members, orders, bookings, key tags and check-in log are kept on your Wix site. The app&#x27;s backend, which Wix hosts, reads them for the check-in and stores no copy elsewhere. If something fails, the app&#x27;s error log at Wix can hold an internal member or contact ID. To check that the app works, or to look into a fault, the developer can read the app&#x27;s three collections on your site with the app&#x27;s own access.</p>
+<p><strong>Feature requests.</strong> If you send a request under &quot;Ask for a feature&quot;, its text, the reply email if you give one, and a one-way code made from your site&#x27;s ID go to the developer&#x27;s request log, which is hosted by Cloudflare. Each time you open the dashboard page, it sends that code to the log to show your earlier requests. Requests have no fixed end date; write to the address above if you want them deleted.</p>
+<p><strong>Our other apps.</strong> The list of our other apps on the dashboard page is loaded from our public website, which is hosted by GitHub; that request says nothing about your site.</p>
+<p><strong>Installs.</strong> Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. These install details are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date; write to the address above if you want them deleted.</p>
+<p>Nothing is sold or used for advertising.</p>
+<h2>Keeping and removing data</h2>
+<p>The app deletes no check-ins by itself. You can delete rows of the log in your site&#x27;s CMS at any time, and remove key tags in the dashboard. After you remove the app, the check-in screen stops working and reads nothing more.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version is posted at this address with a new effective date.</p>
-<h2>Contact</h2>
-<p>Questions: prometheus.maker@proton.me.</p>
+<h2>Questions</h2>
+<p>Write to prometheus.maker@proton.me.</p>
 <p class="mut">Gym Kiosk: Self Check-In: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
