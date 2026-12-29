@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-28T08:02:13Z",
+ "updated": "2026-12-29T21:24:49Z",
  "apps": [
   {
    "id": "04f818fd-a7b1-4688-934b-0aca4076b1f7",
    "name": "Nutrition Label & Allergens",
-   "line": "Allergen and nutrition labels from ingredients",
+   "line": "EU and US food labels with allergens, to print",
    "icon": "https://static.wixstatic.com/media/a1a0a7_4f77679c1f174c748854c5e21e43eacc~mv2.png"
   },
   {
