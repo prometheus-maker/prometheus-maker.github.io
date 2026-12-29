@@ -5,23 +5,29 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Event Scheduler</h1>
-<p>Effective date: 2026-12-13</p>
-<p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
-<p>Contact: prometheus.maker@proton.me</p>
+<p>Effective date: 2026-12-29 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the Event Scheduler app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app reads your Wix Events draft events, stores a publish time for the events you schedule, and publishes an event through Wix Events when its time arrives.</p>
+<p>The app is a page in your Wix dashboard. It was made to publish draft Wix events at a time you choose. At the moment it cannot do that, because Wix keeps draft events to its own apps. Today the page says so and lists your upcoming and running events.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Event data: the ID, title, status and publish time of the draft events you schedule, read from Wix Events through the Wix API.</li>
-<li>Schedule rows: the event ID and the publish time you set, stored in your site's own app data collections.</li>
-<li>Publish log: the event ID, the action and the time of each publish, stored in your site's own app data collections.</li>
-<li>Plan status: the app asks its backend on Wix whether your site is on the free or the paid plan. The backend stores nothing about your visitors.</li>
+<li><strong>Your events.</strong> When you open the page, it reads your upcoming and running events from Wix Events: title, state, start, end and time zone. It also asks Wix for your draft events, which Wix refuses at the moment. The app does not read guests, orders or tickets.</li>
+<li><strong>Your site&#x27;s time zone,</strong> read from Wix.</li>
+<li><strong>Your plan:</strong> the app asks Wix whether your site is on the free or the paid plan, and what the plans cost.</li>
 </ul>
+<h2>What is stored on your site</h2>
+<p>The app has two lists in its own storage on your Wix site. One is for schedules: the event&#x27;s number, title and start, the time to publish it and when it was published. The other is for the log of publishes; it also remembers whether you were asked for a review. As nothing can be scheduled, the schedules and the log are empty unless something was saved in them before. Visitors of your site cannot read them.</p>
+<h2>In your own browser</h2>
+<p>Your browser keeps whether you closed the short introduction.</p>
 <h2>Site visitors</h2>
-<p>The app does not run on your public pages, does not set cookies, does not track visitors and does not record anything about them. It only publishes events in Wix Events.</p>
+<p>The app does not run on your public pages. It sets no cookies, tracks nobody and records nothing about visitors.</p>
+<h2>The developer&#x27;s server</h2>
+<p>A program on the developer&#x27;s own server looks every ten minutes which sites are on the paid plan. For a site on the paid plan it asks Wix for the draft events and the schedules, to publish what is due. It keeps a log with counts and error messages; an error message can contain the title of an event.</p>
+<p>Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. These install details are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date; write to the address above if you want them deleted.</p>
 <h2>Where the data goes</h2>
-<p>Nowhere outside Wix. The developer never receives your events, schedules or log, and nothing is shared with anyone else.</p>
+<p>Apart from what is said above about the developer&#x27;s server, your events stay within Wix. Nothing is sold or used for advertising. The list of our other apps on the dashboard page is loaded from our public website, which is hosted by GitHub; that request says nothing about your site, but GitHub sees the internet address of your browser, as any website does.</p>
+<h2>Deleting</h2>
+<p>Remove a schedule in the app to delete it. For the log, or everything the app stored, write to the address above.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version is posted at this address with a new effective date.</p>
 <h2>Contact</h2>
