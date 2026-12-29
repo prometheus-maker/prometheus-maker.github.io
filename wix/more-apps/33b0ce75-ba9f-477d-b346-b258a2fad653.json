@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T05:34:50Z",
+ "updated": "2026-12-29T18:33:52Z",
  "apps": [
   {
    "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
@@ -17,7 +17,7 @@
   {
    "id": "ffcd4cc9-c3e0-4ecc-8493-f0f2707a7dac",
    "name": "Recurring Events",
-   "line": "Copy an event to many dates, then bulk edit",
+   "line": "Copy events to new dates, edit many at once",
    "icon": "https://static.wixstatic.com/media/a1a0a7_63768c131c354f138b7f49ce0af4d294~mv2.png"
   },
   {
