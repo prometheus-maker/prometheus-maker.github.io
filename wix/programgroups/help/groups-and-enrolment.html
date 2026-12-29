@@ -1,23 +1,23 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>How groups are made when someone enrolls</title>
-<meta name="description" content="What the app does on the Participant Created event, how the group is named and linked, and why a new group can take a moment to appear.">
+<meta name="description" content="What the app does when a person enrolls, how the group is named and linked, and who can read it.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
 <p class="mut"><a href="./">All Program Group Autopilot guides</a> · <a href="../support.html">Support</a></p>
 <h1>How groups are made when someone enrolls</h1>
-<p>The app listens for the Participant Created event from Wix Online Programs. On the free plan it acts only for the one program saved in the dashboard.</p>
-<h2>The first enrollment</h2>
-<p>When someone enrolls in the saved program, the app creates the program's group once. The group is public and named Program: followed by the program title. Wix adds the new participant straight away because the group is public.</p>
-<h2>Later enrollments</h2>
-<p>The app keeps a mapping from program to group. When the next person enrolls, it finds the group it already made and adds the new participant to it. It does not create a second group.</p>
+<p>Wix tells the app when somebody enrolls in an online program. On the free plan it acts only for the one program saved in the dashboard.</p>
+<h2>The group</h2>
+<p>The app makes the program's group once: when you press Save and create the group, or when the first person enrolls. It is named Program: followed by the program title. New groups are private unless you choose public. Only members can read a private group, but visitors can see that it exists; anybody can read and join a public one.</p>
+<h2>Each enrollment</h2>
+<p>When a person enrolls, the app asks Wix to add them to the group it already made. Wix Groups takes only members with a public profile, and Wix may refuse somebody for another reason, for example in a private group. Then the page says how many are waiting or have a private profile, and Add them now tries again.</p>
 <h2>The link to the program</h2>
-<p>The app links the group to the program, so the group appears in the program's participant area on your site. A group the app did not create is never taken over, renamed or deleted; the card marks it Not created by the app and leaves it alone.</p>
+<p>The app links the group to the program, so the group appears in the program's participant area on your site. A group you connected to a program yourself in Wix is left alone: Wix adds new people there. A group the app did not make is never taken over, renamed or deleted; the card marks it Not made by the app.</p>
 <h2>No group appeared after an enrollment</h2>
 <ul>
 <li>Check that the program is the one saved in the dashboard. The free plan watches one program only.</li>
-<li>Press Reload in the dashboard. A new group can take a few seconds to show up.</li>
-<li>Check that Wix Groups is installed and that site members are allowed to create groups in the Groups settings.</li>
+<li>Look at the group card in the dashboard. If it says No group yet, press Save and create the group.</li>
+<li>Check that Wix Groups is installed. If your site lets only you make groups, the app cannot make one by itself; the button on its page works, because then you make it. People who enrolled meanwhile wait and are not lost.</li>
 </ul>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
