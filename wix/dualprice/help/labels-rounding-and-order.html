@@ -1,25 +1,25 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Change the labels, rounding, order and separator</title>
-<meta name="description" content="Write your own net and gross words, choose net-first or gross-first, pick rounding steps, change the separator and currency, or show amounts only.">
+<meta name="description" content="Write your own net and gross words, choose net-first or gross-first, pick rounding steps, change the separator, or show amounts only.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
-<p class="mut"><a href="./">All Dual Price guides</a> · <a href="../support.html">Support</a></p>
+<p class="mut"><a href="./">All VAT Price guides</a> · <a href="../support.html">Support</a></p>
 <h1>Change the labels, rounding, order and separator</h1>
 <p>Every setting on the dashboard page changes the same line under the product price. The preview box shows the result before you save.</p>
 <h2>Labels</h2>
-<p><b>Net label</b> and <b>Gross label</b> are the words printed next to each amount. The defaults are <i>net</i> and <i>gross</i>. Type the words your buyers use, in any language, for example <i>excl. VAT</i> and <i>incl. VAT</i>, or <i>HT</i> and <i>TTC</i>. Each label holds up to 12 characters. Leave a label empty to hide that word; the amount stays.</p>
+<p><b>Net label</b> and <b>Gross label</b> are the words printed next to each amount. If you leave them as <i>net</i> and <i>gross</i>, visitors read them in the language of your site (21 languages). Type the words your buyers use, for example <i>excl. VAT</i> and <i>incl. VAT</i>, or <i>HT</i> and <i>TTC</i>; your own words stay the same in every language. Each label holds up to 24 characters. The amounts are written the way the language of the page does it.</p>
 <h2>Order</h2>
 <p>Under <b>Order</b> pick <b>Net first</b> or <b>Gross first</b>. Net first prints <b>€100.00 net · €119.00 gross</b>; gross first puts the gross amount and its label first.</p>
 <h2>Separator</h2>
 <p><b>Separator</b> is the mark between the two halves. The default is a middle dot (<i>·</i>); a comma, a slash or a vertical bar work too. Up to 3 characters.</p>
 <h2>Amounts only</h2>
 <p>Turn on <b>Amounts only</b> to show just the two figures with the separator and no label words, for example <b>€100.00 · €119.00</b>. This overrides the labels without clearing them.</p>
-<h2>Rounding of the derived amount</h2>
+<h2>Rounding of the other amount</h2>
 <p>The second figure is the one the app works out; the first is the store price as it is. Pick the rounding for the worked-out figure:</p>
-<ul><li><b>Exact to the cent</b>: the normal result of the VAT sum.</li><li><b>Up to 0.05</b>, <b>Up to 0.10</b> or <b>Up to 0.50</b>: rounds the derived figure up to the next step, the way shelf labels often do. The store price itself is never rounded. With a step, the worked-out figure can differ a little from the one on your invoice; <b>Exact to the cent</b> avoids that.</li></ul>
-<h2>Currency code</h2>
-<p><b>Currency code</b> is a three-letter code such as EUR, USD, GBP or CHF, used in the preview and when a product has no currency of its own. On a live product page the store's own currency decides the symbol, so a product priced in dollars shows <b>$</b> even when the box says EUR.</p>
+<ul><li><b>Exact to the cent</b>: the normal result of the VAT sum, with half a cent going up.</li><li><b>Up to the next 0.05</b>, <b>0.10</b> or <b>0.50</b>: rounds the worked-out figure up to the next step. The store price itself is never rounded, and net never goes above gross. The steps do nothing in currencies without cents. With a step, the worked-out figure can differ from the one on your invoice: €119.00 gross at 20% is €99.17 net, and with steps of 0.50 the line says €99.50. <b>Exact to the cent</b> avoids that.</li></ul>
+<h2>Currency</h2>
+<p><b>Currency</b> is always the currency of your Wix store. The app reads it from Wix; you cannot change it here. When a visitor looks at your store in another currency, the line stays away.</p>
 <p>Press <b>Save</b> after any change. The new line appears on each product page on the next visit.</p>
 <p>More detail: <a href="prices-variants-and-what-changes.html">variants and what the app does not change</a> and <a href="line-not-showing.html">the line is not showing</a>.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
