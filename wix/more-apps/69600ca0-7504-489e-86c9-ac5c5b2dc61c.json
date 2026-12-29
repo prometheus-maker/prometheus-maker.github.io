@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T21:08:38Z",
+ "apps": [
+  {
+   "id": "385c6d7f-66f4-4df0-b22e-d496c91dff12",
+   "name": "Product Catalog",
+   "line": "Printable trade price list for your products",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bd326ab26c28442c86401e1912b19889~mv2.png"
+  },
+  {
+   "id": "39369615-1011-4d60-95c8-95e132e82550",
+   "name": "Low Stock Alert",
+   "line": "Low stock alerts and one reorder list",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c26fa671764b42f8901e5324719be8b2~mv2.png"
+  },
+  {
+   "id": "31883c6a-082b-407d-8609-17bb36857636",
+   "name": "Pack & Ship",
+   "line": "Packing slips and pick lists from your orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ca84ccc9bd7480f9dea577f59323293~mv2.png"
+  },
+  {
+   "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
+   "name": "Bulk Coupon Generator",
+   "line": "Bulk coupon codes for every sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
+  },
+  {
+   "id": "f4d78228-5083-4ca0-adac-8be2488bdd78",
+   "name": "Clearance Section",
+   "line": "Sale price, percent off and end dates",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2ab5cfe1cc93486ab345786acac3555e~mv2.png"
+  },
+  {
+   "id": "13d3656c-eef8-4c99-b0db-90732f1cfbe6",
+   "name": "Restock Board",
+   "line": "Restocked items show on the board automatically",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8f720ab5404140b9ac1c79037ac56d47~mv2.png"
+  }
+ ]
+}

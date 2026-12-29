@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-26T20:13:46Z",
+ "updated": "2026-12-29T21:08:37Z",
  "apps": [
   {
    "id": "5397ea48-0770-4b82-aeab-478197923af3",
    "name": "Warranty Registration & Claims",
-   "line": "Product registration, warranty cards and claims",
+   "line": "Product registration, cards and claims",
    "icon": "https://static.wixstatic.com/media/a1a0a7_72c862760c4e4b39a5c1d10aec83191d~mv2.png"
   },
   {
