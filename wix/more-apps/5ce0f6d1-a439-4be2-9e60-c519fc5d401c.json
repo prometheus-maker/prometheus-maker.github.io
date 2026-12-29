@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T19:02:21Z",
+ "updated": "2026-12-29T20:16:01Z",
  "apps": [
   {
    "id": "9ae694ae-6097-42ff-a749-7e7db56f1b8e",
@@ -17,7 +17,7 @@
   {
    "id": "f96e0491-7390-4ac4-a6f7-e90230d945b6",
    "name": "Media Library Backup",
-   "line": "A dated backup list of every image and file",
+   "line": "Back up your media files and see what's missing",
    "icon": "https://static.wixstatic.com/media/a1a0a7_5c5b601495db44df9f3ded7b9d09b838~mv2.png"
   },
   {
