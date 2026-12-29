@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T19:42:31Z",
+ "updated": "2026-12-29T05:34:50Z",
  "apps": [
   {
    "id": "d3fa5ec3-e24d-4338-8744-6f59974ace44",
@@ -23,7 +23,7 @@
   {
    "id": "c53bddc7-2f9a-4d0f-9e5e-f0cfca944b3b",
    "name": "Team",
-   "line": "Staff cards synced from your booking team",
+   "line": "Staff cards from Wix Bookings, ready to book",
    "icon": "https://static.wixstatic.com/media/a1a0a7_bd2cb974ee054cdd8d41eac89bad28fa~mv2.png"
   },
   {

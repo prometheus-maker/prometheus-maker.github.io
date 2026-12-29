@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T21:58:40Z",
+ "updated": "2026-12-29T05:34:50Z",
  "apps": [
   {
    "id": "5d6edf97-7976-4fb9-bb6f-eeb7dd360a35",
@@ -17,7 +17,7 @@
   {
    "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
    "name": "Weekly Timetable",
-   "line": "Your weekly classes as a timetable on any page",
+   "line": "New term and New Year class timetable",
    "icon": "https://static.wixstatic.com/media/a1a0a7_af25c83af07f41148b0cc784c822ae3e~mv2.png"
   },
   {

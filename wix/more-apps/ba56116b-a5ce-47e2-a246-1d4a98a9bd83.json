@@ -1,17 +1,17 @@
 {
  "v": 1,
- "updated": "2026-12-26T22:23:01Z",
+ "updated": "2026-12-29T05:34:50Z",
  "apps": [
   {
    "id": "58c276ab-ed19-45e2-bd1f-ea1008b11ca8",
    "name": "BMI Calculator",
-   "line": "BMI and healthy weight, in kg or lb, on any page",
+   "line": "BMI and healthy weight for your New Year goals",
    "icon": "https://static.wixstatic.com/media/a1a0a7_447e0b0373ec4c9698b506a8279a2bd5~mv2.png"
   },
   {
    "id": "0cfa9d01-a057-451f-a0fe-108e3319690d",
    "name": "Weekly Timetable",
-   "line": "Your weekly classes as a timetable on any page",
+   "line": "New term and New Year class timetable",
    "icon": "https://static.wixstatic.com/media/a1a0a7_af25c83af07f41148b0cc784c822ae3e~mv2.png"
   },
   {

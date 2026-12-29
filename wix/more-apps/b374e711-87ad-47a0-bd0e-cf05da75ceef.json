@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-26T22:17:25Z",
+ "updated": "2026-12-29T05:34:50Z",
  "apps": [
   {
    "id": "b4d143ec-f4cb-4c2e-96f6-c2cbcc121dc6",
@@ -22,8 +22,8 @@
   },
   {
    "id": "f4d78228-5083-4ca0-adac-8be2488bdd78",
-   "name": "Sale Page",
-   "line": "Every product on sale, on one page",
+   "name": "Clearance Section",
+   "line": "Sale price, percent off and end dates",
    "icon": "https://static.wixstatic.com/media/a1a0a7_2ab5cfe1cc93486ab345786acac3555e~mv2.png"
   },
   {
