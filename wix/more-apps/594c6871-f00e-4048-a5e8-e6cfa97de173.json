@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T19:38:56Z",
+ "apps": [
+  {
+   "id": "d82d2c6b-4af1-4331-b0f9-9b1e65b1ee88",
+   "name": "Program Roster",
+   "line": "Add a whole class from one CSV, no typing",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_edc6518248aa4d26a7dbc880b7fa2920~mv2.png"
+  },
+  {
+   "id": "961e8070-ef81-4318-a44d-cbf0a2d44717",
+   "name": "Learner Portal",
+   "line": "New term: see each learner's progress",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_012f6bd8c6cb4ff28a55f1760ad8c029~mv2.png"
+  },
+  {
+   "id": "945ed60a-68b2-4aef-9183-1e1bedec95ad",
+   "name": "Course Backup",
+   "line": "Back up your courses, lesson text and students",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d6c8218443c2478497792428dcded228~mv2.png"
+  },
+  {
+   "id": "96c68eb0-50b8-48b3-92ec-f3ff3997b14d",
+   "name": "Certificates",
+   "line": "Course completion & attendance certificates",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ee154fd260c34bff9ace87f4166d1bf7~mv2.png"
+  },
+  {
+   "id": "e58de7ac-1048-499c-ae79-4e42d8739f6f",
+   "name": "Exam Player",
+   "line": "Turn your Online Programs quiz into a timed exam",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a37a47d8cbda4f3fbcbb5f95343cf316~mv2.png"
+  },
+  {
+   "id": "3cfcc225-6d07-4804-bc6e-902fd7e79a51",
+   "name": "CSV Quiz Import",
+   "line": "Turn a spreadsheet into a course with quizzes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4349709b26344f3eb0a06efc111cd9fd~mv2.png"
+  }
+ ]
+}

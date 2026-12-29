@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T19:38:56Z",
+ "apps": [
+  {
+   "id": "a7afcc7d-1ecd-49b8-b5ff-860a93ec7d5e",
+   "name": "Omnibus",
+   "line": "Show each product's 30-day lowest price",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cef29c8e4c5e4a8d8f5b406488bf2315~mv2.png"
+  },
+  {
+   "id": "8e9e9836-224f-4cc3-9a5d-c7b668617d98",
+   "name": "E-Invoice",
+   "line": "XRechnung XML and PDF invoices from your orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c29cd34e505941cfa3c706b486980279~mv2.png"
+  },
+  {
+   "id": "087c462c-98e7-46b7-ae1f-70d2ed4db4b1",
+   "name": "Free Shipping Bar & Cart Goal",
+   "line": "A bar showing the amount left for free shipping",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2be4fb17e49347148a85cfdb9b9caff9~mv2.png"
+  },
+  {
+   "id": "07339559-710d-43be-9f00-78ede2c928ce",
+   "name": "Sale Countdown Timer",
+   "line": "Countdown to the end of your holiday sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
+  },
+  {
+   "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
+   "name": "Bulk Coupon Generator",
+   "line": "Bulk coupon codes for every sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
+  }
+ ]
+}

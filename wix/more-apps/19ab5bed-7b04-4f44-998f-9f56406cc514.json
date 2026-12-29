@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T19:38:56Z",
+ "apps": [
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "014431e1-024c-4cbb-aaed-418be43af5bf",
+   "name": "Regiomap",
+   "line": "Interactive clickable world, US and region maps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5920a2b57be74092ad446cfc33a1b473~mv2.png"
+  },
+  {
+   "id": "5d6edf97-7976-4fb9-bb6f-eeb7dd360a35",
+   "name": "Happy Hour",
+   "line": "Shows today's deal: on now, or when it starts",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0f813a2f46f04562896ac1eed4220a6b~mv2.png"
+  },
+  {
+   "id": "8a8a52a6-af19-40fa-a826-c8aa1926254e",
+   "name": "Zip Code Check",
+   "line": "Shoppers check their ZIP before they order",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8d27ae3c36e14c338398d418f443e9f9~mv2.png"
+  },
+  {
+   "id": "34b31f9d-2a61-4a29-bd21-15afdfa42bb0",
+   "name": "Save Contact",
+   "line": "A save-contact card with tap-to-call and QR",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3fcde77fb801458c829cf8de85c69814~mv2.png"
+  },
+  {
+   "id": "01e1fd94-ca05-4023-830b-bc51ac5cb73f",
+   "name": "Walk-in Queue",
+   "line": "Now serving board and live walk-in wait times",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7dacb3c8d14f4d75b3a6674ddada8af5~mv2.png"
+  }
+ ]
+}

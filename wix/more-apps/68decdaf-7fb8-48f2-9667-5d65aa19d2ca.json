@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T19:38:56Z",
+ "apps": [
+  {
+   "id": "39369615-1011-4d60-95c8-95e132e82550",
+   "name": "Low Stock Alert",
+   "line": "Low stock alerts and one reorder list",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c26fa671764b42f8901e5324719be8b2~mv2.png"
+  },
+  {
+   "id": "72fb4461-7d84-4169-b216-669f3550b378",
+   "name": "Sold Count",
+   "line": "Show real sold counts on product pages",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ddca18eb6cbe4c93bc248e488c2f77ea~mv2.png"
+  },
+  {
+   "id": "087c462c-98e7-46b7-ae1f-70d2ed4db4b1",
+   "name": "Free Shipping Bar & Cart Goal",
+   "line": "A bar showing the amount left for free shipping",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2be4fb17e49347148a85cfdb9b9caff9~mv2.png"
+  },
+  {
+   "id": "13d3656c-eef8-4c99-b0db-90732f1cfbe6",
+   "name": "Restock Board",
+   "line": "Restocked items show on the board automatically",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8f720ab5404140b9ac1c79037ac56d47~mv2.png"
+  },
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  }
+ ]
+}

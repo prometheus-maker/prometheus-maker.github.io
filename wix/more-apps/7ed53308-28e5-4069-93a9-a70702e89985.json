@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T19:38:57Z",
+ "apps": [
+  {
+   "id": "10ba7263-2d1a-4c1f-a961-c6bd353bd227",
+   "name": "Raisemeter",
+   "line": "Fundraising thermometer and donation goal bar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_66f17b38e0e2400494fdaddcc45101a8~mv2.png"
+  },
+  {
+   "id": "aca6fd17-6113-4c82-9377-ed042496b7ba",
+   "name": "Visitor Counter",
+   "line": "Show your visitor count on your site",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9b1a11bbcfa846fabbfadc920ffd854f~mv2.png"
+  },
+  {
+   "id": "3e8bac65-177f-4d67-b90d-846a764e5153",
+   "name": "Form to PDF",
+   "line": "Bulk-print form submissions as one PDF or ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63f43c4d04994bf597083429e5e1ca81~mv2.png"
+  },
+  {
+   "id": "2dc2eae1-6e87-42a3-9452-c66304f904c4",
+   "name": "Form Backup",
+   "line": "Back up every form answer as a CSV file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9d2de0de3d864dad922013bb4bc3034d~mv2.png"
+  },
+  {
+   "id": "4ba2c0de-fdad-46d1-99be-f22eb54b22d7",
+   "name": "Headcount",
+   "line": "Live member count on your site, kept up to date",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_eecba1cf4f7d460fbada5baf16835f6e~mv2.png"
+  }
+ ]
+}
