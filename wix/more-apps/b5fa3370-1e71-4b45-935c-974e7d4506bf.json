@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T20:02:20Z",
+ "apps": [
+  {
+   "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
+   "name": "Bulk Coupon Generator",
+   "line": "Bulk coupon codes for every sale",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "72fb4461-7d84-4169-b216-669f3550b378",
+   "name": "Sold Count",
+   "line": "Show real sold counts on product pages",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ddca18eb6cbe4c93bc248e488c2f77ea~mv2.png"
+  },
+  {
+   "id": "49fd1698-9aee-4e88-9f25-637b3cb81810",
+   "name": "Thank You Page",
+   "line": "Coupon and thanks on your order thank you page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_922e21bd66ef4953b21b6d66b6802716~mv2.png"
+  },
+  {
+   "id": "087c462c-98e7-46b7-ae1f-70d2ed4db4b1",
+   "name": "Free Shipping Bar & Cart Goal",
+   "line": "A bar showing the amount left for free shipping",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2be4fb17e49347148a85cfdb9b9caff9~mv2.png"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-29T20:02:21Z",
+ "apps": [
+  {
+   "id": "63812a1b-10a4-458e-8060-4e1910b346ca",
+   "name": "Blog Backup",
+   "line": "Back up every blog post as a ZIP file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_373683fde5ac4c60b5cfa37b1f78a53f~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
+   "name": "Contacts Backup",
+   "line": "Every contact and member in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
+  },
+  {
+   "id": "6b245d15-e97c-428f-9380-8540ffc0ff3d",
+   "name": "Export Portfolio",
+   "line": "Download every portfolio project as one CSV",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_af1441cb8f284361bbd06f11c80e0953~mv2.png"
+  },
+  {
+   "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
+   "name": "Events Backup",
+   "line": "Every event and guest in a dated CSV backup",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
+  },
+  {
+   "id": "9d7b6ddb-ff06-450b-9998-2eafbf764b30",
+   "name": "Reviews Export CSV",
+   "line": "Back up every product review as a CSV file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_14662a33013d4f0eb78235d1facc1638~mv2.png"
+  }
+ ]
+}
