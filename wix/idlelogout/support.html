@@ -5,31 +5,28 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Support: Idle Logout: Member Security</h1>
-<p>The Idle Logout: Member Security app signs a member out of your site after a set time without activity.</p>
+<p>Logs members out of your site when they stop using it.</p>
 <h2>Getting started</h2>
-<p>Install the app, then open &quot;Idle Logout: Member Security&quot; in your site&#x27;s dashboard. Leave the logout switch on, set the page that holds member content (the account page is usual), and press Save. The settings apply from the next page load of your site.</p>
-<p>To try it, sign in to your site as a member and leave the page alone. After the timeout the member is signed out and the page reloads logged out. On the free plan the wait is 30 minutes; Premium lets you shorten it to as little as 1 minute while you test.</p>
+<p>1. Open &quot;Idle Logout: Member Security&quot; in your site&#x27;s dashboard. 2. Free plan: open the page with member content on your live site, copy its address and paste it under &quot;Page with the logout&quot;. The app starts with /account. If your site has no such page, nobody is logged out, so check this first. 3. Press Save. Only this starts the logout; until then the page says &quot;The logout is not running yet&quot; and nobody is logged out. The settings apply from the next page a member opens.</p>
+<p>To try it, log in to your live site as a member and leave the page alone. Free waits 30 minutes; with Premium you can set 1 minute while you test. It does nothing in the editor or in preview.</p>
 <h2>Questions people ask</h2>
 <ul>
-<li>Can I test it quickly? Yes. Premium takes any timeout from 1 to 240 minutes. On the free plan the logout is fixed at 30 minutes.</li>
-<li>What counts as activity? A click, a scroll, a keypress or a touch. Moving the mouse pointer alone does not.</li>
-<li>What happens with several tabs open? They share one deadline, so a member working in one tab is not logged out of another.</li>
-<li>Does it log out visitors who are not signed in? No. Only members with a session are touched.</li>
-<li>Can I skip a page? On Premium, add it to the excluded pages, for example /checkout or /support.</li>
-<li>Where does the member land after the logout? On the page you set, or on the same page reloaded without a session.</li>
-<li>Does the app send e-mails? No. Nothing is sent anywhere.</li>
+<li>I had the app before this version. Why does it say that the logout is not running? On the Free plan earlier versions showed it as switched on, but never logged anybody out. We do not want to start that on your site without you. Look at the page in the settings and press Save once. A site where Premium was already logging members out keeps running with its settings.</li>
+<li>What counts as activity? Moving the mouse, clicking, the wheel, a finger on the screen, a key press, and a video or sound that is playing on the page. A page that moves by itself does not count.</li>
+<li>Videos and forms from other services (YouTube, a booking frame)? What happens inside them cannot be seen. Going into one counts once. If members spend a long time there, choose a longer time or leave the page out (Premium).</li>
+<li>Several tabs? They share one clock. A member busy in one tab stays logged in everywhere; a logout reaches all tabs of that browser.</li>
+<li>The computer was asleep, or the page was closed? If the time is up, the member is logged out as soon as a page with the logout is opened again.</li>
+<li>A logout on one device, is the member still logged in on another? Yes. The app works in the browser it runs in.</li>
+<li>How does the warning work (Premium)? A pop-up counts down. &quot;Stay logged in&quot;, the Escape key, a click beside the pop-up or typing keeps the session. Just moving the mouse does not, so that &quot;Log out now&quot; can be reached. The countdown is at least 20 seconds, and at most half the time you set.</li>
+<li>The logout did not work? Without a connection the page is covered and says so, with a button to try again. It also tries again when the connection is back.</li>
+<li>Where does the member land? On the same page, now without the login, or with Premium on the page you choose. It must be a page of your own site.</li>
+<li>What happens when Premium ends? The Free plan applies once you open the app&#x27;s dashboard page. Your Premium settings are kept in case you come back.</li>
+<li>And right after buying Premium? Open the app&#x27;s dashboard page once: it switches your site over by itself. If you have never pressed Save, press it once too; until then nobody is logged out.</li>
+<li>Visitors who are not logged in? Nothing happens to them.</li>
+<li>Does the app send e-mails? No.</li>
 </ul>
 <h2>Contact</h2>
 <p>Write to prometheus.maker@proton.me and we will reply within two working days.</p>
-<h2>How-to guides</h2>
-<ul>
-<li><a href="help/setup.html">Set up Idle Logout and sign idle members out</a></li>
-<li><a href="help/test-it.html">Test the logout quickly</a></li>
-<li><a href="help/activity-and-tabs.html">What counts as activity, and what several tabs do</a></li>
-<li><a href="help/excluded-pages.html">Exclude pages and choose where members land</a></li>
-<li><a href="help/premium.html">What Premium adds to Idle Logout</a></li>
-<li><a href="help/">All guides</a></li>
-</ul>
 <p class="mut">Idle Logout: Member Security: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
