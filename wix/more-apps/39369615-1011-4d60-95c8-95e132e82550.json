@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-30T15:19:25Z",
+ "apps": [
+  {
+   "id": "fe5fc097-1326-4312-a9d4-14e959177b46",
+   "name": "Shelf Labels",
+   "line": "Print shelf labels with prices and barcodes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_71a1e54e671b42ddbed789e105e97fbc~mv2.png"
+  },
+  {
+   "id": "31883c6a-082b-407d-8609-17bb36857636",
+   "name": "Pack & Ship",
+   "line": "Packing slips and pick lists from your orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_1ca84ccc9bd7480f9dea577f59323293~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "00c0b70e-d058-4afe-befc-f29cd3264aa2",
+   "name": "Reorder",
+   "line": "Low stock list, supplier orders, goods received",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a33c19ee46ba41578e8bbf3f957e5980~mv2.png"
+  },
+  {
+   "id": "8362ed62-79a6-404e-993e-e18497127e38",
+   "name": "Lot Expiry",
+   "line": "Lot codes and expiry dates for every product",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a6bbf389ffaa4b8a99e30d2f1d743053~mv2.png"
+  }
+ ]
+}

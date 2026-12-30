@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T07:35:37Z",
+ "updated": "2026-12-30T15:19:24Z",
  "apps": [
   {
    "id": "961e8070-ef81-4318-a44d-cbf0a2d44717",
@@ -29,7 +29,7 @@
   {
    "id": "d82d2c6b-4af1-4331-b0f9-9b1e65b1ee88",
    "name": "Program Roster",
-   "line": "Add a whole class to a program from one list",
+   "line": "Import students into an Online Program from CSV",
    "icon": "https://static.wixstatic.com/media/a1a0a7_edc6518248aa4d26a7dbc880b7fa2920~mv2.png"
   }
  ]

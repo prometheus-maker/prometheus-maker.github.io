@@ -1,10 +1,10 @@
 {
  "v": 1,
- "updated": "2026-12-30T06:03:31Z",
+ "updated": "2026-12-30T15:19:24Z",
  "apps": [
   {
    "id": "686ece8f-ca1a-488d-a768-0f1e4917faf7",
-   "name": "Care Label",
+   "name": "Care Labels",
    "line": "Fibre and care labels to show and print",
    "icon": "https://static.wixstatic.com/media/a1a0a7_c7def0a97a5247c08f6a567708796a50~mv2.png"
   },

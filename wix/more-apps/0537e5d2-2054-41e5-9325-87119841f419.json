@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T19:38:56Z",
+ "updated": "2026-12-30T15:19:24Z",
  "apps": [
   {
    "id": "8d635573-2c21-44db-b236-a41c7801c21f",
@@ -35,7 +35,7 @@
   {
    "id": "13fb0a5f-7066-4e76-ab4c-822e7d6dd751",
    "name": "Gift Membership",
-   "line": "Gift codes that start a Pricing Plans member",
+   "line": "Sell memberships as gifts with redeemable codes",
    "icon": "https://static.wixstatic.com/media/a1a0a7_a1651c91f5434cdbaf66843434580eb4~mv2.png"
   }
  ]
