@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T19:48:28Z",
+ "updated": "2026-12-30T17:35:48Z",
  "apps": [
   {
    "id": "bbf6cda6-9ab5-4d7c-9460-3c0510e287da",
@@ -23,7 +23,7 @@
   {
    "id": "8d44c7e5-6a5d-45dd-91c5-0b4c6f098cc6",
    "name": "Deposit Ledger",
-   "line": "Hold, note damage and refund each rental deposit",
+   "line": "Track rental deposits: held, kept and given back",
    "icon": "https://static.wixstatic.com/media/a1a0a7_f95dd471f47549b7a71c8f91ab5e9ee4~mv2.png"
   }
  ]

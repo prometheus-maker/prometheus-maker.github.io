@@ -1,17 +1,17 @@
 {
  "v": 1,
- "updated": "2026-12-30T06:03:31Z",
+ "updated": "2026-12-30T17:35:48Z",
  "apps": [
   {
    "id": "8d44c7e5-6a5d-45dd-91c5-0b4c6f098cc6",
    "name": "Deposit Ledger",
-   "line": "Hold, note damage and refund each rental deposit",
+   "line": "Track rental deposits: held, kept and given back",
    "icon": "https://static.wixstatic.com/media/a1a0a7_f95dd471f47549b7a71c8f91ab5e9ee4~mv2.png"
   },
   {
    "id": "b75c1f2b-f173-4551-87c6-b903fa1a8fa1",
    "name": "Rental Agreement",
-   "line": "Per-booking rental contracts your guests sign",
+   "line": "Rental contracts your guests sign on your site",
    "icon": "https://static.wixstatic.com/media/a1a0a7_5655d5ab5b3746679301f6b1ba0acc90~mv2.png"
   },
   {

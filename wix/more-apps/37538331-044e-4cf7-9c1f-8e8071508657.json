@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T06:03:32Z",
+ "updated": "2026-12-30T17:35:48Z",
  "apps": [
   {
    "id": "ea221231-1585-4a76-9ba0-a44780084274",
@@ -17,7 +17,7 @@
   {
    "id": "b75c1f2b-f173-4551-87c6-b903fa1a8fa1",
    "name": "Rental Agreement",
-   "line": "Per-booking rental contracts your guests sign",
+   "line": "Rental contracts your guests sign on your site",
    "icon": "https://static.wixstatic.com/media/a1a0a7_5655d5ab5b3746679301f6b1ba0acc90~mv2.png"
   },
   {

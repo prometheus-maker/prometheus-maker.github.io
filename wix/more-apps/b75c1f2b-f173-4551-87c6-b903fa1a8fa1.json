@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T15:55:37Z",
+ "updated": "2026-12-30T17:35:49Z",
  "apps": [
   {
    "id": "ea221231-1585-4a76-9ba0-a44780084274",
@@ -17,7 +17,7 @@
   {
    "id": "8d44c7e5-6a5d-45dd-91c5-0b4c6f098cc6",
    "name": "Deposit Ledger",
-   "line": "Hold, note damage and refund each rental deposit",
+   "line": "Track rental deposits: held, kept and given back",
    "icon": "https://static.wixstatic.com/media/a1a0a7_f95dd471f47549b7a71c8f91ab5e9ee4~mv2.png"
   },
   {
@@ -29,7 +29,7 @@
   {
    "id": "8217362d-5d3f-4e0a-80c9-30477e440210",
    "name": "Rental Rates",
-   "line": "Auto price every stay, with weekly discounts",
+   "line": "Guests pick dates and see the total for the stay",
    "icon": "https://static.wixstatic.com/media/a1a0a7_d4df327aa3184323af7bcca9d2a1354c~mv2.png"
   },
   {

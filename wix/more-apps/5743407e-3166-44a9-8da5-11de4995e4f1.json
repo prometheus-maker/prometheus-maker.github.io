@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T21:08:37Z",
+ "updated": "2026-12-30T17:35:47Z",
  "apps": [
   {
    "id": "5397ea48-0770-4b82-aeab-478197923af3",
@@ -29,7 +29,7 @@
   {
    "id": "49fd1698-9aee-4e88-9f25-637b3cb81810",
    "name": "Thank You Page",
-   "line": "Coupon and thanks on your order thank you page",
+   "line": "Thank-you card and coupon code after checkout",
    "icon": "https://static.wixstatic.com/media/a1a0a7_922e21bd66ef4953b21b6d66b6802716~mv2.png"
   }
  ]
