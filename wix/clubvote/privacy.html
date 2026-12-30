@@ -5,25 +5,34 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Club Vote: AGM &amp; Motions</h1>
-<p>Effective date: 2026-12-07</p>
-<p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
-<p>Contact: prometheus.maker@proton.me</p>
+<p>Effective date: 2026-12-30 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the Club Vote: AGM &amp; Motions app (&quot;the app&quot;) does with data.</p>
 <h2>What the app does</h2>
-<p>The app adds a dashboard page to your Wix site. You create each vote, keep the member roll and record each member&#x27;s ballot there; the app stores the rows in your site&#x27;s Wix Data and counts them when you close the vote. It is dashboard-only and has no visitor-facing page.</p>
+<p>The app adds a page to your Wix dashboard. You create each vote, keep the list of members who may vote and record each member&#x27;s ballot there. The app stores this in your own site&#x27;s Wix data and counts the ballots when the vote closes. Visitors of your site see nothing of it.</p>
 <h2>Data the app handles</h2>
 <ul>
-<li>Vote rows: title, question, kind, options, status, closing date, and the secret and multi-choice flags and quorum.</li><li>Member rows: each voter&#x27;s name and email address.</li><li>Ballot rows: which member cast which choices. On a secret ballot the member&#x27;s row records only that they voted; the option totals go into a separate tallies collection.</li><li>Settings rows.</li><li>All collections are owner-only (PRIVILEGED); the dashboard is the only reader and writer.</li>
+<li><strong>Votes:</strong> title, question, kind, options, whether it is open or closed, closing time, the settings for secret ballots, several choices and quorum, and when it was created.</li>
+<li><strong>Members of each vote:</strong> the name, the email address if you type one, and when the member was added.</li>
+<li><strong>Ballots:</strong> which member voted, when, and what was chosen.</li>
+<li><strong>Secret ballots:</strong> one record for the whole vote, with the total of each option and the list of members who voted. It does not hold who chose what, nor when each member voted.</li>
+<li><strong>Results:</strong> when a vote closes, its counts are stored with the list of members, who of them voted and, unless the ballot was secret, on which day and for what. The stored result is not worked out again.</li>
+<li><strong>Review notes:</strong> whether you were asked for a review of the app or closed that question.</li>
+<li><strong>Your plan:</strong> the dashboard page asks Wix whether your site is on the free plan or Premium.</li>
 </ul>
-<p>The app does not collect payments, card details or passwords.</p>
+<p>The app collects no payments, card details or passwords.</p>
+<h2>How secret a secret ballot is</h2>
+<p>The person who records the ballots sees each member&#x27;s choice while recording it. Somebody who watches the totals change in the site&#x27;s stored data between two ballots can also work out a choice. Secret votes started with version 1.5 of the app or an older one keep their older records, which hold the time of each ballot recorded then. If your rules require a vote that nobody can trace, use paper ballots.</p>
+<h2>Who can see the data</h2>
+<p>You, and people you let into your site&#x27;s dashboard or stored data with the rights for it. Visitors and members of the site cannot open it.</p>
 <h2>Where the data goes</h2>
-<p>Everything is read and written through Wix&#x27;s own APIs by the app&#x27;s code running on Wix&#x27;s platform. The developer has no server of their own and never receives your site&#x27;s data. Nothing is shared with anyone else. Removing the app stops all processing.</p>
-<h2>Your visitors</h2>
-<p>You are the controller of your members&#x27; names, email addresses and votes. Tell your members what the app does with them and honour any withdrawal. Removing the app does not delete rows already stored on your site; delete those in Wix Data if you want them gone.</p>
+<p>Votes, members, ballots and results stay in your own site&#x27;s Wix data. The developer does not receive them. They are not sold or used for advertising. The list of our other apps on the dashboard page is loaded from our public website, which is hosted by GitHub; that request says nothing about your site.</p>
+<p>Wix tells the developer when the app is installed, removed or changes plan, with the site address and the site owner&#x27;s contact details. These install details are kept on the developer&#x27;s own server and used for support, for checking that the app works, and for a few short emails about setting up and using the app. They have no fixed end date; write to the address above if you want them deleted.</p>
+<h2>How long data is kept, and how to delete it</h2>
+<p>The app deletes nothing by itself. While a vote is open you can remove a member; an ordinary ballot of that member is deleted too. A member who voted in a secret ballot stays on the list, because the choice cannot be found again. A closed vote is locked as a whole: &quot;Delete vote&quot; on the closed vote deletes its result, its ballots and its members. Removing the app stops all processing, but may leave the stored records on your site; delete the votes first if you want them gone.</p>
+<h2>Your members</h2>
+<p>You decide why and how your members&#x27; names, email addresses and votes are used. Tell your members that you keep them here, and for how long.</p>
 <h2>Changes</h2>
 <p>If this policy changes, the new version is posted at this address with a new effective date.</p>
-<h2>Contact</h2>
-<p>Questions: prometheus.maker@proton.me.</p>
 <p class="mut">Club Vote: AGM &amp; Motions: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
