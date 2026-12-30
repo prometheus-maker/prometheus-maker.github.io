@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T20:02:20Z",
+ "updated": "2026-12-30T07:35:36Z",
  "apps": [
   {
    "id": "961e8070-ef81-4318-a44d-cbf0a2d44717",
@@ -29,7 +29,7 @@
   {
    "id": "e6b35e4f-27a5-4157-a1c9-1153df8c9ff6",
    "name": "SCORM Course Player",
-   "line": "New term: play your SCORM 1.2 course on site",
+   "line": "Play small SCORM 1.2 courses on your site",
    "icon": "https://static.wixstatic.com/media/a1a0a7_46215a60ffb445318eb6fcc1338ecbc2~mv2.png"
   },
   {

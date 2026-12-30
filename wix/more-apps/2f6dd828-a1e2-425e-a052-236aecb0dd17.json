@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-30T07:35:37Z",
+ "apps": [
+  {
+   "id": "8a8a52a6-af19-40fa-a826-c8aa1926254e",
+   "name": "Zip Code Check",
+   "line": "Shoppers check their ZIP before they order",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8d27ae3c36e14c338398d418f443e9f9~mv2.png"
+  },
+  {
+   "id": "93251a4c-58a5-4077-aa05-6e48395bacb4",
+   "name": "Pricing Table",
+   "line": "Your plans side by side with prices and buttons",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_77d919b585c5414cafe7ae558954b0a3~mv2.png"
+  },
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "8e1eb869-3e48-49b3-aed6-362c80fe7acf",
+   "name": "Testimonial Slider",
+   "line": "Show and collect testimonials with star ratings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_2d77d884aa5a4936af983c4dec37bb4a~mv2.png"
+  },
+  {
+   "id": "34b31f9d-2a61-4a29-bd21-15afdfa42bb0",
+   "name": "Save Contact",
+   "line": "A save-contact card with tap-to-call and QR",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_3fcde77fb801458c829cf8de85c69814~mv2.png"
+  },
+  {
+   "id": "8e9e9836-224f-4cc3-9a5d-c7b668617d98",
+   "name": "E-Invoice",
+   "line": "XRechnung XML and PDF invoices from your orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c29cd34e505941cfa3c706b486980279~mv2.png"
+  }
+ ]
+}

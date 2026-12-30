@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T05:34:50Z",
+ "updated": "2026-12-30T07:35:37Z",
  "apps": [
   {
    "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
@@ -35,7 +35,7 @@
   {
    "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
    "name": "Events Backup",
-   "line": "Every event and guest in a dated CSV backup",
+   "line": "Paused: this app cannot save backups now",
    "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
   }
  ]
