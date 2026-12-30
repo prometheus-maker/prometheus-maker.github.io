@@ -1,12 +1,19 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Payback mode, Return mode and how the numbers are worked out</title>
-<meta name="description" content="What each mode asks for and the formulas behind the result.">
+<title>Tax, payback and return: how the numbers are worked out</title>
+<meta name="description" content="What each mode asks for and the formulas behind the result, with VAT examples.">
 <link rel="icon" href="../../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../../style.css">
 </head><body><main>
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
-<p class="mut"><a href="./">All ROI Calculator guides</a> · <a href="../support.html">Support</a></p>
-<h1>Payback mode, Return mode and how the numbers are worked out</h1>
+<p class="mut"><a href="./">All Tax Calculator guides</a> · <a href="../support.html">Support</a></p>
+<h1>Tax, payback and return: how the numbers are worked out</h1>
 <p>The settings panel has one choice under <b>What visitors work out</b>. It changes the boxes your visitors see and the result they get.</p>
+<h2>Tax / VAT: add or remove</h2>
+<p>Use this for VAT, sales tax or any other tax that is a percentage of a price. Visitors see two buttons, Add tax and Remove tax, and two boxes, Amount and Tax rate. The result shows Net, Tax and Gross.</p>
+<ul>
+<li><b>Add tax.</b> The amount is the net price. Tax is the amount times the rate, and gross is net plus tax. 100 at 20% gives 20 of tax and 120 gross.</li>
+<li><b>Remove tax.</b> The amount is the gross price. Net is the amount divided by one plus the rate, and tax is what is left. 120 at 20% gives 100 net and 20 of tax. 100 at 20% gives 83.33 net and 16.67 of tax.</li>
+</ul>
+<p>The rate can be anything from 0 to 100, with up to two decimals. Amounts are rounded to the cent, or to whole units in a currency without cents. The calculator does not know the tax rates of any country: you set the first rate, and visitors can type another.</p>
 <h2>Payback time (cost, monthly gain)</h2>
 <p>Use this when something costs money up front and saves or earns money every month. The boxes are:</p>
 <ul>
@@ -19,10 +26,10 @@
 <h2>Return (invested, got back)</h2>
 <p>Use this when you know an amount invested and an amount you got back. The boxes are Invested, Got back and Years. Net gain is the amount got back minus the amount invested. ROI is net gain divided by the amount invested. The yearly ROI is the compound yearly rate that turns the amount invested into the amount got back over the years held.</p>
 <h2>What visitors can change</h2>
-<p>On the live page every number is an input. While <b>Sliders under the boxes</b> is on, each number also gets a slider. Nothing is sent anywhere: the result is worked out in the visitor's browser.</p>
+<p>On the live page every number is an input. In the two ROI modes each number also gets a slider while <b>Sliders under the boxes</b> is on. Nothing is sent anywhere: the result is worked out in the visitor's browser.</p>
 <p>Amounts can be typed the way your visitors write them: 20,000 or 20.000, 1,299.50 or 1.299,50. For a text it cannot read, the calculator shows a dash and says what to type.</p>
 <h2>An estimate, not advice</h2>
-<p>The result is an estimate from the numbers typed in, and not financial advice. It leaves out taxes, interest, inflation and price changes. A small line under the result says that it is an estimate and how it is worked out. You can turn it off in Settings, under <b>Starting numbers</b>.</p>
+<p>In tax mode a small line under the result says: Estimates only, not tax advice. In the ROI modes the line says that the result is an estimate and how it is worked out. ROI results are not financial advice, and they leave out taxes, interest, inflation and price changes. You can turn the line off in Settings, under <b>Starting numbers</b>.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
