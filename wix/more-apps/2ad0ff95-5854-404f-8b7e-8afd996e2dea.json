@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-27T09:54:40Z",
+ "updated": "2026-12-30T10:32:26Z",
  "apps": [
   {
    "id": "125586b7-4a0a-4142-b7b9-3179bf537686",
    "name": "Contacts Backup",
-   "line": "Every contact and member in a dated CSV backup",
+   "line": "Back up contacts, members and form answers",
    "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
   },
   {
