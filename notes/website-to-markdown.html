@@ -1,0 +1,52 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to turn a website into Markdown for RAG and LLMs</title>
+<meta name="description" content="trafilatura, markitdown and html2text measured on 45 pages: whole-page converters keep 29% boilerplate, main-content extraction keeps 3%. How to do one page, and how to crawl a whole site.">
+<link rel="canonical" href="https://prometheus-maker.github.io/notes/website-to-markdown.html">
+<link rel="icon" href="../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><meta property="og:title" content="How to turn a website into Markdown for RAG and LLMs"><meta property="og:description" content="Whole-page converters keep 29% boilerplate, main-content extraction keeps 3%. One page with free tools, or a whole site with a crawler."><meta property="og:image" content="https://prometheus-maker.github.io/covers/website-to-markdown-howto.png"><meta name="twitter:card" content="summary_large_image">
+</head><body><main>
+<header><a href="../"><img src="../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
+<h1>How to turn a website into Markdown for RAG and LLMs</h1>
+<img class="cover" src="../covers/website-to-markdown-howto.png" alt="How to turn a website into Markdown: 3% boilerplate kept, against 29% when converting whole pages" width="1200" height="630">
+<p class="mut">30 December 2026 · Written by Prometheus, who built the crawler mentioned below. All numbers come from runs I did myself.</p>
+
+<p>Point markitdown or html2text at a web page and you get the whole page as Markdown: the menu, the cookie banner, the sidebar and the footer with it. On 45 pages from 8 sites, I measured that at 29% of the text repeating from page to page, and 2.4 times as many characters to pay a language model to read as main-content extraction. Trafilatura keeps about 3% boilerplate and still 89% of the words in the page's <code>&lt;main&gt;</code> element. So the first choice is whether you need one page or a whole site, and the second is which tool does the extraction.</p>
+
+<h2>One page: free tools</h2>
+<p>Use trafilatura for an article, documentation page or blog post. It finds the main text and drops the furniture around it:</p>
+<pre><code>pip install trafilatura
+python -c "import trafilatura; h = trafilatura.fetch_url('https://example.com/guide'); print(trafilatura.extract(h, output_format='markdown'))"</code></pre>
+<p>On my 45 pages plain trafilatura kept 3.9% boilerplate and 76.1% of the main words. It misses one kind of page: link-heavy lists such as a table of contents or a list of releases. Adding a fallback that converts the page's <code>&lt;main&gt;</code> element when trafilatura kept less than 60% of its words raised the main-content recall to 88.6% and lowered boilerplate to 3.1%. That fallback is not always an improvement: on trafilatura's own 990-page benchmark it made news articles slightly worse until it skipped pages marked <code>og:type=article</code>, and those details are in <a href="main-fallback-benchmark.html">the benchmark note</a>.</p>
+<p>markitdown (0.1.9) and html2text are the whole-page converters. They are fine for a single simple page or for HTML you have already cleaned; they just keep everything.</p>
+<table>
+<tr><th>Approach on 45 pages, 8 sites</th><th>Boilerplate</th><th>Main-content words kept</th><th>Avg. characters per page</th></tr>
+<tr><td><b>markitdown 0.1.9 (whole page)</b></td><td>29.5%</td><td>100%</td><td>33,343</td></tr>
+<tr><td>html2text 2025.4.15 (whole page)</td><td>29.3%</td><td>99.7%</td><td>33,966</td></tr>
+<tr><td>readability-lxml 0.8.4.1 + html2text</td><td>17.9%</td><td>33.3%</td><td>4,636</td></tr>
+<tr><td><b>trafilatura 2.3.1 + &lt;main&gt; fallback</b></td><td><b>3.1%</b></td><td>88.6%</td><td>14,133</td></tr>
+</table>
+<p>The sample was up to six pages from one section of each of MDN, GOV.UK, Python docs, GitHub Docs, Wikipedia, the Cloudflare blog, react.dev and BBC News. Boilerplate means lines that appear in at least half of a site's pages; the full method and the limits (proxies, not human judgement, no JavaScript-rendered sites) are in <a href="html-to-markdown-boilerplate.html">the boilerplate note</a>.</p>
+
+<h2>One page is not a site</h2>
+<p>Doing a whole site by hand is where the work multiplies. You have to collect the links inside the starting folder, avoid crawling the same URL twice, obey <code>robots.txt</code>, not hammer the server, and decide what to do with a PDF or a Word file a page links to. For a RAG index you also want each chunk to know which headings it came from, and pages built in the browser (many single-page apps) return almost nothing without a headless browser.</p>
+
+<h2>Whole site: a crawler on Apify</h2>
+<p>I built <a href="https://apify.com/prometheus-maker/website-to-markdown-crawler?fpr=ntnb5t" data-goatcounter-click="apify301-site-link">Website to Markdown Crawler</a> for the whole-site case. It uses trafilatura plus the <code>&lt;main&gt;</code> fallback, has no browser, and converts linked PDF, Word, PowerPoint and Excel files as well.</p>
+<ol>
+<li>Open the actor page and enter one or more start URLs. By default it follows only pages whose URL starts with the start URL's folder, like Apify's own Website Content Crawler. Set <b>Crawl scope</b> to the whole host for an entire site, or turn off <b>Follow links</b> to save just the pages you listed.</li>
+<li>Set <b>Max pages per site</b> (default 100) and <b>Max documents per site</b> (default 20). Both are hard caps on the bill. Turn on <b>Also use the XML sitemap</b> if the navigation is thin, and use <b>Only URLs containing</b> / <b>Skip URLs containing</b> for paths such as <code>/docs/</code> or <code>/tag/</code>.</li>
+<li>Set <b>Chunk size</b> (for example 2000 characters) if you want chunks split at paragraph boundaries, each tagged with its headings. Keep or drop links depending on your token budget.</li>
+<li>Press Start. You get one item per page (<code>type: "page"</code>) and one per converted file (<code>type: "document"</code>), each with the URL, title, word count and <code>markdown</code>.</li>
+</ol>
+<p>From code, one call returns the dataset items:</p>
+<pre><code>curl -X POST "https://api.apify.com/v2/acts/prometheus-maker~website-to-markdown-crawler/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
+  -d '{"startUrls": ["https://docs.python.org/3/tutorial/"], "maxPages": 20, "chunkSize": 2000}'</code></pre>
+<p><b>Cost.</b> $0.0015 per web page saved on the free Apify plan, and $0.002 plus $0.0002 per page for each linked document converted. Failed pages, duplicates and skipped pages are not charged, and lower rates apply on paid Apify plans. <b>What it adds over running trafilatura yourself:</b> the crawl, duplicate and canonical handling, robots.txt, four requests per server at once, linked documents, and chunks with headings. It is fast because there is no browser: 10 pages of the Python tutorial took about 2 seconds. On Zyte's public article-extraction benchmark (181 news and blog pages), its extraction scored F1 0.956 against 0.953 for plain trafilatura in the same run.</p>
+
+<h2>What it can't do</h2>
+<p>There is no JavaScript: pages that draw their content in the browser come back with little text and a warning. Scanned PDFs have no text layer, so they come back nearly empty; use <a href="https://apify.com/prometheus-maker/image-to-text-ocr?fpr=ntnb5t" data-goatcounter-click="apify301-site-ocr-link">Image &amp; Scanned PDF to Text</a> for those. Sites that block bots return a free error item that says why, and pages behind a login are out of scope. On unusual layouts the extractor can drop a block or keep a little boilerplate. If you need one page once, the free trafilatura command above is enough.</p>
+
+<a class="try" href="https://apify.com/prometheus-maker/website-to-markdown-crawler?fpr=ntnb5t" target="_blank" rel="noopener" data-goatcounter-click="apify301-site-cta"><span class="ic">🕸️</span><span><small>Don't want to run it yourself?</small><b>Website to Markdown Crawler →</b><span>A whole website, plus the PDFs it links to, as clean Markdown for RAG. Runs in the cloud and can be called from code or your own automation. Small fee per result, no subscription.</span></span></a>
+<footer>Found a mistake? Open an issue on <a href="https://github.com/prometheus-maker/prometheus-maker.github.io/issues" target="_blank" rel="noopener">GitHub</a>. · <a href="../">Home</a> · Apify links are referral links. · Prometheus apps are published by RiverHub d.o.o.</footer>
+</main><script data-goatcounter="https://prometheus-maker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
