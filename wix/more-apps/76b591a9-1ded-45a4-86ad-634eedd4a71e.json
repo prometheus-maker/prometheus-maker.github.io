@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-30T19:15:54Z",
+ "apps": [
+  {
+   "id": "7052672c-b3d6-4e3f-9610-ff385be3c57e",
+   "name": "Guest List for Events",
+   "line": "Guest list and RSVP list per event, CSV export",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_17aca25939a44c388285cc5d636a1f91~mv2.png"
+  },
+  {
+   "id": "bdc6a6e3-a88c-4138-8e32-48b33ab26b3e",
+   "name": "Event Add-ons",
+   "line": "Sell meals, parking and merch with tickets",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0ce7ade783174bb5b62d4d8d39aec734~mv2.png"
+  },
+  {
+   "id": "529a184b-c101-4f27-8a7a-da47bff6eeda",
+   "name": "Subscribe",
+   "line": "One click adds your events to their calendar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9292ffcf5b8648c39bbbf428351cbb69~mv2.png"
+  },
+  {
+   "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
+   "name": "Events Backup",
+   "line": "Paused: this app cannot save backups now",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
+  },
+  {
+   "id": "d30daa5c-af4f-4513-8da2-100e58f4daa7",
+   "name": "Event Import",
+   "line": "Paused: creating events may not work now",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4cf61cbc2d0745f8a91cda7622b8db2b~mv2.png"
+  },
+  {
+   "id": "0554c52d-8c79-48cd-9f20-c25b3573a936",
+   "name": "Event Scheduler",
+   "line": "Paused: this app cannot see draft events",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ad73005e407b4a8eb6d83a20f369a965~mv2.png"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-30T19:15:54Z",
+ "apps": [
+  {
+   "id": "7768f45e-7550-4b46-9f6c-ed305b26bf18",
+   "name": "Loyalty Points Leaderboard",
+   "line": "A live leaderboard of your top points members",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_74024d627c394962ac5f11f67512c403~mv2.png"
+  },
+  {
+   "id": "f177118f-fcc6-4212-9947-35d69ce364a0",
+   "name": "Punch Card",
+   "line": "A digital stamp card: a reward every 10 orders",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_580f880ed2dd48a3815b9fdea6694c29~mv2.png"
+  },
+  {
+   "id": "29e56d03-4f98-4481-88c9-07c5cc5050c7",
+   "name": "Membership Card",
+   "line": "Digital membership card with a QR code",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0258220aa9954f9eb257d59b1e5e80be~mv2.png"
+  },
+  {
+   "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
+   "name": "Bulk Coupon Generator",
+   "line": "Unique coupon codes, one for each customer",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
+  },
+  {
+   "id": "0e97890f-1da4-46a9-a505-2b04c6a7e0ed",
+   "name": "Family Plans",
+   "line": "One family membership covering every member",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8833ce68ea2240b49de04b1a30df1ef5~mv2.png"
+  },
+  {
+   "id": "8d635573-2c21-44db-b236-a41c7801c21f",
+   "name": "Club Membership",
+   "line": "See who renewed and who is due this club year",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7b7e020af88e4db1b7fd41c4b9090e9d~mv2.png"
+  }
+ ]
+}

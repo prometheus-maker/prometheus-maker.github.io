@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T20:05:52Z",
+ "updated": "2026-12-30T19:15:53Z",
  "apps": [
   {
    "id": "4409b3e8-6970-4edc-b62f-e1b3035f3de5",
@@ -17,7 +17,7 @@
   {
    "id": "9f8f8a74-7420-4b25-9075-8b3d94fdb9e0",
    "name": "Invoice CC",
-   "line": "Send one invoice to many recipients at once",
+   "line": "Send one Wix invoice to several contacts at once",
    "icon": "https://static.wixstatic.com/media/a1a0a7_0cd9f5d13a24472da326955b8fb34168~mv2.png"
   },
   {
