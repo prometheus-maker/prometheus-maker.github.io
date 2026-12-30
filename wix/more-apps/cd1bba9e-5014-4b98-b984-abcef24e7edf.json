@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T19:38:56Z",
+ "updated": "2026-12-30T06:03:30Z",
  "apps": [
   {
    "id": "fd54d85b-2fab-4f15-bdc0-db3c038bb5ae",
@@ -17,7 +17,7 @@
   {
    "id": "dc6d4764-3945-44e3-acaf-1e35c681b797",
    "name": "Arrival Guide",
-   "line": "Check-in time, address and parking in one link",
+   "line": "A welcome page for guests, sent as one link",
    "icon": "https://static.wixstatic.com/media/a1a0a7_8df1b4ff00d04f7ba7257b42fdcb998b~mv2.png"
   },
   {

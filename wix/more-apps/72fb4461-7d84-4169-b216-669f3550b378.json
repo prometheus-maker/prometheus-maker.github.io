@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-29T19:38:56Z",
+ "updated": "2026-12-30T06:03:30Z",
  "apps": [
   {
    "id": "087c462c-98e7-46b7-ae1f-70d2ed4db4b1",
    "name": "Free Shipping Bar & Cart Goal",
-   "line": "A bar showing the amount left for free shipping",
+   "line": "Shoppers see how much is left for free shipping",
    "icon": "https://static.wixstatic.com/media/a1a0a7_2be4fb17e49347148a85cfdb9b9caff9~mv2.png"
   },
   {
@@ -29,7 +29,7 @@
   {
    "id": "07339559-710d-43be-9f00-78ede2c928ce",
    "name": "Sale Countdown Timer",
-   "line": "Countdown to the end of your holiday sale",
+   "line": "Countdown to the real end of your sale",
    "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
   },
   {

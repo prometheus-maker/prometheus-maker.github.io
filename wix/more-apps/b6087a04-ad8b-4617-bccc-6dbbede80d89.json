@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T20:33:01Z",
+ "updated": "2026-12-30T06:03:30Z",
  "apps": [
   {
    "id": "10ba7263-2d1a-4c1f-a961-c6bd353bd227",
@@ -29,7 +29,7 @@
   {
    "id": "803cfaa9-fa5d-404a-b49d-8074f37dacb8",
    "name": "Pledge-a-thon",
-   "line": "Pledges per book, and what each family owes",
+   "line": "Sponsors pledge per book, the app adds it up",
    "icon": "https://static.wixstatic.com/media/a1a0a7_887682bd4ac742e283ba443175079f49~mv2.png"
   },
   {

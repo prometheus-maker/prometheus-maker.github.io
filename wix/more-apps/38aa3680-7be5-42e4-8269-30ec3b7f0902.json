@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-30T06:03:32Z",
+ "apps": [
+  {
+   "id": "961e8070-ef81-4318-a44d-cbf0a2d44717",
+   "name": "Learner Portal",
+   "line": "New term: see each learner's progress",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_012f6bd8c6cb4ff28a55f1760ad8c029~mv2.png"
+  },
+  {
+   "id": "d82d2c6b-4af1-4331-b0f9-9b1e65b1ee88",
+   "name": "Program Roster",
+   "line": "Add a whole class to a program from one list",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_edc6518248aa4d26a7dbc880b7fa2920~mv2.png"
+  },
+  {
+   "id": "96c68eb0-50b8-48b3-92ec-f3ff3997b14d",
+   "name": "Certificates",
+   "line": "Course completion & attendance certificates",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ee154fd260c34bff9ace87f4166d1bf7~mv2.png"
+  },
+  {
+   "id": "24ddde10-b367-4f73-a59c-607c6c2abc55",
+   "name": "Course Bundle",
+   "line": "Sell two or more Online Programs at one price",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_00b14f5242cb44e8950d783ec6d99089~mv2.png"
+  },
+  {
+   "id": "945ed60a-68b2-4aef-9183-1e1bedec95ad",
+   "name": "Course Backup",
+   "line": "Back up your courses, lesson text and students",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d6c8218443c2478497792428dcded228~mv2.png"
+  },
+  {
+   "id": "cefd0ca5-1756-4fa0-af6e-f806343d77ad",
+   "name": "Price Scheduler",
+   "line": "Timed course sales, normal price back after",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9a9bee7c71784e4598d472cd66619a2f~mv2.png"
+  }
+ ]
+}

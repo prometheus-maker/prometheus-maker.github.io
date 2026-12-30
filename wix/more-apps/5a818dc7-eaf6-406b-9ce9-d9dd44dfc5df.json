@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-28T17:03:35Z",
+ "updated": "2026-12-30T06:03:31Z",
  "apps": [
   {
    "id": "e30fd55d-ed00-4932-8c53-4649bd985422",
@@ -35,7 +35,7 @@
   {
    "id": "07339559-710d-43be-9f00-78ede2c928ce",
    "name": "Sale Countdown Timer",
-   "line": "Countdown to the end of your holiday sale",
+   "line": "Countdown to the real end of your sale",
    "icon": "https://static.wixstatic.com/media/a1a0a7_f85714d1178c4372b3d58270bf09174a~mv2.png"
   }
  ]

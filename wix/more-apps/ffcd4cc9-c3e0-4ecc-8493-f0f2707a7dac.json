@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T19:38:56Z",
+ "updated": "2026-12-30T06:03:30Z",
  "apps": [
   {
    "id": "d30daa5c-af4f-4513-8da2-100e58f4daa7",
@@ -23,7 +23,7 @@
   {
    "id": "0554c52d-8c79-48cd-9f20-c25b3573a936",
    "name": "Event Scheduler",
-   "line": "Schedule draft events to publish on their own",
+   "line": "Paused: this app cannot see draft events",
    "icon": "https://static.wixstatic.com/media/a1a0a7_ad73005e407b4a8eb6d83a20f369a965~mv2.png"
   },
   {

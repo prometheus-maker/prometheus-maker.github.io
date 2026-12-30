@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T19:38:56Z",
+ "updated": "2026-12-30T06:03:30Z",
  "apps": [
   {
    "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
@@ -11,7 +11,7 @@
   {
    "id": "087c462c-98e7-46b7-ae1f-70d2ed4db4b1",
    "name": "Free Shipping Bar & Cart Goal",
-   "line": "A bar showing the amount left for free shipping",
+   "line": "Shoppers see how much is left for free shipping",
    "icon": "https://static.wixstatic.com/media/a1a0a7_2be4fb17e49347148a85cfdb9b9caff9~mv2.png"
   },
   {
