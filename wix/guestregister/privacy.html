@@ -5,31 +5,31 @@
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
 <h1>Privacy Policy: Guest Register: Police Check</h1>
-<p>Effective date: 2026-11-22</p>
-<p>Developer: Prometheus (<a href="https://prometheus-maker.github.io" target="_blank" rel="noopener">https://prometheus-maker.github.io</a>)</p>
-<p>Contact: prometheus.maker@proton.me</p>
+<p>Effective date: 2026-12-30 Developer: Prometheus (https://prometheus-maker.github.io) Contact: prometheus.maker@proton.me</p>
 <p>This policy describes what the Guest Register: Police Check app (&quot;the app&quot;) does with guest data. Guest ID data belongs to your guests, who never signed up for the app.</p>
 <h2>What the app does</h2>
-<p>The app adds a dashboard page where you record stays and generate a private check-in link for each one. The guest opens the link on your site&#x27;s app backend, fills in the details the register needs, and the row appears in your dashboard where you export it as CSV or PDF so that you can submit it to the authority yourself.</p>
+<p>The app adds a dashboard page where you record stays and generate a private check-in link for each one. The guest opens the link on your site&#x27;s app backend, fills in the details the register needs, can add the other guests of the stay, and the rows appear in your dashboard where you export it as CSV or PDF so that you can submit it to the authority yourself.</p>
 <h2>The guest ID data</h2>
 <ul>
-<li>What is collected: full name, date of birth, nationality, document type and document number, and home address. No images, no scans and no file uploads.</li>
-<li>Where it is stored: <strong>only in your site&#x27;s own data collections for this app</strong> (<code>@prometheusmaker/guest-register-stays</code>, <code>.../guests</code>, <code>.../properties</code>, <code>.../settings</code>), which belong to your Wix site.</li>
-<li>What our servers see: the backend is a stateless proxy. It reads and writes your own collections with the app&#x27;s site-scoped access token and keeps no database, no cache of rows and <strong>no copies</strong>. Nothing is stored on any server of ours.</li>
-<li>Logging: the app never logs guest field values, request bodies, check-in tokens or query strings. Errors are reported by status code only. The only thing kept in memory is the access token for your site, as the platform requires.</li>
-<li>Who can read it: every field is privileged, so visitors have no direct data access. The guest form is served by the app backend, so the guest&#x27;s browser talks to one endpoint and receives a confirmation page, nothing else.</li>
-<li>The check-in link: each stay gets its own link carrying a 128-bit random token. It is stored in your stay row and cannot be derived from the stay, the property or the guest. Treat it as private while it is unused.</li>
+<li>What is collected: full name, date of birth, nationality, document type and document number, and home address, for each guest. A child without a document can be entered without a number. You enter the property, the booking name and the dates. No images, no scans and no file uploads.</li>
+<li>Where it is stored: in your Wix site&#x27;s own database, in the collections of this app (stays, guests, properties, settings). The people who manage your site can read them, and Wix holds them as your site&#x27;s host.</li>
+<li>What our servers see: when a guest sends the form, the app passes the details on to your site&#x27;s database and keeps no copy.</li>
+<li>Logging: the app never logs guest field values, request bodies, check-in tokens or query strings. Errors are noted with the step and the status code only. The only thing kept in memory is the access token for your site, as the platform requires.</li>
+<li>Who can read it: every field is privileged, so visitors have no direct data access. The guest form is served by the app backend, so the guest&#x27;s browser never reads what is stored.</li>
+<li>The check-in link: each stay gets its own link carrying a 128-bit random token. It cannot be derived from the stay, the property or the guest. Anyone who has the link sees the property, the booking name, the dates and how many guests are registered, never what a guest entered. It stops two days after the departure day.</li>
 </ul>
-<h2>Automatic deletion</h2>
-<p>Every registration row carries a delete-after date (<code>purgeAt</code>): the check-in date plus the retention period. The default is <strong>90 days</strong>, and it applies to the Free plan too. Premium may set a shorter or longer window, from 1 to 3650 days. Expired rows are deleted automatically whenever the dashboard loads and after each new check-in. The dashboard shows each row&#x27;s delete date and also lets you delete a row now.</p>
+<h2>Deletion</h2>
+<p>Every registration has a delete date: 90 days after the guest leaves, or the number of days you choose with Premium (1 to 3650). It is removed the first time you open the app, or a guest sends the form, after that day. Nothing is removed while nobody uses the app. The dashboard shows each delete date and lets you delete a registration at any time. The list of stays, with booking names and dates, remains until you delete a stay.</p>
+<h2>The Wix assistant</h2>
+<p>If you ask Wix&#x27;s assistant about your register, the app gives it booking names, properties, dates and whether a guest has registered. It never gives what guests entered or the links. Only a user of your Wix dashboard gets an answer.</p>
 <h2>Export, never submit</h2>
 <p>The app downloads the register as CSV, and a single stay as a PDF, to your computer. It does not connect to, or send anything to, any police, government or third-party system, and it has no integration to do so. You submit the file yourself and are responsible for it.</p>
 <h2>Legal advice</h2>
-<p>Settings offers a starting text for your country that you can edit. It is not legal advice. You must check what your local authority requires.</p>
+<p>Settings offers a starting text for your country that you can edit. It is not legal advice. Some countries ask for more details than this app collects, and for other storage periods. You must check what your local authority requires.</p>
 <h2>Analytics and third parties</h2>
 <p>The app makes no analytics calls, sends no marketing e-mail and shares no data with third parties.</p>
 <h2>Your rights and your guests&#x27; rights</h2>
-<p>You can delete any row from the dashboard at any time; uninstalling the app removes its data collections from your site. As the site owner you are the controller of the register data; answer your guests&#x27; requests from the dashboard and tell them about this app in your own privacy notice as well.</p>
+<p>You can delete any registration and any stay from the dashboard at any time. As the site owner you are the controller of the register data; answer your guests&#x27; requests from the dashboard and tell them about this app in your own privacy notice as well.</p>
 <h2>Changes</h2>
 <p>The developer may change this policy; the current version is always on this page.</p>
 <p class="mut">Guest Register: Police Check: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>

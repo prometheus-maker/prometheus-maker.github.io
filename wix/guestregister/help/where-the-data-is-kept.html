@@ -6,15 +6,15 @@
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../../guestregister/">Guest Register: Police Check</a></header>
 <p class="mut"><a href="./">All Guest Register: Police Check guides</a> · <a href="../support.html">Support</a></p>
 <h1>Where guest details are kept and when they are deleted</h1>
-<p>The app handles another person's ID data, so it keeps as little as it can and for as short a time as the law allows.</p>
+<p>The app handles another person's ID data, so it asks for little and gives every registration a delete date.</p>
 <h2>Your site's own collections</h2>
-<p>Guest details are written only into your site's own Wix data collections for this app. They are not stored on our servers, and the app keeps no copy and no cache. The check-in page talks to Wix with the app's own site-scoped token.</p>
+<p>Guest details are written only into your site's own Wix data collections for this app. When a guest sends the form, the app's server passes the details on to your site and keeps no copy. The people who manage your site can read them, and Wix holds them as your site's host.</p>
 <h2>No logging</h2>
 <p>The app does not log guest names, document numbers, addresses or the links. An error is reported by a status code and a plain notice, nothing more.</p>
 <h2>The delete date</h2>
-<p>Every registration gets a delete-after date. On the free plan it is 90 days. On Premium you can set a window from 1 to 3650 days on the Settings tab, under "How long registrations are kept". Expired rows are removed automatically when the dashboard loads.</p>
+<p>Every registration gets a delete date. On the free plan it is 90 days after the guest leaves. On Premium you can set 1 to 3650 days on the Settings tab, under "How long registrations are kept"; the number counts for registrations sent from then on. A registration is removed the first time you open the app, or a guest sends the form, after its delete date. Nothing is removed while nobody uses the app. The list of stays, with booking names and dates, stays until you delete a stay.</p>
 <h2>Removing a stay early</h2>
-<p>On the Stays tab, press Delete on a stay to remove it and its registration. Do this when a guest asks, or when a stay was created by mistake. The action cannot be undone.</p>
+<p>On the Stays tab, press Delete on a stay to remove it and its registrations. To remove one guest only, open Details and press Delete this registration. Do this when a guest asks, or when a stay was created by mistake. The action cannot be undone.</p>
 <p>The <a href="../privacy.html">privacy policy</a> has the full statement. For a question about a specific row, email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a>.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
