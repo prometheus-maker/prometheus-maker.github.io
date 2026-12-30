@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T07:35:36Z",
+ "updated": "2026-12-30T08:10:44Z",
  "apps": [
   {
    "id": "ffcd4cc9-c3e0-4ecc-8493-f0f2707a7dac",
@@ -17,7 +17,7 @@
   {
    "id": "d30daa5c-af4f-4513-8da2-100e58f4daa7",
    "name": "Event Import",
-   "line": "Create many events from one spreadsheet",
+   "line": "Paused: creating events may not work now",
    "icon": "https://static.wixstatic.com/media/a1a0a7_4cf61cbc2d0745f8a91cda7622b8db2b~mv2.png"
   },
   {

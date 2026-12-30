@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T17:23:45Z",
+ "updated": "2026-12-30T08:10:44Z",
  "apps": [
   {
    "id": "9a87bbf2-fe01-4c4d-bf13-5792d2c7d8eb",
@@ -29,7 +29,7 @@
   {
    "id": "01bde6b2-811a-48e4-b971-601b358a6641",
    "name": "Menu Price Matrix",
-   "line": "Two prices for the same dish, one per menu",
+   "line": "A different price for a dish in each menu",
    "icon": "https://static.wixstatic.com/media/a1a0a7_e041296991c94d6cb4b860d31f1c4267~mv2.png"
   }
  ]
