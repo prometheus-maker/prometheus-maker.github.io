@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-30T15:42:32Z",
+ "apps": [
+  {
+   "id": "ea221231-1585-4a76-9ba0-a44780084274",
+   "name": "Airbnb iCal",
+   "line": "Airbnb iCal sync: free and booked nights",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0a301f16d24f4b7bb8be657fc76d4a6a~mv2.png"
+  },
+  {
+   "id": "dc6d4764-3945-44e3-acaf-1e35c681b797",
+   "name": "Arrival Guide",
+   "line": "A welcome page for guests, sent as one link",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8df1b4ff00d04f7ba7257b42fdcb998b~mv2.png"
+  },
+  {
+   "id": "7bcb1273-11dc-4ed5-a8ef-a8aa96ac1991",
+   "name": "Tourist Tax Calculator",
+   "line": "Rate per guest per night, with a monthly report",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f7062c073fb247db8faa5208397102a3~mv2.png"
+  },
+  {
+   "id": "5a6c0eeb-fac1-45be-8a43-5ef26fe0cd7a",
+   "name": "Turnover",
+   "line": "Every checkout becomes a job for your cleaner",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9f13d4fce6534bb7a685e4f9bbba2a1e~mv2.png"
+  },
+  {
+   "id": "d2058d5d-79b3-4e76-98a4-584b1d102b00",
+   "name": "Rental Income",
+   "line": "Yearly rental profit and loss for each home",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cf8f7e93ebec4f409ac5a07932afe963~mv2.png"
+  },
+  {
+   "id": "cb52e0ae-2f28-4818-9113-d9971964946b",
+   "name": "Booking Policy",
+   "line": "Cancellation and fee rules, synced from bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a5ea5fd20ac943edb59dd9e94d295abd~mv2.png"
+  }
+ ]
+}

@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-30T10:52:35Z",
+ "updated": "2026-12-30T15:42:32Z",
  "apps": [
   {
    "id": "54fe02ea-1813-4dd0-bfdb-f90e506a21d4",
    "name": "Bulk Coupon Generator",
-   "line": "Bulk coupon codes for every sale",
+   "line": "Unique coupon codes, one for each customer",
    "icon": "https://static.wixstatic.com/media/a1a0a7_de2c12a3f29f43bd8d4a52402766a9e9~mv2.png"
   },
   {
