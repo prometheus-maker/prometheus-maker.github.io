@@ -1,4 +1,4 @@
-/* Forge: Prometheus design system (see ~/.claude/skills/visual-design) */
+/* Forge: Prometheus design system */
 :root{color-scheme:dark light;--bg:#0B0B0F;--raised:#14141A;--raised2:#1C1C24;--line:#2A2A35;--fg:#F3F1EE;--mut:#A19DA6;
 --acc:#FF8A3D;--acc2:#FFB054;--code:#1A1A21;--fire:linear-gradient(135deg,#FFD84A 0%,#FF9A1F 45%,#FF4D2E 100%);--glow:rgba(255,94,40,.18)}
 @media (prefers-color-scheme:light){:root{--bg:#FBFAF7;--raised:#FFFFFF;--raised2:#F3F0EA;--line:#E7E3DA;--fg:#17161A;--mut:#5E5A63;
