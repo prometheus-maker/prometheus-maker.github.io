@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T05:34:50Z",
+ "updated": "2026-12-30T10:58:34Z",
  "apps": [
   {
    "id": "cc5949a7-a75a-4519-ab25-109b9c480781",
@@ -17,7 +17,7 @@
   {
    "id": "7ec9bc06-1be3-4614-97bd-aaef5e25d60c",
    "name": "Class Schedule Bulk Editor",
-   "line": "New term: cancel or move many class sessions",
+   "line": "Cancel or move many class sessions in one run",
    "icon": "https://static.wixstatic.com/media/a1a0a7_7bbc0fbcf188471b90ce3ca8c9bb4079~mv2.png"
   },
   {
