@@ -1,33 +1,54 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Support: RFQ: Store Quote Requests for Wix</title>
-<meta name="description" content="Support for the RFQ: Store Quote Requests app on Wix.">
+<title>Support: RFQ: Store Quote Form for Wix</title>
+<meta name="description" content="Support for the RFQ: Store Quote Form app on Wix.">
 <link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css">
 </head><body><main>
 <header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
-<h1>Support: RFQ: Store Quote Requests</h1>
-<p>Developer: Prometheus</p>
-<p>Contact: prometheus.maker@proton.me</p>
-<p>Write to the address above for any problem with the RFQ: Store Quote Requests app. Say which site and which request, and what you expected and saw.</p>
+<h1>Support: RFQ: Store Quote Form</h1>
+<p>Developer: Prometheus Contact: prometheus.maker@proton.me</p>
+<p>Write to the address above for any problem. Say which site and which page, and what you expected and saw.</p>
 <h2>Common questions</h2>
-<h3>The form shows no products</h3>
-<p>Open the widget&#x27;s settings in the editor and add each product with a name, a unit and an optional guide price. The form shows what you save there.</p>
-<h3>A visitor says the request did not arrive</h3>
-<p>Check the request list in the dashboard first; every request is stored there even if the email notification failed. If the list is empty, the visitor may have pressed Send before the page finished loading.</p>
-<h3>The guide total looks wrong</h3>
-<p>The total is quantity times the price you entered, summed across the lines. Change the price in the editor and the form updates. The total is a guide; you send the final quote yourself.</p>
-<h3>I reached the daily limit</h3>
-<p>The free plan accepts five requests per site per day. Premium removes the limit and allows up to twenty products.</p>
-<h3>The plan looks free after I paid</h3>
-<p>Open the app again; the plan is read each time the dashboard page loads. If it still shows free, write to the address above with your site name.</p>
+<h3>Visitors do not see the form</h3>
+<p>Open the editor, click the form, open its settings and add your own products, each with a name. A line marked as an example is not shown to visitors. As soon as you change it, it is yours and visitors see it. Then publish the site.</p>
+<h3>Where are the requests?</h3>
+<p>On the app&#x27;s page in your dashboard, newest first. You do not get an email about a request, so look there regularly. Open &quot;Details&quot; to see the products, the guide total and the note, to answer by email, to mark the request as done (Premium), or to remove it.</p>
+<h3>Does the app send the quote for me?</h3>
+<p>No. &quot;Reply by email&quot; opens your own email program with the visitor&#x27;s address and the reference filled in. You write the quote there.</p>
+<h3>Can I list a product without a price?</h3>
+<p>Yes. Leave the guide price empty. Visitors see &quot;Price on request&quot;, and the product is left out of the guide total.</p>
+<h3>Which prices can I type?</h3>
+<p>12.50, 12,50, 1,250, &quot;Fr. 80&quot; and &quot;kr. 1200&quot; are all read as you mean them. If a price cannot be read, the settings say so and visitors do not see that product until you correct it.</p>
+<h3>Visitors were turned away</h3>
+<p>The free plan takes 5 requests a day. The day runs from midnight to midnight in Coordinated Universal Time (UTC). The app&#x27;s page tells you when visitors were turned away in the last 7 days. Premium has no limit of 5 a day.</p>
+<h3>Can I show more than 5 products?</h3>
+<p>Five on the free plan, 20 on Premium. If you leave Premium, your other products stay saved but are not shown to visitors.</p>
+<h3>Can I put the form on two pages?</h3>
+<p>Yes. Each form has its own products and settings. All requests land in one list, and the 5 a day on the free plan count for the whole site.</p>
+<h3>Are products taken from Wix Stores?</h3>
+<p>No. You enter them in the settings of the form.</p>
+<h3>The page says that you cannot yet be sure of the prices in new requests</h3>
+<p>The app confirms your price list when you open the form&#x27;s settings. If your page was last published before the app could do that, no confirmation is on it yet. Open the settings of the form in the editor once, wait about ten seconds, close them and publish your site. The note goes away with the next request after that. Until then, compare the prices with your list before you answer. If you have two forms, do this for both.</p>
+<h3>One request says that the prices could not be confirmed</h3>
+<p>The confirmation that came with this request does not fit its prices, or it is missing although your page has one. There are four causes:</p>
+<p>1. You closed the settings right after a change, or the connection failed at that moment. 2. The visitor&#x27;s page was opened before you published the confirmed list, or it is a second form whose settings you have not opened yet. 3. Your site is a copy of another site. 4. Somebody changed the prices in their own browser before sending.</p>
+<p>Compare the prices with your list before you answer. If it happens again, open the form&#x27;s settings, wait about ten seconds, close them and publish the site.</p>
+<h3>A visitor cannot enter a large quantity</h3>
+<p>The form takes up to 9,999 of each product. A higher number stays in the field with a sentence, and the request is not sent until it is changed. A larger order can be described in the message field.</p>
+<h3>A visitor is asked to try again later</h3>
+<p>One internet connection can send three requests within ten minutes on the free plan. People in one office often share a connection. A few minutes later it works again.</p>
+<h3>How do I delete a visitor&#x27;s data?</h3>
+<p>Open the request on the app&#x27;s page and choose &quot;Remove&quot;. It is deleted for good. This works on every plan.</p>
+<h3>The plan still shows Free after I paid</h3>
+<p>Reload the app&#x27;s page after a short wait. If it still shows Free, write to the address above with your site name.</p>
 <h2>How-to guides</h2>
 <ul>
-<li><a href="help/setup.html">Add the RFQ quote form to your site</a></li>
-<li><a href="help/line-items-and-totals.html">List your products, units and guide totals</a></li>
-<li><a href="help/quote-requests-in-the-dashboard.html">Read and answer quote requests</a></li>
-<li><a href="help/no-products-or-requests.html">Fix a blank form, missing products and the daily limit</a></li>
-<li><a href="help/premium.html">What Premium adds to RFQ: Store Quote Requests</a></li>
-<li><a href="help/">All guides</a></li>
+<li><a href="help/setup.html" target="_blank" rel="noopener">Add the RFQ quote form to your site</a></li>
+<li><a href="help/line-items-and-totals.html" target="_blank" rel="noopener">List your products, units and guide totals</a></li>
+<li><a href="help/quote-requests-in-the-dashboard.html" target="_blank" rel="noopener">Read and answer quote requests</a></li>
+<li><a href="help/no-products-or-requests.html" target="_blank" rel="noopener">Fix a blank form, missing products and the daily limit</a></li>
+<li><a href="help/premium.html" target="_blank" rel="noopener">What Premium adds</a></li>
+<li><a href="help/" target="_blank" rel="noopener">All guides</a></li>
 </ul>
-<p class="mut">RFQ: Store Quote Requests: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
+<p class="mut">RFQ: Store Quote Form: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
 </main></body></html>
