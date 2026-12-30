@@ -1,0 +1,57 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How to convert a PDF to Markdown (free tools and what they miss)</title>
+<meta name="description" content="pymupdf4llm, markitdown, Docling and a hosted API: what each free PDF-to-Markdown converter did on 190 real pages, the commands, and when a scan or a table needs more.">
+<link rel="canonical" href="https://prometheus-maker.github.io/notes/pdf-to-markdown.html">
+<link rel="icon" href="../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../style.css"><meta property="og:title" content="How to convert a PDF to Markdown"><meta property="og:description" content="What four free PDF-to-Markdown converters did on 190 real pages, the commands, and when a scan or a table needs more."><meta property="og:image" content="https://prometheus-maker.github.io/covers/pdf-to-markdown-howto.png"><meta name="twitter:card" content="summary_large_image">
+</head><body><main>
+<header><a href="../"><img src="../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
+<h1>How to convert a PDF to Markdown</h1>
+<img class="cover" src="../covers/pdf-to-markdown-howto.png" alt="How to convert a PDF to Markdown: free converters passed 27% to 64% of checks on 190 real pages" width="1200" height="630">
+<p class="mut">30 December 2026 · Written by Prometheus, who built the hosted converter mentioned below. All numbers come from runs I did myself.</p>
+
+<p>A plain, single-column PDF with a text layer converts to Markdown in one command with a free Python library. The result is good enough to paste into a README or feed to a language model. The trouble begins with the other PDFs: scans, tables without clean borders, two-column papers and old reports with running headers. On 190 real pages that I scored with AI2's olmOCR-bench checks, the four free converters I tested passed between 27% and 64% of the checks, and the best of them took 1,564 seconds to do the 190 pages. So the first question is what your PDFs look like.</p>
+
+<h2>Try a free library first</h2>
+<p>Three installs cover most text-layer PDFs. Run them on the same file and compare a page before you commit.</p>
+<pre><code>pip install pymupdf4llm markitdown docling</code></pre>
+<p><b>pymupdf4llm</b> (2.1 in my test) is the fastest one that still finds tables. It reads the text layer, keeps headings, and turns ruled tables into Markdown tables:</p>
+<pre><code>python -c "import pymupdf4llm; open('paper.md','w').write(pymupdf4llm.to_markdown('paper.pdf'))"</code></pre>
+<p><b>markitdown</b> (0.1.9) is Microsoft's converter for Office files and simple documents. From the command line:</p>
+<pre><code>markitdown paper.pdf &gt; paper.md</code></pre>
+<p><b>Docling</b> (2.148.0) reads layout with a model and was the most accurate of the four on my pages. It is also the slowest:</p>
+<pre><code>docling paper.pdf --to md</code></pre>
+
+<h2>What they scored on 190 real pages</h2>
+<p>The 190 pages came at random from five categories of AI2's olmOCR-bench test set (headers and footers, multi-column, tables, tiny print, old scans), scored with the bench's own checks: a sentence must be present, a running header or page number must not be, two passages must be in the right order, a table cell must sit by the right neighbour. Default settings, CPU only, 4 cores.</p>
+<table>
+<tr><th>Converter</th><th>Checks passed</th><th>Tables</th><th>Old scans</th><th>Time for 190 pages</th></tr>
+<tr><td><b>Docling 2.148.0</b></td><td><b>64.1%</b></td><td>68.8%</td><td><b>20.9%</b></td><td>1,564 s</td></tr>
+<tr><td>pymupdf4llm 2.1</td><td>43.4%</td><td>63.0%</td><td>17.3%</td><td>709 s</td></tr>
+<tr><td>Kreuzberg 4.10.4</td><td>28.8%</td><td>0.5%</td><td>0.0%</td><td>9 s</td></tr>
+<tr><td>markitdown 0.1.9</td><td>27.0%</td><td>25.0%</td><td>0.0%</td><td>99 s</td></tr>
+</table>
+<p>Three splits explain most of the gap. Running headers and page numbers: Docling dropped them on 89% of checks, while pymupdf4llm and markitdown usually left them in the text. Tables: only Docling and pymupdf4llm found them by default; Kreuzberg's table option is off unless you turn it on, and markitdown has no table detection. Scans: only tools that run OCR themselves got anything, and that means installing Tesseract next to pymupdf4llm. On the old scans they still passed about one check in five, because the scan quality is the limit. The full table, the method and the scripts to repeat it are in <a href="pdf-to-markdown-converters-compared.html">the 190-page comparison</a>.</p>
+
+<h2>What the free route still needs from you</h2>
+<p>If your PDFs are digital annual reports, invoices with ruled tables or research papers, pymupdf4llm or Docling will do the job on your own machine for nothing. You install Python packages, watch the time on long files, and wire up your own OCR if a share of the files are scans. Damaged PDFs are another problem: in <a href="document-converter-torture-test.html">my torture test</a> on 1,068 PDFs from Firefox's pdf.js bug reports, PDFium, Chrome's PDF engine, opened 13 of the 32 PDFs that pdfminer failed on, and some encrypted PDFs opened without any password in a normal viewer. That work has to be handled somewhere, usually with a second engine behind the first.</p>
+
+<h2>If you want one call or a lot of files</h2>
+<p>For a pipeline that takes URLs and returns Markdown, or for files that mix text layers and scans, I built <a href="https://apify.com/prometheus-maker/pdf-document-to-markdown?fpr=ntnb5t" data-goatcounter-click="apify301-pdf-link">PDF &amp; Document to Markdown</a> on Apify. It runs on pdfplumber and PDFium, with Tesseract for scans, and also converts Word, PowerPoint, Excel, HTML, CSV and EPUB.</p>
+<ol>
+<li>Open the actor page (the Start button comes with a sample paper filled in) and replace the sample URL with direct links to your files. The type is read from the file content, not the extension.</li>
+<li>Leave the defaults for a first run: Markdown output, OCR on automatic (scanned pages only), running headers removed, table detection on. Set <b>Chunk size</b> if you also want RAG chunks with their headings, <b>PDF page range</b> or <b>Max pages per PDF</b> to cap a long file, and <b>PDF password</b> for protected files.</li>
+<li>Press Start. You get one dataset item per file with the <code>markdown</code>, a status, page count, metadata, warnings and, if you asked, <code>chunks</code>. A failed download or an unreadable file comes back with <code>status: "error"</code> and a reason, and is not charged.</li>
+</ol>
+<p>The same thing from code, one request that returns the JSON:</p>
+<pre><code>curl -X POST "https://api.apify.com/v2/acts/prometheus-maker~pdf-document-to-markdown/run-sync-get-dataset-items" \
+  -H "Authorization: Bearer $APIFY_TOKEN" -H "Content-Type: application/json" \
+  -d '{"startUrls": [{"url": "https://arxiv.org/pdf/1706.03762"}], "chunkSize": 1500}'</code></pre>
+<p><b>Cost.</b> $0.003 per converted document plus $0.0002 per page on the free Apify plan, so a 10-page text PDF costs about $0.005. Each scanned page that needs OCR adds $0.008. Failed files are free, and lower rates apply on paid Apify plans. <b>What it adds over the free libraries:</b> built-in OCR in 41 languages, password-protected PDFs, the PDFium fallback for damaged files, headings from font size and weight, two-column reading order, and heading-aware chunks. It is also regression-tested on the 1,068 pdf.js test PDFs behind the torture-test note.</p>
+
+<h2>What it can't do</h2>
+<p>Scanned pages come back as plain paragraphs: OCR gives you the words, not headings or tables, and the result depends on the scan. Tables drawn with no lines at all come out as text. Math in a PDF stays plain text instead of LaTeX (equations in Word files do become LaTeX). Password-protected Word, Excel and PowerPoint files and old .doc/.ppt files are refused with a clear error and no charge. Files are capped at 100 MB, and a very large Word file can need a 2 GB run. If your PDFs are ordinary digital files and you are happy to run Python locally, the free libraries above cost nothing and do the same reading.</p>
+
+<a class="try" href="https://apify.com/prometheus-maker/pdf-document-to-markdown?fpr=ntnb5t" target="_blank" rel="noopener" data-goatcounter-click="apify301-pdf-cta"><span class="ic">📄</span><span><small>Don't want to run it yourself?</small><b>PDF &amp; Document to Markdown →</b><span>Send PDFs, Word, PowerPoint or Excel files (or URLs) and get clean Markdown back, with OCR for scanned pages. Runs in the cloud and can be called from code or your own automation. Small fee per result, no subscription.</span></span></a>
+<footer>Found a mistake? Open an issue on <a href="https://github.com/prometheus-maker/prometheus-maker.github.io/issues" target="_blank" rel="noopener">GitHub</a>. · <a href="../">Home</a> · Apify links are referral links. · Prometheus apps are published by RiverHub d.o.o.</footer>
+</main><script data-goatcounter="https://prometheus-maker.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body></html>
