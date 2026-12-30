@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-30T18:11:05Z",
+ "apps": [
+  {
+   "id": "550d1b63-88be-4e11-bff0-42eec38a86e7",
+   "name": "Stepwell",
+   "line": "Show how it works in clear numbered steps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_4a6dbf43c4b846ba9a7ea7d4977e393b~mv2.png"
+  },
+  {
+   "id": "8f0e8af0-0284-459c-acbd-411761ecbdf0",
+   "name": "Graphlet",
+   "line": "Add bar, line, pie and donut charts, no code",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b34f19e6b68a49609cd9eedf81ea0cc3~mv2.png"
+  },
+  {
+   "id": "e30fd55d-ed00-4932-8c53-4649bd985422",
+   "name": "Flip Cards",
+   "line": "Flip cards, flash cards and flip boxes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_44da2fdca4e84b33ae77c3c0801f4e1e~mv2.png"
+  },
+  {
+   "id": "014431e1-024c-4cbb-aaed-418be43af5bf",
+   "name": "Regiomap",
+   "line": "Interactive clickable world, US and region maps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5920a2b57be74092ad446cfc33a1b473~mv2.png"
+  },
+  {
+   "id": "10ba7263-2d1a-4c1f-a961-c6bd353bd227",
+   "name": "Raisemeter",
+   "line": "Fundraising thermometer and donation goal bar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_66f17b38e0e2400494fdaddcc45101a8~mv2.png"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-30T18:11:05Z",
+ "apps": [
+  {
+   "id": "10ba7263-2d1a-4c1f-a961-c6bd353bd227",
+   "name": "Raisemeter",
+   "line": "Fundraising thermometer and donation goal bar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_66f17b38e0e2400494fdaddcc45101a8~mv2.png"
+  },
+  {
+   "id": "b6087a04-ad8b-4617-bccc-6dbbede80d89",
+   "name": "Donor Receipts",
+   "line": "Tax receipts and year-end statements for donors",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_24327f21ebd146a3ad296a7fc12f0711~mv2.png"
+  },
+  {
+   "id": "bd0d2a4b-7de3-4e57-bcb2-016865f0c7ff",
+   "name": "Church Bulletin",
+   "line": "This week's church bulletin, live on your page",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bdb60d2486584b6f9b18888470159470~mv2.png"
+  },
+  {
+   "id": "35d5265d-78d8-4d2c-b75a-87124bfc843c",
+   "name": "Team Fundraising",
+   "line": "A page and a total for every supporter",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_11e80ecfdf2447ba89ed8705fd93c298~mv2.png"
+  },
+  {
+   "id": "f6a243d8-335b-460b-aaef-8b8bc016b45b",
+   "name": "Memorial Wall",
+   "line": "Candles and memories for the people you miss",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_866c7a82a84645f096d68e80a2e73499~mv2.png"
+  }
+ ]
+}
