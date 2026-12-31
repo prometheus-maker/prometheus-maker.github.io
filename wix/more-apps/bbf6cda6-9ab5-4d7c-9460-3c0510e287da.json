@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "updated": "2026-12-31T11:17:10Z",
+ "apps": [
+  {
+   "id": "d2058d5d-79b3-4e76-98a4-584b1d102b00",
+   "name": "Rental Income",
+   "line": "Yearly rental profit and loss for each home",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cf8f7e93ebec4f409ac5a07932afe963~mv2.png"
+  },
+  {
+   "id": "d02da1cd-7267-4953-8ba9-7ce6f35a7270",
+   "name": "Inspection",
+   "line": "Condition reports at check-in and check-out",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_f3049a6047ea4cf0aaf42696275850b0~mv2.png"
+  },
+  {
+   "id": "4409b3e8-6970-4edc-b62f-e1b3035f3de5",
+   "name": "Recurring Invoices",
+   "line": "Create and auto-send recurring invoices",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ac922639689144889df866f20c24dfd6~mv2.png"
+  },
+  {
+   "id": "87c85988-3517-46d6-bceb-1971394fe321",
+   "name": "Client Portal",
+   "line": "Each client gets a private page and one link",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_563b791b439444c7861bfd4a561082be~mv2.png"
+  }
+ ]
+}
