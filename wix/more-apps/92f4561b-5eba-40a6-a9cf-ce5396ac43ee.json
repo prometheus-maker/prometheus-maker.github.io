@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-27T20:05:51Z",
+ "updated": "2026-12-31T07:59:29Z",
  "apps": [
   {
    "id": "264cc96f-f89a-4cac-83cb-b4c984dc09aa",
@@ -29,7 +29,7 @@
   {
    "id": "e6a7a2d6-267b-4871-9cbf-5a03dab5c9bc",
    "name": "GPSR",
-   "line": "Each product's EU safety details in one place",
+   "line": "Keep each product's EU safety details together",
    "icon": "https://static.wixstatic.com/media/a1a0a7_ce342a9a0a5243739f3e0eef6cfc024f~mv2.png"
   },
   {
