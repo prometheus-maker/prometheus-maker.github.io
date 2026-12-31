@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T20:14:55Z",
+ "updated": "2026-12-31T12:06:59Z",
  "apps": [
   {
    "id": "2c084656-0031-4441-a730-3692e078b66d",
@@ -12,7 +12,7 @@
    "id": "d562d0c0-d85b-4040-88e4-d00984c79574",
    "name": "Member Reports",
    "line": "See who's active, who lapsed, who never paid",
-   "icon": "https://static.wixstatic.com/media/a1a0a7_45d7ea90dad848299080c6c1588b2005~mv2.png"
+   "icon": "https://static.wixstatic.com/media/a1a0a7_83bb01300e714c79a279e86422caa309~mv2.png"
   },
   {
    "id": "8d635573-2c21-44db-b236-a41c7801c21f",

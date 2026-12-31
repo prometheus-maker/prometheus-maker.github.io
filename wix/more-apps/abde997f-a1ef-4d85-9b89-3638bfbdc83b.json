@@ -1,0 +1,24 @@
+{
+ "v": 1,
+ "updated": "2026-12-31T12:06:58Z",
+ "apps": [
+  {
+   "id": "8d635573-2c21-44db-b236-a41c7801c21f",
+   "name": "Club Membership",
+   "line": "See who renewed and who is due this club year",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7b7e020af88e4db1b7fd41c4b9090e9d~mv2.png"
+  },
+  {
+   "id": "d562d0c0-d85b-4040-88e4-d00984c79574",
+   "name": "Member Reports",
+   "line": "See who's active, who lapsed, who never paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_83bb01300e714c79a279e86422caa309~mv2.png"
+  },
+  {
+   "id": "4409b3e8-6970-4edc-b62f-e1b3035f3de5",
+   "name": "Recurring Invoices",
+   "line": "Create and auto-send recurring invoices",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ac922639689144889df866f20c24dfd6~mv2.png"
+  }
+ ]
+}
