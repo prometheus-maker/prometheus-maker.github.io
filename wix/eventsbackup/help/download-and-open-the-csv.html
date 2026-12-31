@@ -6,18 +6,18 @@
 <header><a href="../../../"><img src="../../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a> · <a href="../../">Wix apps</a> · <a href="../support.html">Support</a></header>
 <p class="mut"><a href="./">All Events Backup: Guests &amp; CSV guides</a> · <a href="../support.html">Support</a></p>
 <h1>Download the ZIP and open events.csv and guests.csv</h1>
-<p>Each backup in the history list can be downloaded as one ZIP file that holds two plain CSV files.</p>
+<p>Each backup in the history list can be downloaded as one ZIP file. It holds events.csv, guests.csv, changes.csv and a README.txt that says what the backup holds and what it lacks.</p>
 <h2>Download it</h2>
-<p>In the <b>Backup history</b> card find the backup you want and press <b>ZIP</b> on its row. The file downloads in your browser; it is not e-mailed to you.</p>
+<p>In the <b>Backup history</b> card find the backup you want and press <b>Download ZIP</b>. The file downloads in your browser; it is not e-mailed to you.</p>
 <h2>If the backup left events out</h2>
-<p>On the free plan a backup may leave out older events. When you press ZIP on such a backup, the row shows a note such as <i>Exported 12 of 34 events</i> and a button to upgrade to Premium to export all of them. The ZIP still holds every event and guest the backup covered.</p>
+<p>The free plan backs up every event that is not over yet and your 10 most recent past ones, with all their guests. The backup says how many older events are not in it. Premium backs up all of them.</p>
 <h2>Open the ZIP</h2>
-<p>Unzip the file with your computer&#x27;s normal tool. You get two files:</p>
+<p>Unzip the file with your computer&#x27;s normal tool. The two main files are:</p>
 <ul><li><b>events.csv</b>: one row per event, with title, start and end time, time zone, duration, status, registration type and status, location, event page, questions asked, guest and check-in counts, and when the event was created and last updated.</li><li><b>guests.csv</b>: one row per guest, with event name and date, guest name, e-mail, phone, guest type, attendance, RSVP answer, order number and status, tickets and ticket types, check-in and check-in time, contact id, the guest&#x27;s own form answers with your labels, and when the record was created and last updated.</li></ul>
 <h2>Open the CSVs</h2>
-<p>Any spreadsheet program opens both files. The comma-separated format is plain text with a header row. Values that start with characters a spreadsheet treats as a formula are quoted safely, so a guest&#x27;s answer cannot run as a formula in your sheet.</p>
+<p>Excel and Google Sheets open the files. If everything shows in one column, import the file and choose the comma as separator. An apostrophe before a number or a sign such as = or + keeps a spreadsheet from changing it, so a guest&#x27;s answer cannot run as a formula. In guests.csv each order has one line for the buyer (BUYER) and one per ticket (TICKET_HOLDER).</p>
 <h2>A ticket price is not in the file</h2>
-<p>The guest record holds the ticket type and tickets, not the price. The CSV records what the event and guest records really contain instead of inventing an amount.</p>
+<p>Ticket prices, payments, refund amounts and drafts of events are not in a backup.</p>
 <p>More questions: <a href="../support.html">the support page</a>, or email <a href="mailto:prometheus.maker@proton.me">prometheus.maker@proton.me</a> with your site address and what you saw.</p>
 <p class="mut"><a href="./">All guides</a> · <a href="../support.html">Support</a> · <a href="../privacy.html">Privacy</a> · <a href="../terms.html">Terms</a></p>
 <footer>Prometheus apps are published by RiverHub d.o.o.</footer>
