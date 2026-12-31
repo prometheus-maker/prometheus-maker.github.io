@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-31T07:28:51Z",
+ "apps": [
+  {
+   "id": "014431e1-024c-4cbb-aaed-418be43af5bf",
+   "name": "Regiomap",
+   "line": "Interactive clickable world, US and region maps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5920a2b57be74092ad446cfc33a1b473~mv2.png"
+  },
+  {
+   "id": "28e9567c-224f-40c0-a8f4-89f1e22ee362",
+   "name": "Panora",
+   "line": "Show 360 panorama photos and virtual tours",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7129cbc8fe3e4ea9976aa4a7282d5681~mv2.png"
+  },
+  {
+   "id": "0b4025e2-d372-460a-8784-bdd180dfcf75",
+   "name": "Business Hours",
+   "line": "Opening hours table with a live Open now badge",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_7a51208603464fbbb3567410bf4915d1~mv2.png"
+  },
+  {
+   "id": "bdc6a6e3-a88c-4138-8e32-48b33ab26b3e",
+   "name": "Event Add-ons",
+   "line": "Sell meals, parking and merch with tickets",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0ce7ade783174bb5b62d4d8d39aec734~mv2.png"
+  },
+  {
+   "id": "529a184b-c101-4f27-8a7a-da47bff6eeda",
+   "name": "Subscribe",
+   "line": "One click adds your events to their calendar",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_9292ffcf5b8648c39bbbf428351cbb69~mv2.png"
+  },
+  {
+   "id": "ffcd4cc9-c3e0-4ecc-8493-f0f2707a7dac",
+   "name": "Recurring Events",
+   "line": "Copy events to new dates, edit many at once",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63768c131c354f138b7f49ce0af4d294~mv2.png"
+  }
+ ]
+}
