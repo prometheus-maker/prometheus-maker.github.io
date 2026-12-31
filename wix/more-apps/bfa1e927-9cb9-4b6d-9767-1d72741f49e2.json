@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-29T21:08:37Z",
+ "updated": "2026-12-31T09:48:22Z",
  "apps": [
   {
    "id": "5743407e-3166-44a9-8da5-11de4995e4f1",
@@ -35,7 +35,7 @@
   {
    "id": "8d6bab18-ccd9-4cdd-9f93-5cbd9fe3b401",
    "name": "EU Withdrawal Button & Log",
-   "line": "An EU cancel button and a request log",
+   "line": "A page for EU withdrawals and a log of each one",
    "icon": "https://static.wixstatic.com/media/a1a0a7_b3b231fffa344e1a9726276c553d25ff~mv2.png"
   }
  ]
