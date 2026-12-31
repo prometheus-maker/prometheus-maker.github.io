@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-31T07:55:08Z",
+ "apps": [
+  {
+   "id": "5df1a69d-666c-4fb0-a87b-452110008ad1",
+   "name": "Info Sections",
+   "line": "Edit product info sections in a spreadsheet",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0669d6aa2505460195f5c14c15854298~mv2.png"
+  },
+  {
+   "id": "8d6bab18-ccd9-4cdd-9f93-5cbd9fe3b401",
+   "name": "EU Withdrawal Button & Log",
+   "line": "An EU cancel button and a request log",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_b3b231fffa344e1a9726276c553d25ff~mv2.png"
+  },
+  {
+   "id": "686ece8f-ca1a-488d-a768-0f1e4917faf7",
+   "name": "Care Labels",
+   "line": "Fibre and care labels to show and print",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_c7def0a97a5247c08f6a567708796a50~mv2.png"
+  },
+  {
+   "id": "0fa510bb-7393-48b3-b8d1-1b46cd71c3de",
+   "name": "Store Backup",
+   "line": "Orders, products and collections in one ZIP",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_36f6a163379e42f8bc5acdab7dfb020a~mv2.png"
+  },
+  {
+   "id": "385c6d7f-66f4-4df0-b22e-d496c91dff12",
+   "name": "Product Catalog",
+   "line": "Printable trade price list for your products",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bd326ab26c28442c86401e1912b19889~mv2.png"
+  }
+ ]
+}

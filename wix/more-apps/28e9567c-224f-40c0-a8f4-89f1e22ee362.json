@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-31T07:55:08Z",
+ "apps": [
+  {
+   "id": "ea221231-1585-4a76-9ba0-a44780084274",
+   "name": "Airbnb iCal",
+   "line": "Airbnb iCal sync: free and booked nights",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0a301f16d24f4b7bb8be657fc76d4a6a~mv2.png"
+  },
+  {
+   "id": "dc6d4764-3945-44e3-acaf-1e35c681b797",
+   "name": "Arrival Guide",
+   "line": "A welcome page for guests, sent as one link",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_8df1b4ff00d04f7ba7257b42fdcb998b~mv2.png"
+  },
+  {
+   "id": "014431e1-024c-4cbb-aaed-418be43af5bf",
+   "name": "Regiomap",
+   "line": "Interactive clickable world, US and region maps",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5920a2b57be74092ad446cfc33a1b473~mv2.png"
+  },
+  {
+   "id": "37acbd6f-ddf4-4e8e-a786-e2b861573785",
+   "name": "Tour Itinerary & Day Plan",
+   "line": "A day-by-day plan for each tour you sell",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cd6cad2b22b24f14950dcf6b37b6dcdf~mv2.png"
+  },
+  {
+   "id": "e30fd55d-ed00-4932-8c53-4649bd985422",
+   "name": "Flip Cards",
+   "line": "Flip cards, flash cards and flip boxes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_44da2fdca4e84b33ae77c3c0801f4e1e~mv2.png"
+  }
+ ]
+}

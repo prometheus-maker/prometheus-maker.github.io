@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-31T07:55:08Z",
+ "apps": [
+  {
+   "id": "7052672c-b3d6-4e3f-9610-ff385be3c57e",
+   "name": "Guest List for Events",
+   "line": "Guest list and RSVP list per event, CSV export",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_17aca25939a44c388285cc5d636a1f91~mv2.png"
+  },
+  {
+   "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
+   "name": "Events Backup",
+   "line": "Paused: this app cannot save backups now",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
+  },
+  {
+   "id": "acc7d90e-80ac-4cbc-8cc5-1bb4b5d69585",
+   "name": "Floor Plan",
+   "line": "Your venue as a clickable floor plan",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_e0838ab44db940af986d049d677c7210~mv2.png"
+  },
+  {
+   "id": "5ed585b4-cbb1-4c85-a5e3-96a2e0e810e2",
+   "name": "Roll Call",
+   "line": "An attendance list showing who has paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_6be650f6dbad4c7992613e783790881b~mv2.png"
+  },
+  {
+   "id": "ffcd4cc9-c3e0-4ecc-8493-f0f2707a7dac",
+   "name": "Recurring Events",
+   "line": "Copy events to new dates, edit many at once",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63768c131c354f138b7f49ce0af4d294~mv2.png"
+  }
+ ]
+}
