@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2026-12-31T13:16:03Z",
+ "apps": [
+  {
+   "id": "2d500e3d-2fe0-4ad8-af5e-b40868e54e04",
+   "name": "Gym Kiosk",
+   "line": "Members check in on a tablet; plans checked live",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_cf0185529b284a81a0c9263aa5466c02~mv2.png"
+  },
+  {
+   "id": "531723e6-cbd7-4b07-96cf-056e1eed60ae",
+   "name": "Day Sheet",
+   "line": "A printable day sheet of today's bookings",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d3fe9bea89b44fafb2c181ca286af6fb~mv2.png"
+  },
+  {
+   "id": "f69305ba-e432-4051-9d6a-e1a5a497a34e",
+   "name": "Equipment Rental",
+   "line": "Free units and a total for the dates they pick",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_5bb8f28a76e440d5a592eda3a1ab72a5~mv2.png"
+  },
+  {
+   "id": "d562d0c0-d85b-4040-88e4-d00984c79574",
+   "name": "Member Reports",
+   "line": "See who's active, who lapsed, who never paid",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_83bb01300e714c79a279e86422caa309~mv2.png"
+  },
+  {
+   "id": "7052672c-b3d6-4e3f-9610-ff385be3c57e",
+   "name": "Guest List for Events",
+   "line": "Guest list and RSVP list per event, CSV export",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_17aca25939a44c388285cc5d636a1f91~mv2.png"
+  }
+ ]
+}

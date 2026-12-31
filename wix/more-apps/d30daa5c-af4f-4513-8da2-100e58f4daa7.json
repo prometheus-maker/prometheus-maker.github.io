@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "updated": "2026-12-31T13:16:03Z",
+ "apps": [
+  {
+   "id": "ffcd4cc9-c3e0-4ecc-8493-f0f2707a7dac",
+   "name": "Recurring Events",
+   "line": "Copy events to new dates, edit many at once",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_63768c131c354f138b7f49ce0af4d294~mv2.png"
+  },
+  {
+   "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
+   "name": "Events Backup",
+   "line": "Back up your events and guest lists as CSV",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
+  },
+  {
+   "id": "0727f7c4-bb32-4f24-b11d-b444b0dcb2d3",
+   "name": "Guest List Import",
+   "line": "Import your event guests from a spreadsheet",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_bc680aa8987145c2b7ed72bea660e220~mv2.png"
+  },
+  {
+   "id": "0554c52d-8c79-48cd-9f20-c25b3573a936",
+   "name": "Event Scheduler",
+   "line": "Paused: this app cannot see draft events",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ad73005e407b4a8eb6d83a20f369a965~mv2.png"
+  },
+  {
+   "id": "7052672c-b3d6-4e3f-9610-ff385be3c57e",
+   "name": "Guest List for Events",
+   "line": "Guest list and RSVP list per event, CSV export",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_17aca25939a44c388285cc5d636a1f91~mv2.png"
+  },
+  {
+   "id": "bdc6a6e3-a88c-4138-8e32-48b33ab26b3e",
+   "name": "Event Add-ons",
+   "line": "Sell meals, parking and merch with tickets",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0ce7ade783174bb5b62d4d8d39aec734~mv2.png"
+  }
+ ]
+}
