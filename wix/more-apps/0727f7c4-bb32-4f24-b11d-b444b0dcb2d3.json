@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-31T07:55:08Z",
+ "updated": "2026-12-31T10:40:16Z",
  "apps": [
   {
    "id": "7052672c-b3d6-4e3f-9610-ff385be3c57e",
@@ -11,7 +11,7 @@
   {
    "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
    "name": "Events Backup",
-   "line": "Paused: this app cannot save backups now",
+   "line": "Back up your events and guest lists as CSV",
    "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
   },
   {

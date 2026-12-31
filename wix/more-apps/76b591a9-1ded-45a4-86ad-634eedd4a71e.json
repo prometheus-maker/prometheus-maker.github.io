@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T19:15:54Z",
+ "updated": "2026-12-31T10:40:16Z",
  "apps": [
   {
    "id": "7052672c-b3d6-4e3f-9610-ff385be3c57e",
@@ -23,13 +23,13 @@
   {
    "id": "b51b49af-654a-4bd6-890f-92bfe641befb",
    "name": "Events Backup",
-   "line": "Paused: this app cannot save backups now",
+   "line": "Back up your events and guest lists as CSV",
    "icon": "https://static.wixstatic.com/media/a1a0a7_85e70306a7a94fcca64fd7fc18266a4d~mv2.png"
   },
   {
    "id": "d30daa5c-af4f-4513-8da2-100e58f4daa7",
    "name": "Event Import",
-   "line": "Paused: creating events may not work now",
+   "line": "Create many events from one spreadsheet",
    "icon": "https://static.wixstatic.com/media/a1a0a7_4cf61cbc2d0745f8a91cda7622b8db2b~mv2.png"
   },
   {
