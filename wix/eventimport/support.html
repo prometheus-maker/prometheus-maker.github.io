@@ -9,23 +9,23 @@
 <p>Contact: prometheus.maker@proton.me</p>
 <p>Write to the address above for any problem with the Event Import: CSV Events app. Say which site and which event list, and what you expected and saw.</p>
 <h2>Common questions</h2>
-<h3>Can the app create my events?</h3>
-<p>It may not work now. Wix may refuse to let this app create events at the moment, because a permission is missing in the live version. Installing it again does not change that.</p>
-<h3>Should I buy Premium?</h3>
-<p>Please do not buy Premium for now. Creating events may not work there either.</p>
-<h3>What can I use today?</h3>
-<p>The preview: paste a list or upload a CSV file, match the columns, and the app marks rows with a problem, such as a missing date. Your site needs Wix Events. The dashboard page is in English.</p>
 <h3>My dates came out at the wrong hour</h3>
-<p>Dates without a time zone are read in the event time zone you chose at the top of the page. Choose the zone your spreadsheet runs on before you read the list.</p>
+<p>Dates without a time zone are read as the wall clock of the event time zone you chose at the top of the page. Choose the zone your spreadsheet runs on before you read the list; a date that carries its own zone or an offset is read as written.</p>
 <h3>A row is marked with a problem</h3>
-<p>A row needs a name, a start date the app can read, and an end that comes after the start. The preview says what is wrong with each row.</p>
+<p>A row needs a name, a start date the app can read, and an end that comes after the start. The preview says which check failed for each row, and rows with problems are not created.</p>
+<h3>An event I expected is shown as already there</h3>
+<p>The app compares the event name and the start time with the events already on your site, and skips a row it recognises, so reading the same list twice is safe. On Premium the switch at the bottom of the preview can be turned off if you mean to create such a row again.</p>
+<h3>Only some of my rows became events</h3>
+<p>Rows that fail a check are left out; the summary after the import counts created, skipped and failed rows and the reasons, and the results file lists every row. More than ten events on the free plan are not created until the list is split or the plan is upgraded.</p>
+<h3>The plan looks free after I paid</h3>
+<p>Open the app again; the plan is read each time the dashboard page loads. If it still shows free, write to the address above with your site name.</p>
 <h2>How-to guides</h2>
 <ul>
-<li><a href="help/setup.html">Open Event Import and preview a list</a></li>
+<li><a href="help/setup.html">Set up Event Import on your Wix site</a></li>
 <li><a href="help/prepare-your-csv.html">Prepare your CSV file</a></li>
-<li><a href="help/map-columns-and-check-preview.html">Match columns and read the preview</a></li>
-<li><a href="help/dates-duplicates-and-limits.html">Dates look wrong or a row is marked</a></li>
-<li><a href="help/premium.html">Premium: please do not buy it for now</a></li>
+<li><a href="help/map-columns-and-check-preview.html">Map columns and read the preview</a></li>
+<li><a href="help/dates-duplicates-and-limits.html">Dates look wrong, duplicates or the free limit</a></li>
+<li><a href="help/premium.html">What Premium adds to Event Import</a></li>
 <li><a href="help/">All guides</a></li>
 </ul>
 <p class="mut">Event Import: CSV Events: <a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="support.html">Support</a></p>
