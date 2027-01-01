@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T10:52:34Z",
+ "updated": "2027-01-01T18:46:59Z",
  "apps": [
   {
    "id": "31883c6a-082b-407d-8609-17bb36857636",
@@ -34,7 +34,7 @@
   },
   {
    "id": "385c6d7f-66f4-4df0-b22e-d496c91dff12",
-   "name": "Product Catalog",
+   "name": "Printable Catalog",
    "line": "Printable trade price list for your products",
    "icon": "https://static.wixstatic.com/media/a1a0a7_bd326ab26c28442c86401e1912b19889~mv2.png"
   }

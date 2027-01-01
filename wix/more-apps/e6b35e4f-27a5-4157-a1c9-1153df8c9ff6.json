@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-30T15:19:24Z",
+ "updated": "2027-01-01T18:46:58Z",
  "apps": [
   {
    "id": "961e8070-ef81-4318-a44d-cbf0a2d44717",
    "name": "Learner Portal",
-   "line": "New term: see each learner's progress",
+   "line": "See each learner's progress and next step",
    "icon": "https://static.wixstatic.com/media/a1a0a7_012f6bd8c6cb4ff28a55f1760ad8c029~mv2.png"
   },
   {

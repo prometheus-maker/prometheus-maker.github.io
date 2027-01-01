@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T15:42:32Z",
+ "updated": "2027-01-01T18:46:58Z",
  "apps": [
   {
    "id": "c28f1754-9d5a-4e14-a109-3bb263f91bf7",
@@ -17,7 +17,7 @@
   {
    "id": "29e56d03-4f98-4481-88c9-07c5cc5050c7",
    "name": "Membership Card",
-   "line": "Digital membership card with a QR code",
+   "line": "Show members their card and status on your site",
    "icon": "https://static.wixstatic.com/media/a1a0a7_0258220aa9954f9eb257d59b1e5e80be~mv2.png"
   },
   {

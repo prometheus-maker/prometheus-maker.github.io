@@ -1,11 +1,11 @@
 {
  "v": 1,
- "updated": "2026-12-30T19:15:54Z",
+ "updated": "2027-01-01T18:46:59Z",
  "apps": [
   {
    "id": "4409b3e8-6970-4edc-b62f-e1b3035f3de5",
    "name": "Recurring Invoices",
-   "line": "Create and auto-send recurring invoices",
+   "line": "Recurring invoices: create and send invoices",
    "icon": "https://static.wixstatic.com/media/a1a0a7_ac922639689144889df866f20c24dfd6~mv2.png"
   },
   {

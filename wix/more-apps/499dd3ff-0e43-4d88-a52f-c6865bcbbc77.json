@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T08:10:44Z",
+ "updated": "2027-01-01T18:46:58Z",
  "apps": [
   {
    "id": "9a87bbf2-fe01-4c4d-bf13-5792d2c7d8eb",
@@ -17,7 +17,7 @@
   {
    "id": "5d6edf97-7976-4fb9-bb6f-eeb7dd360a35",
    "name": "Happy Hour",
-   "line": "Shows today's deal: on now, or when it starts",
+   "line": "Happy hour specials: on now, or when it starts",
    "icon": "https://static.wixstatic.com/media/a1a0a7_0f813a2f46f04562896ac1eed4220a6b~mv2.png"
   },
   {

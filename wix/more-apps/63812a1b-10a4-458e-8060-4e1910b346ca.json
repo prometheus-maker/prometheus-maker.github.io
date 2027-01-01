@@ -1,7 +1,13 @@
 {
  "v": 1,
- "updated": "2026-12-30T10:32:24Z",
+ "updated": "2027-01-01T18:46:58Z",
  "apps": [
+  {
+   "id": "3882cc28-2dd4-4410-b82e-742956f1051c",
+   "name": "Blog Restore",
+   "line": "Bring blog posts back from a ZIP or a CSV file",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_0922d2e7f2614fa7aa02372b59562155~mv2.png"
+  },
   {
    "id": "16c70096-3603-4bcb-919a-910219c63a52",
    "name": "Comments Backup",
@@ -31,12 +37,6 @@
    "name": "Contacts Backup",
    "line": "Back up contacts, members and form answers",
    "icon": "https://static.wixstatic.com/media/a1a0a7_cd6bb259ab784aac97d97cead0d3da58~mv2.png"
-  },
-  {
-   "id": "2dc2eae1-6e87-42a3-9452-c66304f904c4",
-   "name": "Form Backup",
-   "line": "Back up every form answer as a CSV file",
-   "icon": "https://static.wixstatic.com/media/a1a0a7_9d2de0de3d864dad922013bb4bc3034d~mv2.png"
   }
  ]
 }
