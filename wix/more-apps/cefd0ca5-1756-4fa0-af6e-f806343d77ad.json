@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T15:19:25Z",
+ "updated": "2027-01-01T05:30:01Z",
  "apps": [
   {
    "id": "24ddde10-b367-4f73-a59c-607c6c2abc55",
@@ -11,7 +11,7 @@
   {
    "id": "38aa3680-7be5-42e4-8269-30ec3b7f0902",
    "name": "Online Course Enrollment",
-   "line": "Enroll event guests and buyers in online courses",
+   "line": "Auto-add event guests to your online program",
    "icon": "https://static.wixstatic.com/media/a1a0a7_9ecc6bed879e4d15b625f2b42ccd411c~mv2.png"
   },
   {
