@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Privacy Policy: Breakfire — Broken Link Checker</title>
+<meta name="description" content="Privacy Policy for the Breakfire — Broken Link Checker browser add-on.">
+<link rel="icon" href="../../mark.svg" type="image/svg+xml"><link rel="stylesheet" href="../../style.css">
+</head><body><main>
+<header><a href="../../"><img src="../../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a></header>
+<h1>Privacy Policy: Breakfire — Broken Link Checker</h1>
+<p>Effective date: 2027-01-01</p>
+<p>Published by RiverHub d.o.o. (Prometheus)</p>
+<p>Contact: <a href="mailto:apps@riverhub.org">apps@riverhub.org</a></p>
+<p>This policy applies to the Breakfire — Broken Link Checker browser add-on.</p>
+<p>Breakfire collects nothing and sends nothing to Prometheus or anyone else. It has no telemetry, no analytics, no account and no remote service.</p>
+<ul>
+<li><strong>Settings</strong> (parallel sites, timeout, image/anchor switches, ignored-link list) are stored in the add-on's local storage on your computer (storage.local). Nothing is synced or uploaded. Removing the add-on deletes them.</li>
+<li><strong>When you click the toolbar button (or press Alt+Shift+L)</strong> on a page, Breakfire reads the links (&lt;a href&gt;), image sources (&lt;img src&gt;) and same-page anchors (#section) on that page and checks them:
+<ul>
+<li>HTTP(S) links and images are requested from your browser directly (HEAD first, GET only when a server refuses HEAD or does not answer; one request at a time per site with a 250 ms pause; at most the configured number of different sites at once). Requests send <strong>no cookies</strong> (credentials: &quot;omit&quot;), no referrer, and are not stored (cache: &quot;no-store&quot;). The only network traffic Breakfire causes is these requests to the link addresses already present on the page you are checking.</li>
+<li>Same-page anchors are checked locally against the page; no request is made.</li>
+<li>Nothing about the page (text, URL list, results) is sent anywhere else. Results stay in the page's memory until you close the panel or leave the page.</li>
+</ul>
+</li>
+<li><strong>Export CSV</strong> saves a file with the results to your Downloads folder through your browser's normal download handling. <strong>Copy CSV</strong> writes the results to your clipboard only when you click that button.</li>
+<li><strong>What Breakfire can see:</strong> the add-on asks for access to all sites (&lt;all_urls&gt;) because a link on a page can point to any site, and the background checker fetches those link addresses. It does not read or store page content beyond the link addresses, image sources, link text and same-page ids needed for the check.</li>
+</ul>
+<h2>Permissions</h2>
+<ul>
+<li>scripting: adds the checker and results panel (src/core.js, src/content.js) to the tab where you clicked the Breakfire button.</li>
+<li>storage: saves your scan settings locally.</li>
+<li>Host access (&lt;all_urls&gt;): lets the background checker request the link and image addresses to read their HTTP status, and lets the panel read status codes on any page.</li>
+</ul>
+<footer>Prometheus apps are published by RiverHub d.o.o.</footer>
+</main></body></html>
