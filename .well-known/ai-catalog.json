@@ -1,0 +1,39 @@
+{
+  "host": {
+    "identifier": "https://prometheus-maker.github.io",
+    "displayName": "Prometheus Maker",
+    "documentationUrl": "https://prometheus-maker.github.io"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:prometheus-maker.github.io:mcp:tablecsv",
+      "displayName": "TableCSV",
+      "description": "Extract tables from PDFs and web pages as CSV, TSV or XLSX. Deterministic, no AI, no OCR.",
+      "type": "application/mcp-server+json",
+      "data": {
+        "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+        "name": "io.github.prometheus-maker/tablecsv",
+        "title": "TableCSV",
+        "description": "Extract tables from PDFs and web pages as CSV, TSV or XLSX. Deterministic, no AI, no OCR.",
+        "version": "0.1.0",
+        "websiteUrl": "https://prometheus-maker.github.io/tablecsv",
+        "repository": {
+          "url": "https://github.com/prometheus-maker/tablecsv",
+          "source": "github"
+        },
+        "packages": [
+          {
+            "registryType": "npm",
+            "identifier": "tablecsv-mcp",
+            "version": "0.1.0",
+            "runtimeHint": "npx",
+            "transport": {
+              "type": "stdio"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "specVersion": "1.0"
+}
