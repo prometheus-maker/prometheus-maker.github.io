@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TableCSV — tables from PDFs and web pages as CSV, TSV or XLSX</title>
+<meta name="description" content="TableCSV is a free, open-source MCP server that extracts tables from public PDFs and web pages as CSV, TSV or XLSX. Deterministic, no AI, no OCR; runs locally.">
+<link rel="icon" href="../mark.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:dark light;--bg:#0B0B0F;--raised:#14141A;--raised2:#1C1C24;--line:#2A2A35;--fg:#F3F1EE;--mut:#A19DA6;
+--acc:#FF8A3D;--acc2:#FFB054;--code:#1A1A21;--fire:linear-gradient(135deg,#FFD84A 0%,#FF9A1F 45%,#FF4D2E 100%);--glow:rgba(255,94,40,.18)}
+@media (prefers-color-scheme:light){:root{--bg:#FBFAF7;--raised:#FFFFFF;--raised2:#F3F0EA;--line:#E7E3DA;--fg:#17161A;--mut:#5E5A63;
+--acc:#C2410C;--acc2:#B4530F;--code:#F3F1EC;--glow:rgba(255,120,40,.12);--fire:linear-gradient(135deg,#F59E0B 0%,#EA580C 50%,#C2410C 100%)}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+main{max-width:760px;margin:0 auto;padding:28px 20px 72px}
+a{color:var(--acc);text-underline-offset:3px}a:hover{color:var(--acc2)}
+h1{font-size:clamp(30px,4.6vw,40px);line-height:1.15;letter-spacing:-.025em;margin:16px 0 10px;font-weight:760}
+h2{font-size:22px;line-height:1.25;letter-spacing:-.015em;margin:40px 0 10px;font-weight:700}
+h3{font-size:18px;margin:28px 0 6px}
+p,li{max-width:70ch}
+.mut{color:var(--mut);font-size:15px}
+header{display:flex;gap:10px;align-items:center;font-weight:700;padding-bottom:14px;border-bottom:1px solid var(--line)}
+header a{color:var(--fg);text-decoration:none}header a:hover{color:var(--acc)}
+header nav{margin-left:auto;display:flex;gap:16px;font-weight:500;font-size:15px}
+header nav a{color:var(--mut)}header nav a:hover{color:var(--fg)}
+.hero{position:relative;padding:36px 0 4px}
+.hero:before{content:"";position:absolute;inset:-36px -20px auto auto;width:min(380px,88vw);height:min(380px,88vw);border-radius:50%;
+background:radial-gradient(circle,var(--glow),transparent 65%);pointer-events:none;z-index:-1}
+.pill{display:inline-block;font-size:13px;font-weight:650;letter-spacing:.02em;color:var(--acc);border:1px solid color-mix(in srgb,var(--acc) 45%,transparent);
+border-radius:2em;padding:4px 12px;background:color-mix(in srgb,var(--acc) 8%,transparent)}
+.lede{font-size:18.5px;color:var(--mut);max-width:38em;margin:0 0 20px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:0 0 8px}
+.btn{display:inline-flex;align-items:center;height:42px;padding:0 18px;border-radius:11px;font-weight:650;font-size:15px;text-decoration:none}
+.btn.primary{background:var(--fire);color:#1a0d05}.btn.primary:hover{filter:brightness(1.07);color:#1a0d05}
+.btn.ghost{border:1px solid var(--line);color:var(--fg);background:var(--raised)}.btn.ghost:hover{border-color:var(--acc);color:var(--fg)}
+pre,code{font:14px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,"DejaVu Sans Mono","Liberation Mono",monospace;background:var(--code)}
+code{padding:1px 5px;border-radius:5px;border:1px solid var(--line);font-size:14px;overflow-wrap:anywhere}
+pre{padding:14px 16px;border-radius:12px;overflow-x:auto;border:1px solid var(--line)}
+pre code{padding:0;border:0;overflow-wrap:normal}
+.facts{list-style:none;padding:0;margin:14px 0;display:grid;gap:10px}
+.facts li{max-width:none;background:var(--raised);border:1px solid var(--line);border-radius:12px;padding:12px 16px;font-size:16px;line-height:1.55}
+.facts b{color:var(--fg)}
+.tools{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+.tool{background:var(--raised);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.tool h3{margin:0 0 8px;font-size:17px;line-height:1.3}
+.tool h3 code{font-size:15px;color:var(--acc);background:color-mix(in srgb,var(--acc) 10%,var(--raised2));border-color:color-mix(in srgb,var(--acc) 35%,var(--line));padding:2px 7px}
+.tool p{margin:0;font-size:15px;line-height:1.55;color:var(--mut)}
+.tool p code{font-size:13.5px}
+table{border-collapse:collapse;width:100%;font-size:15px;font-variant-numeric:tabular-nums;display:block;overflow-x:auto;margin:12px 0}
+th{font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);font-weight:650}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;white-space:nowrap}
+tr:hover td{background:var(--raised)}
+td.num{text-align:right}
+footer{margin-top:56px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+footer p{margin:4px 0}
+@media (max-width:640px){.tools{grid-template-columns:1fr}header nav{gap:12px}}
+</style>
+</head>
+<body>
+<main>
+<header><a href="../"><img src="../mark.svg" width="22" height="22" alt="" style="vertical-align:-4px"> Prometheus</a><nav><a href="https://github.com/prometheus-maker/tablecsv">GitHub</a><a href="../privacy.html">Privacy</a></nav></header>
+
+<section class="hero">
+<span class="pill">Free · open source (MIT) · local MCP server</span>
+<h1>TableCSV — tables from PDFs and web pages as CSV, TSV or XLSX</h1>
+<p class="lede">TableCSV is a free, open-source Model Context Protocol (MCP) server that extracts tables from public PDFs and web pages and exports them as CSV, TSV or XLSX. It runs locally over stdio, uses deterministic extraction with no AI model and no OCR, and keeps your data on your machine.</p>
+<div class="cta"><a class="btn primary" href="#install">Install</a><a class="btn ghost" href="https://github.com/prometheus-maker/tablecsv">Source on GitHub</a></div>
+</section>
+
+<h2>What it is</h2>
+<ul class="facts">
+<li><b>Free and open source.</b> Released under the MIT license; the source code is at <a href="https://github.com/prometheus-maker/tablecsv">github.com/prometheus-maker/tablecsv</a>.</li>
+<li><b>A local stdio MCP server.</b> Built for the official MCP SDK and runs on your machine as a stdio server. Requires Node.js 22 or newer.</li>
+<li><b>Deterministic, no AI, no OCR.</b> Tables are read from the document structure, not guessed by a model. Numbers stay as written: <code>(1,234.50)</code> and <code>007</code> are kept verbatim. Scanned PDFs return <code>SCANNED_PDF</code> instead of being OCR'd.</li>
+<li><b>Your data stays on your machine.</b> Extracted tables live in memory for 15 minutes and are never written to disk. No credentials or environment secrets are read, and there is no telemetry.</li>
+<li><b>Public URLs only.</b> It fetches only public https URLs on port 443; private, loopback, link-local and reserved IP addresses are rejected on the URL and on every redirect hop. Outbound requests use the user agent <code>TableCSV-MCP/0.1</code>.</li>
+<li><b>Local limits.</b> Local stdio installs use the default limits: 5 pages per call and 100 rows per table, with CSV and TSV export. <code>sample_table</code> still shows XLSX output.</li>
+</ul>
+
+<h2>Tools</h2>
+<p class="mut">Four tools. All return one JSON object in a text content block; errors return <code>{ "error": { "code", "message" } }</code> with <code>isError: true</code>.</p>
+<div class="tools">
+<div class="tool"><h3><code>extract_pdf_tables</code></h3><p>Extracts tables from a text-based PDF at a public https URL (max 10 MB). Inputs: <code>url</code> (required), <code>pages</code> (for example <code>1-3,5</code>; default all, up to the page limit), <code>merge_across_pages</code> (default <code>true</code>; joins a table continuing on the next page when column count and header match). Returns <code>tables</code> with <code>table_id</code>, <code>source</code>, <code>page</code>, <code>rows</code>, <code>cols</code>, <code>header</code> and a 10-row <code>preview</code>, plus <code>warnings</code>. Scanned PDFs return <code>SCANNED_PDF</code> (no OCR).</p></div>
+<div class="tool"><h3><code>extract_web_tables</code></h3><p>Extracts tables from an HTML page (max 5 MB, 10 s timeout, max 5 redirects). Inputs: <code>url</code> (required), <code>selector</code> (CSS selector for one table, max 200 characters), <code>follow_next</code> (0–10, default <code>0</code>; follows a <code>rel=next</code> or "Next" link and appends rows). Expands <code>rowspan</code> and <code>colspan</code>, detects the header row, and returns the same output shape as <code>extract_pdf_tables</code>.</p></div>
+<div class="tool"><h3><code>export_table</code></h3><p>Exports a table from an earlier extract call by its <code>table_id</code> (kept in memory for 15 minutes). Inputs: <code>table_id</code> (required), <code>format</code> (required: <code>csv</code>, <code>tsv</code> or <code>xlsx</code>; XLSX output is base64), <code>delimiter</code> (one character, CSV only, default <code>,</code>; not a quote or line break), <code>include_header</code> (default <code>true</code>). Returns <code>filename</code>, <code>mime</code>, <code>encoding</code>, <code>content</code>, <code>rows</code> and <code>truncated</code>.</p></div>
+<div class="tool"><h3><code>sample_table</code></h3><p>Tries the output shape on a bundled sample table: <code>invoice_lines</code>, <code>price_list</code> or <code>merged_header</code>. No URL fetch and no quota. Inputs: <code>name</code> (default <code>invoice_lines</code>) and <code>format</code> (<code>csv</code>, <code>tsv</code> or <code>xlsx</code>; default <code>csv</code>). Returns the table metadata and an export block.</p></div>
+</div>
+
+<h2 id="install">Install</h2>
+<p>Requires Node.js 22 or newer. Run the stdio server directly from GitHub with npx:</p>
+<pre><code>npx -y github:prometheus-maker/tablecsv</code></pre>
+<p>Or add it to your MCP client configuration (Claude Desktop, Claude Code, Cursor, Windsurf, …):</p>
+<pre><code>{
+  "mcpServers": {
+    "tablecsv": {
+      "command": "npx",
+      "args": ["-y", "github:prometheus-maker/tablecsv"]
+    }
+  }
+}</code></pre>
+<p>Source code and full documentation: <a href="https://github.com/prometheus-maker/tablecsv">github.com/prometheus-maker/tablecsv</a>. The npm package name is <code>tablecsv-mcp</code>; npm publication is pending, so install from GitHub with the command above until it is published.</p>
+
+<h2>Sample output</h2>
+<p class="mut">Actual result of <code>sample_table</code> with <code>{"name": "price_list", "format": "csv"}</code>: 3 rows, 4 columns, header <code>["SKU", "Name", "Price EUR", "In stock"]</code>, source <code>sample:price_list.html</code>. The result also carries a <code>table_id</code> and the full CSV in its <code>export</code> block.</p>
+<table>
+<thead><tr><th>SKU</th><th>Name</th><th>Price EUR</th><th>In stock</th></tr></thead>
+<tbody>
+<tr><td>1001</td><td>Espresso beans 1 kg</td><td>1.234,50</td><td>yes</td></tr>
+<tr><td>1002</td><td>Filter paper, 100 pcs</td><td>4,90</td><td>yes</td></tr>
+<tr><td>1003</td><td>Grinder</td><td>89,00</td><td>no</td></tr>
+</tbody>
+</table>
+<pre><code>SKU,Name,Price EUR,In stock
+1001,Espresso beans 1 kg,"1.234,50",yes
+1002,"Filter paper, 100 pcs","4,90",yes
+1003,Grinder,"89,00",no</code></pre>
+
+<h2>Errors</h2>
+<table>
+<thead><tr><th>Code</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td><code>NOT_PDF</code></td><td>The URL did not return a PDF</td></tr>
+<tr><td><code>SCANNED_PDF</code></td><td>No text layer in the PDF (no OCR)</td></tr>
+<tr><td><code>NO_TABLES</code></td><td>No tables found, or unknown or expired <code>table_id</code></td></tr>
+<tr><td><code>TOO_LARGE</code></td><td>PDF over 10 MB or page over 5 MB</td></tr>
+<tr><td><code>FETCH_FAILED</code></td><td>Network error, blocked URL, non-https, private IP, bad content type</td></tr>
+<tr><td><code>LIMIT</code></td><td>Limit reached (pages, rows, XLSX, bad delimiter)</td></tr>
+</tbody>
+</table>
+
+<h2>License</h2>
+<p>MIT. The source code is on <a href="https://github.com/prometheus-maker/tablecsv">GitHub</a>.</p>
+
+<footer>
+<p>Contact: <a href="mailto:apps@riverhub.org">apps@riverhub.org</a> · <a href="https://github.com/prometheus-maker/tablecsv">GitHub</a> · <a href="../privacy.html">Privacy policy</a> · <a href="../">Home</a></p>
+<p>Published by RiverHub d.o.o. (Prometheus)</p>
+</footer>
+</main>
+</body>
+</html>
