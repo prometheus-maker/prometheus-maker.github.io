@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-01T18:46:58Z",
+ "updated": "2027-01-02T09:53:36Z",
  "apps": [
   {
    "id": "961e8070-ef81-4318-a44d-cbf0a2d44717",
@@ -21,6 +21,12 @@
    "icon": "https://static.wixstatic.com/media/a1a0a7_d6c8218443c2478497792428dcded228~mv2.png"
   },
   {
+   "id": "c9739222-4f21-47ea-84f3-cf394c48761c",
+   "name": "Course Access",
+   "line": "Pause, end or remove course access for many",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a141756412ba45aab66c8ce841dfb5e2~mv2.png"
+  },
+  {
    "id": "e58de7ac-1048-499c-ae79-4e42d8739f6f",
    "name": "Exam Player",
    "line": "Turn your Online Programs quiz into a timed exam",
@@ -31,12 +37,6 @@
    "name": "SCORM Course Player",
    "line": "SCORM 1.2 courses with scores saved per learner",
    "icon": "https://static.wixstatic.com/media/a1a0a7_46215a60ffb445318eb6fcc1338ecbc2~mv2.png"
-  },
-  {
-   "id": "12bf9964-04fc-4185-8f0e-cdd7bd545d59",
-   "name": "Attendance",
-   "line": "Badges for members who reach 100 classes",
-   "icon": "https://static.wixstatic.com/media/a1a0a7_a61cdc5299214859a3912b51b1221b0d~mv2.png"
   }
  ]
 }

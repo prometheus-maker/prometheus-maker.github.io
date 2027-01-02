@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-30T15:19:24Z",
+ "updated": "2027-01-02T09:53:36Z",
  "apps": [
   {
    "id": "d82d2c6b-4af1-4331-b0f9-9b1e65b1ee88",
@@ -19,6 +19,12 @@
    "name": "Course Backup",
    "line": "Back up your courses, lesson text and students",
    "icon": "https://static.wixstatic.com/media/a1a0a7_d6c8218443c2478497792428dcded228~mv2.png"
+  },
+  {
+   "id": "c9739222-4f21-47ea-84f3-cf394c48761c",
+   "name": "Course Access",
+   "line": "Pause, end or remove course access for many",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a141756412ba45aab66c8ce841dfb5e2~mv2.png"
   },
   {
    "id": "9c977bfe-2b1f-41a0-820a-efa6832e04c0",

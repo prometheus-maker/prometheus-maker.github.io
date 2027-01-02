@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "updated": "2027-01-02T09:53:36Z",
+ "apps": [
+  {
+   "id": "961e8070-ef81-4318-a44d-cbf0a2d44717",
+   "name": "Learner Portal",
+   "line": "See each learner's progress and next step",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_012f6bd8c6cb4ff28a55f1760ad8c029~mv2.png"
+  },
+  {
+   "id": "96c68eb0-50b8-48b3-92ec-f3ff3997b14d",
+   "name": "Certificates",
+   "line": "Course completion & attendance certificates",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_ee154fd260c34bff9ace87f4166d1bf7~mv2.png"
+  },
+  {
+   "id": "945ed60a-68b2-4aef-9183-1e1bedec95ad",
+   "name": "Course Backup",
+   "line": "Back up your courses, lesson text and students",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_d6c8218443c2478497792428dcded228~mv2.png"
+  },
+  {
+   "id": "d82d2c6b-4af1-4331-b0f9-9b1e65b1ee88",
+   "name": "Program Roster",
+   "line": "Import students into an Online Program from CSV",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_edc6518248aa4d26a7dbc880b7fa2920~mv2.png"
+  },
+  {
+   "id": "12bf9964-04fc-4185-8f0e-cdd7bd545d59",
+   "name": "Attendance",
+   "line": "Badges for members who reach 100 classes",
+   "icon": "https://static.wixstatic.com/media/a1a0a7_a61cdc5299214859a3912b51b1221b0d~mv2.png"
+  }
+ ]
+}
