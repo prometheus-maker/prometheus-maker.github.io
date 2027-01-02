@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-31T10:40:15Z",
+ "updated": "2027-01-02T06:02:31Z",
  "apps": [
   {
    "id": "ffcd4cc9-c3e0-4ecc-8493-f0f2707a7dac",
@@ -29,7 +29,7 @@
   {
    "id": "2053ba50-d0a8-4df0-9563-f349cbb8c0bd",
    "name": "Guest List",
-   "line": "Live entry list of guests, grouped by division",
+   "line": "Show who has signed up for your event",
    "icon": "https://static.wixstatic.com/media/a1a0a7_324396ba6e784b3ba453e9ed68a0a18d~mv2.png"
   }
  ]
